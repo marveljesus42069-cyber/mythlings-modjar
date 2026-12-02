@@ -40,7 +40,7 @@ jobs:
           elif [[ -f "./mythlings-mod/build.gradle" || -f "./mythlings-mod/build.gradle.kts" ]]; then
             project_dir="./mythlings-mod"
           else
-            build_file="$(find . -mindepth 2 -maxdepth 5 -type f \\( -name build.gradle -o -name build.gradle.kts \\) -print -quit)"
+            build_file="$(find . -mindepth 2 -maxdepth 5 -type f -name 'build.gradle*' -print -quit)"
             if [[ -z "$build_file" ]]; then
               echo "Could not find build.gradle or build.gradle.kts. Upload the mod source into the repository first."
               exit 1
