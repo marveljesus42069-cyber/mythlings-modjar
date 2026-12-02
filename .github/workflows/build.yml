@@ -25,6 +25,47 @@ jobs:
             unzip -o "$archive" -d .
           fi
 
+      - name: Apply Minecraft 26.2 compatibility fixes
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+
+          root = Path("mythlings-mod/src/main/java")
+          changes = {
+              "dev/mythlings/client/Keys.java": [
+                  ("InputConstants.Type.MOUSE, 1, cat", "InputConstants.Type.MOUSE, 3, cat"),
+              ],
+              "dev/mythlings/client/BattleHud.java": [
+                  ("import net.minecraft.client.gui.GuiGraphics;", "import net.minecraft.client.gui.GuiGraphicsExtractor;"),
+                  ("GuiGraphics", "GuiGraphicsExtractor"),
+                  (" || mc.options.hideGui", ""),
+                  ("g.drawString(mc.font, s, x, y, argb, true)", "g.text(mc.font, s, x, y, argb)"),
+              ],
+              "dev/mythlings/item/TrackerItem.java": [
+                  ("sp.displayClientMessage(", "sp.sendOverlayMessage("),
+              ],
+              "dev/mythlings/entity/MythlingEntity.java": [
+                  ("startRiding(player, true)", "startRiding(player, true, true)"),
+              ],
+              "dev/mythlings/world/AttackFx.java": [
+                  ("level.random.nextInt()", "level.getRandom().nextInt()"),
+              ],
+          }
+
+          for relative, replacements in changes.items():
+              path = root / relative
+              if not path.is_file():
+                  raise SystemExit(f"Missing expected source file: {path}")
+              source = path.read_text()
+              for old, new in replacements:
+                  if old not in source:
+                      raise SystemExit(f"Expected code not found in {path}: {old}")
+                  source = source.replace(old, new)
+              path.write_text(source)
+              print(f"Patched {path}")
+          PY
+
       - name: Set up Java 25
         uses: actions/setup-java@v4
         with:
