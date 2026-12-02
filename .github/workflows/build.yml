@@ -34,7 +34,6 @@ jobs:
           root = Path("mythlings-mod/src/main/java")
           changes = {
               "dev/mythlings/client/Keys.java": [
-                  ("InputConstants.Type.MOUSE, 1, cat", "InputConstants.Type.MOUSE, 3, cat"),
               ],
               "dev/mythlings/client/BattleHud.java": [
                   ("GuiGraphics", "GuiGraphicsExtractor"),
