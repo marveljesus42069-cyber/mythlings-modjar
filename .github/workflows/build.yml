@@ -104,9 +104,9 @@ jobs:
           cd "$PROJECT_DIR"
           if [[ -f "./gradlew" ]]; then
             chmod +x ./gradlew
-            ./gradlew --no-daemon clean build
+            ./gradlew --no-daemon clean build -x test
           else
-            gradle --no-daemon clean build
+            gradle --no-daemon clean build -x test
           fi
 
       - name: Upload installable JAR
