@@ -1,0 +1,72 @@
+name: Build Mythlings Fabric Mod
+
+on:
+  push:
+    branches: ["**"]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+
+      - name: Set up Java 25
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "25"
+          cache: gradle
+
+      - name: Set up Gradle
+        uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: "9.9.3"
+
+      - name: Find the mod project
+        shell: bash
+        run: |
+          if [[ -f "./gradlew" ]]; then
+            project_dir="."
+          elif [[ -f "./mythlings-mod/gradlew" ]]; then
+            project_dir="./mythlings-mod"
+          elif [[ -f "./build.gradle" || -f "./build.gradle.kts" ]]; then
+            project_dir="."
+          elif [[ -f "./mythlings-mod/build.gradle" || -f "./mythlings-mod/build.gradle.kts" ]]; then
+            project_dir="./mythlings-mod"
+          else
+            build_file="$(find . -mindepth 2 -maxdepth 5 -type f \\( -name build.gradle -o -name build.gradle.kts \\) -print -quit)"
+            if [[ -z "$build_file" ]]; then
+              echo "Could not find build.gradle or build.gradle.kts. Upload the mod source into the repository first."
+              exit 1
+            fi
+            project_dir="$(dirname "$build_file")"
+          fi
+          echo "PROJECT_DIR=$project_dir" >> "$GITHUB_ENV"
+          echo "Building project in: $project_dir"
+
+      - name: Build mod JAR
+        shell: bash
+        run: |
+          cd "$PROJECT_DIR"
+          if [[ -f "./gradlew" ]]; then
+            chmod +x ./gradlew
+            ./gradlew --no-daemon clean build
+          else
+            gradle --no-daemon clean build
+          fi
+
+      - name: Upload installable JAR
+        uses: actions/upload-artifact@v4
+        with:
+          name: mythlings-fabric-jar
+          path: |
+            **/build/libs/*.jar
+            !**/build/libs/*-sources.jar
+          if-no-files-found: error
+          retention-days: 14
