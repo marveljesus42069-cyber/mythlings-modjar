@@ -42,6 +42,7 @@ jobs:
               ],
               "dev/mythlings/item/TrackerItem.java": [
                   ("sp.displayClientMessage(", "sp.sendOverlayMessage("),
+                  ("), true);", "));"),
               ],
               "dev/mythlings/entity/MythlingEntity.java": [
                   ("startRiding(player, true)", "startRiding(player, true, true)"),
