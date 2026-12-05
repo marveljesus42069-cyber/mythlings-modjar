@@ -1,120 +1,27 @@
-name: Build Mythlings Fabric Mod
-
+name: build
 on:
   push:
-    branches: ["**"]
-  pull_request:
   workflow_dispatch:
-
-permissions:
-  contents: read
-
 jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - name: Check out source
-        uses: actions/checkout@v4
-
-      - name: Extract uploaded source archive
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: '25' }
+      - uses: gradle/actions/setup-gradle@v4
+        with: { gradle-version: '9.8.0' }
+      - name: Build mod jar
         shell: bash
         run: |
-          archive="$(find . -maxdepth 2 -type f -name 'mythlings-mod-source-rightclick.zip' -print -quit)"
-          if [[ -n "$archive" ]]; then
-            echo "Extracting $archive"
-            unzip -o "$archive" -d .
-          fi
-
-      - name: Apply Minecraft 26.2 compatibility fixes
+          set -o pipefail
+          gradle assemble --no-daemon --stacktrace 2>&1 | tee build.log
+      - name: Surface compile errors as annotations
+        if: failure()
         shell: bash
         run: |
-          python3 - <<'PY'
-          from pathlib import Path
-
-          root = Path("mythlings-mod/src/main/java")
-          changes = {
-              "dev/mythlings/client/Keys.java": [
-              ],
-              "dev/mythlings/client/BattleHud.java": [
-                  ("GuiGraphics", "GuiGraphicsExtractor"),
-                  (" || mc.options.hideGui", ""),
-                  ("g.drawString(mc.font, s, x, y, argb, true)", "g.text(mc.font, s, x, y, argb)"),
-              ],
-              "dev/mythlings/item/TrackerItem.java": [
-                  ("sp.displayClientMessage(", "sp.sendOverlayMessage("),
-                  ("), true);", "));"),
-              ],
-              "dev/mythlings/entity/MythlingEntity.java": [
-                  ("startRiding(player, true)", "startRiding(player, true, true)"),
-              ],
-              "dev/mythlings/world/AttackFx.java": [
-                  ("level.random.nextInt()", "level.getRandom().nextInt()"),
-              ],
-          }
-
-          for relative, replacements in changes.items():
-              path = root / relative
-              if not path.is_file():
-                  raise SystemExit(f"Missing expected source file: {path}")
-              source = path.read_text()
-              for old, new in replacements:
-                  if old not in source:
-                      raise SystemExit(f"Expected code not found in {path}: {old}")
-                  source = source.replace(old, new)
-              path.write_text(source)
-              print(f"Patched {path}")
-          PY
-
-      - name: Set up Java 25
-        uses: actions/setup-java@v4
+          grep -E "error:|warning: \[removal\]" build.log | head -40 | while read -r l; do echo "::error::${l}"; done
+      - uses: actions/upload-artifact@v4
         with:
-          distribution: temurin
-          java-version: "25"
-
-      - name: Set up Gradle
-        uses: gradle/actions/setup-gradle@v4
-        with:
-          gradle-version: "9.9.3"
-
-      - name: Find the mod project
-        shell: bash
-        run: |
-          if [[ -f "./gradlew" ]]; then
-            project_dir="."
-          elif [[ -f "./mythlings-mod/gradlew" ]]; then
-            project_dir="./mythlings-mod"
-          elif [[ -f "./build.gradle" || -f "./build.gradle.kts" ]]; then
-            project_dir="."
-          elif [[ -f "./mythlings-mod/build.gradle" || -f "./mythlings-mod/build.gradle.kts" ]]; then
-            project_dir="./mythlings-mod"
-          else
-            build_file="$(find . -mindepth 2 -maxdepth 5 -type f -name 'build.gradle*' -print -quit)"
-            if [[ -z "$build_file" ]]; then
-              echo "Could not find build.gradle or build.gradle.kts. Add mythlings-mod-source-rightclick.zip to the repository."
-              exit 1
-            fi
-            project_dir="$(dirname "$build_file")"
-          fi
-          echo "PROJECT_DIR=$project_dir" >> "$GITHUB_ENV"
-          echo "Building project in: $project_dir"
-
-      - name: Build mod JAR
-        shell: bash
-        run: |
-          cd "$PROJECT_DIR"
-          if [[ -f "./gradlew" ]]; then
-            chmod +x ./gradlew
-            ./gradlew --no-daemon clean build -x test
-          else
-            gradle --no-daemon clean build -x test
-          fi
-
-      - name: Upload installable JAR
-        uses: actions/upload-artifact@v4
-        with:
-          name: mythlings-fabric-jar
-          path: |
-            **/build/libs/*.jar
-            !**/build/libs/*-sources.jar
-          if-no-files-found: error
-          retention-days: 14
+          name: all-the-armies-jar
+          path: build/libs/*.jar

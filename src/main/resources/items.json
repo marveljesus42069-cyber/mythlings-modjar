@@ -1,0 +1,587 @@
+{
+"book_of_eggchan": {
+"stack": 1,
+"glint": true,
+"name": "Book of the Eggchan Empire"
+},
+"clowns_mask": {
+"stack": 1,
+"glint": true,
+"name": "Clown's Mask"
+},
+"crossbow_charged": {
+"stack": 1,
+"glint": false,
+"name": "Crossbow Charged"
+},
+"cyan_dye_d13": {
+"stack": 1,
+"glint": true,
+"name": "Cyan Dye of District 13"
+},
+"dark_blue_dye_sleepy": {
+"stack": 1,
+"glint": true,
+"name": "Dark Blue Dye of Sleepy Nation"
+},
+"diamond_of_bat": {
+"stack": 1,
+"glint": true,
+"name": "Diamond of B.A.T"
+},
+"emerald_of_soulkeepers": {
+"stack": 1,
+"glint": true,
+"name": "Emerald of the Soulkeepers"
+},
+"enchanted_breeze_rod": {
+"stack": 1,
+"glint": true,
+"name": "Breeze Rod of the Mist"
+},
+"enchanted_spider_eye": {
+"stack": 1,
+"glint": true,
+"name": "Eye of the Caves"
+},
+"flow_trim_of_director": {
+"stack": 1,
+"glint": true,
+"name": "Flow Armor Trim of the Director"
+},
+"goat_horn_of_law": {
+"stack": 1,
+"glint": true,
+"name": "Goat Horn of Law"
+},
+"nautilus_shell_of_pirates": {
+"stack": 1,
+"glint": true,
+"name": "Nautilus Shell of the Pirates"
+},
+"no_chest": {
+"stack": 1,
+"glint": false,
+"name": "No Chest"
+},
+"operator_stick": {
+"stack": 1,
+"glint": true,
+"name": "Operator Stick"
+},
+"parrots_feather": {
+"stack": 1,
+"glint": true,
+"name": "Parrot's Spyglass"
+},
+"popped_chorus_of_end": {
+"stack": 1,
+"glint": true,
+"name": "Popped Chorus Fruit of the End"
+},
+"powder_of_cindercrest": {
+"stack": 1,
+"glint": true,
+"name": "Powder of Cindercrest"
+},
+"purple_dye_toxic": {
+"stack": 1,
+"glint": true,
+"name": "Purple Dye of the Toxic Clan"
+},
+"raw_gold_of_zam": {
+"stack": 1,
+"glint": true,
+"name": "Raw Gold of PrinceZam"
+},
+"raw_iron_of_warriors": {
+"stack": 1,
+"glint": true,
+"name": "Raw Iron of the Warriors"
+},
+"rodstub_arachnid": {
+"stack": 1,
+"glint": true,
+"name": "\u00a7r\u00a78Thorns Cannon"
+},
+"rodstub_arrows": {
+"stack": 1,
+"glint": true,
+"name": "\u00a7r\u00a7eOrbital Arrow Cannon"
+},
+"rodstub_darkness": {
+"stack": 1,
+"glint": true,
+"name": "\u00a7r\u00a78Darkness Rod \u00a77(Mafia)"
+},
+"rodstub_dogs": {
+"stack": 1,
+"glint": true,
+"name": "\u00a7r\u00a76Orbital Dog Cannon"
+},
+"rodstub_ghast_clown": {
+"stack": 1,
+"glint": true,
+"name": "\u00a7r\u00a7cHappy Ghast Rod \u00a77(Clown Soldiers)"
+},
+"rodstub_ghast_soul": {
+"stack": 1,
+"glint": true,
+"name": "\u00a7r\u00a7aHappy Ghast Rod \u00a77(Soulkeepers)"
+},
+"rodstub_horse": {
+"stack": 1,
+"glint": true,
+"name": "\u00a7r\u00a79Horse Riders Cannon"
+},
+"rodstub_invis_bat": {
+"stack": 1,
+"glint": true,
+"name": "\u00a7r\u00a75Invisibility Rod \u00a77(B.A.T)"
+},
+"rodstub_invis_mafia": {
+"stack": 1,
+"glint": true,
+"name": "\u00a7r\u00a78Invisibility Rod \u00a77(Mafia)"
+},
+"rodstub_invis_null": {
+"stack": 1,
+"glint": true,
+"name": "\u00a7r\u00a72Invisibility Rod \u00a77(Null)"
+},
+"rodstub_megarod": {
+"stack": 1,
+"glint": true,
+"name": "\u00a7r\u00a75Mega Null Rod"
+},
+"rodstub_nuke": {
+"stack": 1,
+"glint": true,
+"name": "\u00a7r\u00a74Nuke Shot Cannon"
+},
+"rodstub_orbital": {
+"stack": 1,
+"glint": true,
+"name": "\u00a7r\u00a75Orbital Null Cannon"
+},
+"rodstub_portal_nether": {
+"stack": 1,
+"glint": true,
+"name": "\u00a7r\u00a7cNether Portal Rod \u00a77(Nether) \u00a7c[Big]"
+},
+"rodstub_portal_nether_m": {
+"stack": 1,
+"glint": true,
+"name": "\u00a7r\u00a7cNether Portal Rod \u00a77(Nether) \u00a7e[Medium]"
+},
+"rodstub_portal_nether_s": {
+"stack": 1,
+"glint": true,
+"name": "\u00a7r\u00a7cNether Portal Rod \u00a77(Nether) \u00a7a[Small]"
+},
+"rodstub_portal_null": {
+"stack": 1,
+"glint": true,
+"name": "\u00a7r\u00a75Nether Portal Rod \u00a77(Null) \u00a7c[Big]"
+},
+"rodstub_portal_null_m": {
+"stack": 1,
+"glint": true,
+"name": "\u00a7r\u00a75Nether Portal Rod \u00a77(Null) \u00a7e[Medium]"
+},
+"rodstub_portal_null_s": {
+"stack": 1,
+"glint": true,
+"name": "\u00a7r\u00a75Nether Portal Rod \u00a77(Null) \u00a7a[Small]"
+},
+"rodstub_rain": {
+"stack": 1,
+"glint": true,
+"name": "\u00a7r\u00a73Rain Rod"
+},
+"rodstub_rank_bat_0": {
+"stack": 1,
+"glint": true,
+"name": "\u00a7r\u00a7aRank Rod \u00a77(Spies)"
+},
+"rodstub_rank_cinder_0": {
+"stack": 1,
+"glint": true,
+"name": "\u00a7r\u00a7aRank Rod \u00a77(Cindercrest Members)"
+},
+"rodstub_rank_clown_0": {
+"stack": 1,
+"glint": true,
+"name": "\u00a7r\u00a7aRank Rod \u00a77(Nether Soldiers)"
+},
+"rodstub_rank_d13_0": {
+"stack": 1,
+"glint": true,
+"name": "\u00a7r\u00a7aRank Rod \u00a77(District 13 Members)"
+},
+"rodstub_rank_dir_0": {
+"stack": 1,
+"glint": true,
+"name": "\u00a7r\u00a7aRank Rod \u00a77(Director Members)"
+},
+"rodstub_rank_egg_0": {
+"stack": 1,
+"glint": true,
+"name": "\u00a7r\u00a7aRank Rod \u00a77(Eggchan Soldiers)"
+},
+"rodstub_rank_end_0": {
+"stack": 1,
+"glint": true,
+"name": "\u00a7r\u00a7aRank Rod \u00a77(MinerMan's Chungies)"
+},
+"rodstub_rank_end_1": {
+"stack": 1,
+"glint": true,
+"name": "\u00a7r\u00a7aRank Rod \u00a77(End Soldiers)"
+},
+"rodstub_rank_farl_0": {
+"stack": 1,
+"glint": true,
+"name": "\u00a7r\u00a7aRank Rod \u00a77(Village Farlanders)"
+},
+"rodstub_rank_farl_1": {
+"stack": 1,
+"glint": true,
+"name": "\u00a7r\u00a7aRank Rod \u00a77(Cookie Farlanders)"
+},
+"rodstub_rank_law_0": {
+"stack": 1,
+"glint": true,
+"name": "\u00a7r\u00a7aRank Rod \u00a77(Law Men)"
+},
+"rodstub_rank_law_1": {
+"stack": 1,
+"glint": true,
+"name": "\u00a7r\u00a7aRank Rod \u00a77(Elite Law Men)"
+},
+"rodstub_rank_mafia_0": {
+"stack": 1,
+"glint": true,
+"name": "\u00a7r\u00a7aRank Rod \u00a77(Untrimmed)"
+},
+"rodstub_rank_mafia_1": {
+"stack": 1,
+"glint": true,
+"name": "\u00a7r\u00a7aRank Rod \u00a77(Copper)"
+},
+"rodstub_rank_mafia_2": {
+"stack": 1,
+"glint": true,
+"name": "\u00a7r\u00a7aRank Rod \u00a77(Iron)"
+},
+"rodstub_rank_mafia_3": {
+"stack": 1,
+"glint": true,
+"name": "\u00a7r\u00a7aRank Rod \u00a77(Gold)"
+},
+"rodstub_rank_mist_0": {
+"stack": 1,
+"glint": true,
+"name": "\u00a7r\u00a7aRank Rod \u00a77(Mist Members)"
+},
+"rodstub_rank_null_0": {
+"stack": 1,
+"glint": true,
+"name": "\u00a7r\u00a7aRank Rod \u00a77(Null Soldiers)"
+},
+"rodstub_rank_null_1": {
+"stack": 1,
+"glint": true,
+"name": "\u00a7r\u00a7aRank Rod \u00a77(Null Generals)"
+},
+"rodstub_rank_parrot_0": {
+"stack": 1,
+"glint": true,
+"name": "\u00a7r\u00a7aRank Rod \u00a77(Jungle Civilization)"
+},
+"rodstub_rank_parrot_1": {
+"stack": 1,
+"glint": true,
+"name": "\u00a7r\u00a7aRank Rod \u00a77(Merchant City Vanguard)"
+},
+"rodstub_rank_parrot_2": {
+"stack": 1,
+"glint": true,
+"name": "\u00a7r\u00a7aRank Rod \u00a77(Capital City Police)"
+},
+"rodstub_rank_parrot_3": {
+"stack": 1,
+"glint": true,
+"name": "\u00a7r\u00a7aRank Rod \u00a77(Snowlicker Clan)"
+},
+"rodstub_rank_parrot_4": {
+"stack": 1,
+"glint": true,
+"name": "\u00a7r\u00a7aRank Rod \u00a77(Highwater City)"
+},
+"rodstub_rank_parrot_5": {
+"stack": 1,
+"glint": true,
+"name": "\u00a7r\u00a7aRank Rod \u00a77(Wheat Civilization)"
+},
+"rodstub_rank_parrot_6": {
+"stack": 1,
+"glint": true,
+"name": "\u00a7r\u00a7aRank Rod \u00a77(Windgrove Resistance)"
+},
+"rodstub_rank_parrot_7": {
+"stack": 1,
+"glint": true,
+"name": "\u00a7r\u00a7aRank Rod \u00a77(Canary Empire)"
+},
+"rodstub_rank_parrot_8": {
+"stack": 1,
+"glint": true,
+"name": "\u00a7r\u00a7aRank Rod \u00a77(Bandits)"
+},
+"rodstub_rank_pirate_0": {
+"stack": 1,
+"glint": true,
+"name": "\u00a7r\u00a7aRank Rod \u00a77(Pirates)"
+},
+"rodstub_rank_pirate_1": {
+"stack": 1,
+"glint": true,
+"name": "\u00a7r\u00a7aRank Rod \u00a77(Elite Pirates)"
+},
+"rodstub_rank_sleepy_0": {
+"stack": 1,
+"glint": true,
+"name": "\u00a7r\u00a7aRank Rod \u00a77(Sleepy Members)"
+},
+"rodstub_rank_sleepy_1": {
+"stack": 1,
+"glint": true,
+"name": "\u00a7r\u00a7aRank Rod \u00a77(Sleepy Elites)"
+},
+"rodstub_rank_soul_0": {
+"stack": 1,
+"glint": true,
+"name": "\u00a7r\u00a7aRank Rod \u00a77(Soulkeepers)"
+},
+"rodstub_rank_spider_0": {
+"stack": 1,
+"glint": true,
+"name": "\u00a7r\u00a7aRank Rod \u00a77(Bottom Feeders)"
+},
+"rodstub_rank_spider_1": {
+"stack": 1,
+"glint": true,
+"name": "\u00a7r\u00a7aRank Rod \u00a77(Sculk Kingdom)"
+},
+"rodstub_rank_spider_2": {
+"stack": 1,
+"glint": true,
+"name": "\u00a7r\u00a7aRank Rod \u00a77(Arachnid Soldiers)"
+},
+"rodstub_rank_spider_3": {
+"stack": 1,
+"glint": true,
+"name": "\u00a7r\u00a7aRank Rod \u00a77(Arachnid Royalty)"
+},
+"rodstub_rank_tox_0": {
+"stack": 1,
+"glint": true,
+"name": "\u00a7r\u00a7aRank Rod \u00a77(Razor's Chungies)"
+},
+"rodstub_rank_tox_1": {
+"stack": 1,
+"glint": true,
+"name": "\u00a7r\u00a7aRank Rod \u00a77(Strength Chungies)"
+},
+"rodstub_rank_tox_2": {
+"stack": 1,
+"glint": true,
+"name": "\u00a7r\u00a7aRank Rod \u00a77(Speed Chungies)"
+},
+"rodstub_rank_tox_3": {
+"stack": 1,
+"glint": true,
+"name": "\u00a7r\u00a7aRank Rod \u00a77(Regeneration Chungies)"
+},
+"rodstub_rank_tox_4": {
+"stack": 1,
+"glint": true,
+"name": "\u00a7r\u00a7aRank Rod \u00a77(Water Breathing Chungies)"
+},
+"rodstub_rank_tox_5": {
+"stack": 1,
+"glint": true,
+"name": "\u00a7r\u00a7aRank Rod \u00a77(Poison Chungies)"
+},
+"rodstub_rank_tox_6": {
+"stack": 1,
+"glint": true,
+"name": "\u00a7r\u00a7aRank Rod \u00a77(Instant Damage Chungies)"
+},
+"rodstub_rank_tox_7": {
+"stack": 1,
+"glint": true,
+"name": "\u00a7r\u00a7aRank Rod \u00a77(VEN0M's Chungies)"
+},
+"rodstub_rank_warrior_0": {
+"stack": 1,
+"glint": true,
+"name": "\u00a7r\u00a7aRank Rod \u00a77(Warriors)"
+},
+"rodstub_rank_zam_0": {
+"stack": 1,
+"glint": true,
+"name": "\u00a7r\u00a7aRank Rod \u00a77(PrinceZam Soldiers)"
+},
+"rodstub_roof_zam": {
+"stack": 1,
+"glint": true,
+"name": "\u00a7r\u00a75Obsidian Roof Rod \u00a77(PrinceZam)"
+},
+"rodstub_squad_bat": {
+"stack": 1,
+"glint": true,
+"name": "\u00a7r\u00a75Squad Rod \u00a77(B.A.T)"
+},
+"rodstub_squad_cinder": {
+"stack": 1,
+"glint": true,
+"name": "\u00a7r\u00a76Squad Rod \u00a77(Cindercrest)"
+},
+"rodstub_squad_clown": {
+"stack": 1,
+"glint": true,
+"name": "\u00a7r\u00a7cSquad Rod \u00a77(Nether)"
+},
+"rodstub_squad_d13": {
+"stack": 1,
+"glint": true,
+"name": "\u00a7r\u00a73Squad Rod \u00a77(District 13)"
+},
+"rodstub_squad_dir": {
+"stack": 1,
+"glint": true,
+"name": "\u00a7r\u00a7fSquad Rod \u00a77(Director)"
+},
+"rodstub_squad_egg": {
+"stack": 1,
+"glint": true,
+"name": "\u00a7r\u00a7eSquad Rod \u00a77(Eggchan Empire)"
+},
+"rodstub_squad_end": {
+"stack": 1,
+"glint": true,
+"name": "\u00a7r\u00a75Squad Rod \u00a77(The End)"
+},
+"rodstub_squad_farl": {
+"stack": 1,
+"glint": true,
+"name": "\u00a7r\u00a7aSquad Rod \u00a77(Farlanders)"
+},
+"rodstub_squad_law": {
+"stack": 1,
+"glint": true,
+"name": "\u00a7r\u00a79Squad Rod \u00a77(Law)"
+},
+"rodstub_squad_mafia": {
+"stack": 1,
+"glint": true,
+"name": "\u00a7r\u00a78Squad Rod \u00a77(Mafia)"
+},
+"rodstub_squad_mist": {
+"stack": 1,
+"glint": true,
+"name": "\u00a7r\u00a7bSquad Rod \u00a77(Mist)"
+},
+"rodstub_squad_null": {
+"stack": 1,
+"glint": true,
+"name": "\u00a7r\u00a72Squad Rod \u00a77(Null)"
+},
+"rodstub_squad_sleepy": {
+"stack": 1,
+"glint": true,
+"name": "\u00a7r\u00a79Squad Rod \u00a77(Sleepy Nation)"
+},
+"rodstub_squad_soul": {
+"stack": 1,
+"glint": true,
+"name": "\u00a7r\u00a7aSquad Rod \u00a77(Soulkeepers)"
+},
+"rodstub_squad_spider": {
+"stack": 1,
+"glint": true,
+"name": "\u00a7r\u00a78Squad Rod \u00a77(Arachnid Civ)"
+},
+"rodstub_squad_tox": {
+"stack": 1,
+"glint": true,
+"name": "\u00a7r\u00a75Squad Rod \u00a77(Toxic Clan)"
+},
+"rodstub_squad_warrior": {
+"stack": 1,
+"glint": true,
+"name": "\u00a7r\u00a7fSquad Rod \u00a77(Warriors)"
+},
+"rodstub_squad_zam": {
+"stack": 1,
+"glint": true,
+"name": "\u00a7r\u00a76Squad Rod \u00a77(PrinceZam)"
+},
+"rodstub_stab": {
+"stack": 1,
+"glint": true,
+"name": "\u00a7r\u00a7cStab Shot Cannon"
+},
+"rodstub_strike_nether": {
+"stack": 1,
+"glint": true,
+"name": "\u00a7r\u00a7cPortal Strike Rod \u00a77(Nether)"
+},
+"rodstub_strike_null": {
+"stack": 1,
+"glint": true,
+"name": "\u00a7r\u00a75Portal Strike Rod \u00a77(Null)"
+},
+"rodstub_tntrod": {
+"stack": 1,
+"glint": true,
+"name": "\u00a7r\u00a7cTNT Minecart Rod \u00a77(Nether)"
+},
+"rodstub_void": {
+"stack": 1,
+"glint": true,
+"name": "\u00a7r\u00a78Void Rod \u00a77(Mafia)"
+},
+"rodstub_wardenrod": {
+"stack": 1,
+"glint": true,
+"name": "\u00a7r\u00a73Orbital Warden Cannon \u00a77(Null)"
+},
+"rodstub_windrod": {
+"stack": 1,
+"glint": true,
+"name": "\u00a7r\u00a79Wind Charge Cannon \u00a77(Law)"
+},
+"rodstub_wither": {
+"stack": 1,
+"glint": true,
+"name": "\u00a7r\u00a78Wither Cannon"
+},
+"slime_of_farlanders": {
+"stack": 1,
+"glint": true,
+"name": "Slime Ball of the Farlanders"
+},
+"totem_of_mafia": {
+"stack": 1,
+"glint": true,
+"name": "Totem of the Mafia"
+},
+"totem_of_null": {
+"stack": 1,
+"glint": true,
+"name": "Totem of Null"
+}
+}

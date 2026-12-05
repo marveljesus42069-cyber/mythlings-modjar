@@ -1,0 +1,8366 @@
+{
+"bat_derapchu": {
+"hp": 50,
+"atk": 9,
+"speed": 0.36,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_bat_derapchu"
+],
+"name": "Derapchu",
+"equip": [
+[
+"head",
+"minecraft:diamond_helmet"
+],
+[
+"chest",
+"minecraft:diamond_chestplate"
+],
+[
+"legs",
+"minecraft:diamond_leggings"
+],
+[
+"feet",
+"minecraft:diamond_boots"
+],
+[
+"mainhand",
+"minecraft:diamond_sword"
+]
+]
+},
+"bat_jumperwho": {
+"hp": 50,
+"atk": 9,
+"speed": 0.36,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_bat_jumperwho"
+],
+"name": "JumperWho",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:netherite_sword"
+]
+]
+},
+"bat_leowook": {
+"hp": 60,
+"atk": 10,
+"speed": 0.38,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_bat_leowook"
+],
+"name": "Leow0ok",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:netherite_sword"
+]
+]
+},
+"bat_nufuli": {
+"hp": 50,
+"atk": 9,
+"speed": 0.36,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_bat_nufuli"
+],
+"name": "Nufuli",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:netherite_sword"
+]
+]
+},
+"bat_spy": {
+"hp": 30,
+"atk": 6,
+"speed": 0.32,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/null/black"
+],
+"name": "Spy",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:netherite_sword"
+]
+]
+},
+"bat_treeleaf": {
+"hp": 40,
+"atk": 8,
+"speed": 0.34,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_bat_treeleaf"
+],
+"name": "TREELEAF2021",
+"equip": [
+[
+"head",
+"minecraft:golden_helmet"
+],
+[
+"chest",
+"minecraft:golden_chestplate"
+],
+[
+"legs",
+"minecraft:golden_leggings"
+],
+[
+"feet",
+"minecraft:golden_boots"
+],
+[
+"mainhand",
+"minecraft:golden_sword"
+]
+]
+},
+"cinder_bossstream": {
+"hp": 50,
+"atk": 9,
+"speed": 0.36,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_cinder_bossstream"
+],
+"name": "Bossstream",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:netherite_sword"
+],
+[
+"offhand",
+"minecraft:shield"
+]
+]
+},
+"cinder_flamefrags": {
+"hp": 50,
+"atk": 9,
+"speed": 0.36,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_cinder_flamefrags"
+],
+"name": "FlameFrags",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:netherite_sword"
+]
+]
+},
+"cinder_lomedy": {
+"hp": 50,
+"atk": 9,
+"speed": 0.36,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_cinder_lomedy"
+],
+"name": "Lomedy",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:netherite_sword"
+],
+[
+"offhand",
+"minecraft:shield"
+]
+]
+},
+"cinder_member": {
+"hp": 20,
+"atk": 5,
+"speed": 0.3,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/cm/skin0",
+"textures/entity/cm/skin1",
+"textures/entity/cm/skin2",
+"textures/entity/cm/skin3",
+"textures/entity/cm/skin4",
+"textures/entity/cm/skin5",
+"textures/entity/cm/skin6",
+"textures/entity/cm/skin7",
+"textures/entity/cm/skin8",
+"textures/entity/cm/skin9",
+"textures/entity/cm/skin10",
+"textures/entity/cm/skin11",
+"textures/entity/cm/skin12",
+"textures/entity/cm/skin13",
+"textures/entity/cm/skin14",
+"textures/entity/cm/skin15",
+"textures/entity/cm/skin16",
+"textures/entity/cm/skin17",
+"textures/entity/cm/skin18",
+"textures/entity/cm/skin19",
+"textures/entity/cm/skin20",
+"textures/entity/cm/skin21",
+"textures/entity/cm/skin22",
+"textures/entity/cm/skin23",
+"textures/entity/cm/skin24",
+"textures/entity/cm/skin25",
+"textures/entity/cm/skin26",
+"textures/entity/cm/skin27",
+"textures/entity/cm/skin28",
+"textures/entity/cm/skin29",
+"textures/entity/cm/skin30",
+"textures/entity/cm/skin31",
+"textures/entity/cm/skin32",
+"textures/entity/cm/skin33",
+"textures/entity/cm/skin34",
+"textures/entity/cm/skin35"
+],
+"name": "Cindercrest Member",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:netherite_sword"
+],
+[
+"offhand",
+"minecraft:shield"
+]
+]
+},
+"cinder_saparata": {
+"hp": 50,
+"atk": 9,
+"speed": 0.36,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_cinder_saparata"
+],
+"name": "saparata",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:netherite_sword"
+],
+[
+"offhand",
+"minecraft:shield"
+]
+]
+},
+"cinder_shoebilly": {
+"hp": 50,
+"atk": 9,
+"speed": 0.36,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_cinder_shoebilly"
+],
+"name": "ShoeBilly_",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:mace"
+],
+[
+"offhand",
+"minecraft:shield"
+]
+]
+},
+"clown_4blaze": {
+"hp": 50,
+"atk": 9,
+"speed": 0.36,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_clown_4blaze"
+],
+"name": "4Blaze",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:netherite_sword"
+],
+[
+"offhand",
+"minecraft:shield"
+]
+]
+},
+"clown_emberrat": {
+"hp": 50,
+"atk": 9,
+"speed": 0.36,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_clown_emberrat"
+],
+"name": "EmberRat",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:netherite_sword"
+],
+[
+"offhand",
+"minecraft:shield"
+]
+]
+},
+"clown_ferre": {
+"hp": 50,
+"atk": 9,
+"speed": 0.36,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_clown_ferre"
+],
+"name": "FerreMC",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:mace"
+],
+[
+"offhand",
+"minecraft:shield"
+]
+]
+},
+"clown_member": {
+"hp": 20,
+"atk": 5,
+"speed": 0.3,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/clown/skin0",
+"textures/entity/clown/skin1",
+"textures/entity/clown/skin2",
+"textures/entity/clown/skin3",
+"textures/entity/clown/skin4",
+"textures/entity/clown/skin5",
+"textures/entity/clown/skin6",
+"textures/entity/clown/skin7",
+"textures/entity/clown/skin8",
+"textures/entity/clown/skin9",
+"textures/entity/clown/skin10",
+"textures/entity/clown/skin11",
+"textures/entity/clown/skin12",
+"textures/entity/clown/skin13",
+"textures/entity/clown/skin14",
+"textures/entity/clown/skin15",
+"textures/entity/clown/skin16",
+"textures/entity/clown/skin17",
+"textures/entity/clown/skin18",
+"textures/entity/clown/skin19",
+"textures/entity/clown/skin20",
+"textures/entity/clown/skin21",
+"textures/entity/clown/skin22",
+"textures/entity/clown/skin23",
+"textures/entity/clown/skin24",
+"textures/entity/clown/skin25",
+"textures/entity/clown/skin26",
+"textures/entity/clown/skin27",
+"textures/entity/clown/skin28",
+"textures/entity/clown/skin29",
+"textures/entity/clown/skin30",
+"textures/entity/clown/skin31",
+"textures/entity/clown/skin32",
+"textures/entity/clown/skin33",
+"textures/entity/clown/skin34",
+"textures/entity/clown/skin35",
+"textures/entity/clown/skin36",
+"textures/entity/clown/skin37",
+"textures/entity/clown/skin38",
+"textures/entity/clown/skin39",
+"textures/entity/clown/skin40"
+],
+"name": "Nether Soldier",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:netherite_sword"
+],
+[
+"offhand",
+"minecraft:shield"
+]
+]
+},
+"clown_mugm": {
+"hp": 50,
+"atk": 9,
+"speed": 0.36,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_clown_mugm"
+],
+"name": "Mugm_",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:netherite_sword"
+],
+[
+"offhand",
+"minecraft:shield"
+]
+]
+},
+"clown_pierce": {
+"hp": 60,
+"atk": 10,
+"speed": 0.38,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_clown_pierce"
+],
+"name": "ClownPierce",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:netherite_sword"
+],
+[
+"offhand",
+"minecraft:shield"
+]
+]
+},
+"clown_shoebilly": {
+"hp": 50,
+"atk": 9,
+"speed": 0.36,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_clown_shoebilly"
+],
+"name": "ShoeBilly_",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:mace"
+],
+[
+"offhand",
+"minecraft:shield"
+]
+]
+},
+"clown_ten": {
+"hp": 40,
+"atk": 8,
+"speed": 0.34,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_clown_ten"
+],
+"name": "Ten",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:netherite_sword"
+],
+[
+"offhand",
+"minecraft:shield"
+]
+]
+},
+"clown_torrin": {
+"hp": 50,
+"atk": 9,
+"speed": 0.36,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_clown_torrin"
+],
+"name": "TorrinTheTitan",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:mace"
+],
+[
+"offhand",
+"minecraft:shield"
+]
+]
+},
+"commander": {
+"hp": 40,
+"atk": 8,
+"speed": 0.34,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/null/black"
+],
+"name": "Null Commander",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:netherite_sword"
+],
+[
+"offhand",
+"minecraft:shield"
+]
+]
+},
+"d13_derapchu": {
+"hp": 50,
+"atk": 9,
+"speed": 0.36,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_bat_derapchu"
+],
+"name": "Derapchu",
+"equip": [
+[
+"head",
+"minecraft:diamond_helmet"
+],
+[
+"chest",
+"minecraft:diamond_chestplate"
+],
+[
+"legs",
+"minecraft:diamond_leggings"
+],
+[
+"feet",
+"minecraft:diamond_boots"
+],
+[
+"mainhand",
+"minecraft:diamond_sword"
+]
+]
+},
+"d13_eggchan": {
+"hp": 60,
+"atk": 10,
+"speed": 0.38,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_egg_eggchan"
+],
+"name": "Eggchan",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:netherite_sword"
+]
+]
+},
+"d13_f1nlo": {
+"hp": 50,
+"atk": 9,
+"speed": 0.36,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_d13_f1nlo"
+],
+"name": "F1nlo",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:netherite_sword"
+],
+[
+"offhand",
+"minecraft:shield"
+]
+]
+},
+"d13_flamefrags": {
+"hp": 50,
+"atk": 9,
+"speed": 0.36,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_cinder_flamefrags"
+],
+"name": "FlameFrags",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:netherite_sword"
+]
+]
+},
+"d13_fymada": {
+"hp": 50,
+"atk": 9,
+"speed": 0.36,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_parrot_fymada"
+],
+"name": "Fymada",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:netherite_sword"
+]
+]
+},
+"d13_horace": {
+"hp": 50,
+"atk": 9,
+"speed": 0.36,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_parrot_horace"
+],
+"name": "Horace_Altman",
+"equip": [
+[
+"head",
+"minecraft:diamond_helmet"
+],
+[
+"chest",
+"minecraft:diamond_chestplate"
+],
+[
+"legs",
+"minecraft:diamond_leggings"
+],
+[
+"feet",
+"minecraft:diamond_boots"
+],
+[
+"mainhand",
+"minecraft:netherite_sword"
+]
+]
+},
+"d13_jaden": {
+"hp": 60,
+"atk": 10,
+"speed": 0.38,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_pirate_jaden"
+],
+"name": "Jaden_MAN",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:mace"
+]
+]
+},
+"d13_jumperwho": {
+"hp": 50,
+"atk": 9,
+"speed": 0.36,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_bat_jumperwho"
+],
+"name": "JumperWho",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:netherite_sword"
+]
+]
+},
+"d13_mapicc": {
+"hp": 50,
+"atk": 9,
+"speed": 0.36,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_mapicc"
+],
+"name": "Mapicc",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:netherite_sword"
+],
+[
+"offhand",
+"minecraft:shield"
+]
+]
+},
+"d13_member": {
+"hp": 24,
+"atk": 6,
+"speed": 0.32,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/d13/skin0",
+"textures/entity/d13/skin1",
+"textures/entity/d13/skin2",
+"textures/entity/d13/skin3",
+"textures/entity/d13/skin4",
+"textures/entity/d13/skin5",
+"textures/entity/d13/skin6",
+"textures/entity/d13/skin7",
+"textures/entity/d13/skin8",
+"textures/entity/d13/skin9",
+"textures/entity/d13/skin10",
+"textures/entity/d13/skin11",
+"textures/entity/d13/skin12",
+"textures/entity/d13/skin13",
+"textures/entity/d13/skin14",
+"textures/entity/d13/skin15",
+"textures/entity/d13/skin16",
+"textures/entity/d13/skin17",
+"textures/entity/d13/skin18",
+"textures/entity/d13/skin19",
+"textures/entity/d13/skin20",
+"textures/entity/d13/skin21",
+"textures/entity/d13/skin22",
+"textures/entity/d13/skin23",
+"textures/entity/d13/skin24",
+"textures/entity/d13/skin25",
+"textures/entity/d13/skin26",
+"textures/entity/d13/skin27",
+"textures/entity/d13/skin28",
+"textures/entity/d13/skin29",
+"textures/entity/d13/skin30",
+"textures/entity/d13/skin31",
+"textures/entity/d13/skin32",
+"textures/entity/d13/skin33",
+"textures/entity/d13/skin34",
+"textures/entity/d13/skin35",
+"textures/entity/d13/skin36",
+"textures/entity/d13/skin37",
+"textures/entity/d13/skin38",
+"textures/entity/d13/skin39",
+"textures/entity/d13/skin40",
+"textures/entity/d13/skin41",
+"textures/entity/d13/skin42",
+"textures/entity/d13/skin43",
+"textures/entity/d13/skin44",
+"textures/entity/d13/skin45",
+"textures/entity/d13/skin46",
+"textures/entity/d13/skin47",
+"textures/entity/d13/skin48",
+"textures/entity/d13/skin49",
+"textures/entity/d13/skin50",
+"textures/entity/d13/skin51",
+"textures/entity/d13/skin52",
+"textures/entity/d13/skin53",
+"textures/entity/d13/skin54",
+"textures/entity/d13/skin55",
+"textures/entity/d13/skin56",
+"textures/entity/d13/skin57",
+"textures/entity/d13/skin58",
+"textures/entity/d13/skin59",
+"textures/entity/d13/skin60",
+"textures/entity/d13/skin61",
+"textures/entity/d13/skin62",
+"textures/entity/d13/skin63",
+"textures/entity/d13/skin64",
+"textures/entity/d13/skin65",
+"textures/entity/d13/skin66",
+"textures/entity/d13/skin67",
+"textures/entity/d13/skin68",
+"textures/entity/d13/skin69",
+"textures/entity/d13/skin70",
+"textures/entity/d13/skin71",
+"textures/entity/d13/skin72",
+"textures/entity/d13/skin73",
+"textures/entity/d13/skin74",
+"textures/entity/d13/skin75",
+"textures/entity/d13/skin76",
+"textures/entity/d13/skin77",
+"textures/entity/d13/skin78",
+"textures/entity/d13/skin79",
+"textures/entity/d13/skin80",
+"textures/entity/d13/skin81",
+"textures/entity/d13/skin82",
+"textures/entity/d13/skin83",
+"textures/entity/d13/skin84",
+"textures/entity/d13/skin85",
+"textures/entity/d13/skin86",
+"textures/entity/d13/skin87",
+"textures/entity/d13/skin88",
+"textures/entity/d13/skin89",
+"textures/entity/d13/skin90",
+"textures/entity/d13/skin91",
+"textures/entity/d13/skin92",
+"textures/entity/d13/skin93",
+"textures/entity/d13/skin94",
+"textures/entity/d13/skin95",
+"textures/entity/d13/skin96",
+"textures/entity/d13/skin97",
+"textures/entity/d13/skin98",
+"textures/entity/d13/skin99",
+"textures/entity/d13/skin100",
+"textures/entity/d13/skin101",
+"textures/entity/d13/skin102",
+"textures/entity/d13/skin103",
+"textures/entity/d13/skin104",
+"textures/entity/d13/skin105",
+"textures/entity/d13/skin106",
+"textures/entity/d13/skin107",
+"textures/entity/d13/skin108",
+"textures/entity/d13/skin109",
+"textures/entity/d13/skin110",
+"textures/entity/d13/skin111",
+"textures/entity/d13/skin112",
+"textures/entity/d13/skin113",
+"textures/entity/d13/skin114",
+"textures/entity/d13/skin115",
+"textures/entity/d13/skin116"
+],
+"name": "District 13 Member",
+"equip": [
+[
+"head",
+"minecraft:diamond_helmet"
+],
+[
+"chest",
+"minecraft:diamond_chestplate"
+],
+[
+"legs",
+"minecraft:diamond_leggings"
+],
+[
+"feet",
+"minecraft:diamond_boots"
+],
+[
+"mainhand",
+"minecraft:diamond_sword"
+],
+[
+"offhand",
+"minecraft:shield"
+]
+]
+},
+"d13_minutetech": {
+"hp": 50,
+"atk": 9,
+"speed": 0.36,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_parrot_minutetech"
+],
+"name": "MinuteTech",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:mace"
+]
+]
+},
+"d13_parrotx2": {
+"hp": 60,
+"atk": 10,
+"speed": 0.4,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_d13_parrotx2"
+],
+"name": "ParrotX2",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:netherite_sword"
+],
+[
+"offhand",
+"minecraft:shield"
+]
+]
+},
+"d13_princezam": {
+"hp": 60,
+"atk": 10,
+"speed": 0.38,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/zamp/skin0",
+"textures/entity/zamp/skin1",
+"textures/entity/zamp/skin2",
+"textures/entity/zamp/skin3",
+"textures/entity/zamp/skin4",
+"textures/entity/zamp/skin5"
+],
+"name": "PrinceZam",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:netherite_sword"
+]
+]
+},
+"d13_r4trick": {
+"hp": 50,
+"atk": 9,
+"speed": 0.36,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_d13_r4trick"
+],
+"name": "R4trick",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:netherite_sword"
+],
+[
+"offhand",
+"minecraft:shield"
+]
+]
+},
+"d13_rekrap2": {
+"hp": 50,
+"atk": 9,
+"speed": 0.36,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_d13_rekrap2"
+],
+"name": "rekrap2",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:netherite_sword"
+],
+[
+"offhand",
+"minecraft:shield"
+]
+]
+},
+"d13_spoke": {
+"hp": 50,
+"atk": 9,
+"speed": 0.36,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_d13_spoke"
+],
+"name": "SpokeIsHere",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:netherite_sword"
+]
+]
+},
+"d13_theobald": {
+"hp": 50,
+"atk": 9,
+"speed": 0.36,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_parrot_theobald"
+],
+"name": "TheobaldTheBird",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:netherite_sword"
+],
+[
+"mainhand",
+"minecraft:crossbow"
+]
+]
+},
+"d13_wato": {
+"hp": 40,
+"atk": 8,
+"speed": 0.34,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_egg_wato1876"
+],
+"name": "Wato1876",
+"equip": [
+[
+"head",
+"minecraft:turtle_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:netherite_sword"
+]
+]
+},
+"d13_wemmbu": {
+"hp": 50,
+"atk": 9,
+"speed": 0.36,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_egg_wemmbu"
+],
+"name": "Wemmbu",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:mace"
+]
+]
+},
+"d13_wifies": {
+"hp": 60,
+"atk": 10,
+"speed": 0.38,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_d13_wifies"
+],
+"name": "Wifies",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:netherite_sword"
+],
+[
+"offhand",
+"minecraft:shield"
+]
+]
+},
+"director_itzrealme": {
+"hp": 50,
+"atk": 10,
+"speed": 0.4,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_director_itzrealme"
+],
+"name": "ItzRealMe",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:netherite_sword"
+]
+]
+},
+"director_member": {
+"hp": 30,
+"atk": 6,
+"speed": 0.32,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/null/black"
+],
+"name": "Director Member",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:netherite_sword"
+]
+]
+},
+"director_mrcube6": {
+"hp": 50,
+"atk": 9,
+"speed": 0.36,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_director_mrcube6"
+],
+"name": "MrCube6",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:netherite_sword"
+]
+]
+},
+"director_truoriginal": {
+"hp": 80,
+"atk": 11,
+"speed": 0.36,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_director_truoriginal"
+],
+"name": "TruOriginal",
+"equip": [
+[
+"mainhand",
+"minecraft:netherite_sword"
+]
+]
+},
+"director_truoriginal_clone": {
+"hp": 30,
+"atk": 7,
+"speed": 0.34,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_director_truoriginal_clone"
+],
+"name": "TruOriginal",
+"equip": [
+[
+"mainhand",
+"minecraft:netherite_sword"
+]
+]
+},
+"director_wifies": {
+"hp": 60,
+"atk": 10,
+"speed": 0.38,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_director_wifies"
+],
+"name": "Wifies",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:netherite_sword"
+]
+]
+},
+"egg_arcn": {
+"hp": 50,
+"atk": 9,
+"speed": 0.36,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_egg_arcn"
+],
+"name": "Arcn",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:netherite_sword"
+]
+]
+},
+"egg_dione4k": {
+"hp": 40,
+"atk": 8,
+"speed": 0.34,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_egg_dione4k"
+],
+"name": "Dione4K",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:netherite_sword"
+]
+]
+},
+"egg_eggchan": {
+"hp": 60,
+"atk": 10,
+"speed": 0.38,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_egg_eggchan"
+],
+"name": "Eggchan",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:netherite_sword"
+]
+]
+},
+"egg_kenadian_a": {
+"hp": 40,
+"atk": 8,
+"speed": 0.34,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_egg_kenadian_a"
+],
+"name": "_Kenadian_",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:netherite_sword"
+]
+]
+},
+"egg_kenadian_b": {
+"hp": 40,
+"atk": 8,
+"speed": 0.34,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_egg_kenadian_b"
+],
+"name": "_Kenadian_",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:netherite_sword"
+]
+]
+},
+"egg_soldier": {
+"hp": 30,
+"atk": 6,
+"speed": 0.32,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/egg/skin0",
+"textures/entity/egg/skin1",
+"textures/entity/egg/skin2",
+"textures/entity/egg/skin3",
+"textures/entity/egg/skin4",
+"textures/entity/egg/skin5",
+"textures/entity/egg/skin6",
+"textures/entity/egg/skin7",
+"textures/entity/egg/skin8",
+"textures/entity/egg/skin9"
+],
+"name": "Eggchan Soldier",
+"equip": [
+[
+"head",
+"minecraft:diamond_helmet"
+],
+[
+"chest",
+"minecraft:diamond_chestplate"
+],
+[
+"legs",
+"minecraft:diamond_leggings"
+],
+[
+"feet",
+"minecraft:diamond_boots"
+],
+[
+"mainhand",
+"minecraft:diamond_sword"
+]
+]
+},
+"egg_spongs": {
+"hp": 40,
+"atk": 8,
+"speed": 0.34,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_egg_spongs"
+],
+"name": "Spongs",
+"equip": [
+[
+"chest",
+"minecraft:leather_chestplate"
+],
+[
+"legs",
+"minecraft:golden_leggings"
+],
+[
+"feet",
+"minecraft:leather_boots"
+],
+[
+"mainhand",
+"minecraft:golden_sword"
+]
+]
+},
+"egg_wato1876": {
+"hp": 40,
+"atk": 8,
+"speed": 0.34,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_egg_wato1876"
+],
+"name": "Wato1876",
+"equip": [
+[
+"head",
+"minecraft:turtle_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:netherite_sword"
+]
+]
+},
+"egg_wemmbu": {
+"hp": 50,
+"atk": 9,
+"speed": 0.36,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_egg_wemmbu"
+],
+"name": "Wemmbu",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:mace"
+]
+]
+},
+"elite_law_man": {
+"hp": 30,
+"atk": 7,
+"speed": 0.32,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/skin0",
+"textures/entity/law/skin1",
+"textures/entity/law/skin2",
+"textures/entity/law/skin3",
+"textures/entity/law/skin4",
+"textures/entity/law/skin5",
+"textures/entity/law/skin6",
+"textures/entity/law/skin7",
+"textures/entity/law/skin8",
+"textures/entity/law/skin9",
+"textures/entity/law/skin10",
+"textures/entity/law/skin11",
+"textures/entity/law/skin12",
+"textures/entity/law/skin13",
+"textures/entity/law/skin14",
+"textures/entity/law/skin15",
+"textures/entity/law/skin16",
+"textures/entity/law/skin17",
+"textures/entity/law/skin18",
+"textures/entity/law/skin19",
+"textures/entity/law/skin20",
+"textures/entity/law/skin21",
+"textures/entity/law/skin22",
+"textures/entity/law/skin23",
+"textures/entity/law/skin24",
+"textures/entity/law/skin25",
+"textures/entity/law/skin26",
+"textures/entity/law/skin27",
+"textures/entity/law/skin28",
+"textures/entity/law/skin29",
+"textures/entity/law/skin30",
+"textures/entity/law/skin31",
+"textures/entity/law/skin32",
+"textures/entity/law/skin33",
+"textures/entity/law/skin34",
+"textures/entity/law/skin35",
+"textures/entity/law/skin36",
+"textures/entity/law/skin37",
+"textures/entity/law/skin38",
+"textures/entity/law/skin39",
+"textures/entity/law/skin40",
+"textures/entity/law/skin41",
+"textures/entity/law/skin42",
+"textures/entity/law/skin43",
+"textures/entity/law/skin44",
+"textures/entity/law/skin45",
+"textures/entity/law/skin46",
+"textures/entity/law/skin47",
+"textures/entity/law/skin48",
+"textures/entity/law/skin49",
+"textures/entity/law/skin50",
+"textures/entity/law/skin51",
+"textures/entity/law/skin52",
+"textures/entity/law/skin53",
+"textures/entity/law/skin54",
+"textures/entity/law/skin55",
+"textures/entity/law/skin56",
+"textures/entity/law/skin57",
+"textures/entity/law/skin58",
+"textures/entity/law/skin59",
+"textures/entity/law/skin60",
+"textures/entity/law/skin61",
+"textures/entity/law/skin62",
+"textures/entity/law/skin63",
+"textures/entity/law/skin64",
+"textures/entity/law/skin65",
+"textures/entity/law/skin66",
+"textures/entity/law/skin67",
+"textures/entity/law/skin68",
+"textures/entity/law/skin69",
+"textures/entity/law/skin70",
+"textures/entity/law/skin71",
+"textures/entity/law/skin72",
+"textures/entity/law/skin73",
+"textures/entity/law/skin74",
+"textures/entity/law/skin75",
+"textures/entity/law/skin76",
+"textures/entity/law/skin77",
+"textures/entity/law/skin78",
+"textures/entity/law/skin79",
+"textures/entity/law/skin80"
+],
+"name": "Elite Law Man",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:netherite_sword"
+],
+[
+"offhand",
+"minecraft:shield"
+]
+]
+},
+"elytra_commander": {
+"hp": 40,
+"atk": 8,
+"speed": 0.34,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/null/black"
+],
+"name": "Null Elytra Commander",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:mace"
+],
+[
+"offhand",
+"minecraft:shield"
+]
+]
+},
+"end_baablu": {
+"hp": 50,
+"atk": 9,
+"speed": 0.36,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_end_baablu"
+],
+"name": "Baablu",
+"equip": [
+[
+"head",
+"minecraft:diamond_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:diamond_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:netherite_sword"
+],
+[
+"offhand",
+"minecraft:shield"
+]
+]
+},
+"end_bodyguard": {
+"hp": 40,
+"atk": 8,
+"speed": 0.34,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/guard/skin0",
+"textures/entity/guard/skin1",
+"textures/entity/guard/skin2",
+"textures/entity/guard/skin3"
+],
+"name": "TimeDeo's Bodyguard",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:netherite_sword"
+],
+[
+"offhand",
+"minecraft:shield"
+]
+]
+},
+"end_chungy": {
+"hp": 30,
+"atk": 6,
+"speed": 0.32,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/farl/skin0",
+"textures/entity/farl/skin1",
+"textures/entity/farl/skin2",
+"textures/entity/farl/skin3",
+"textures/entity/farl/skin4",
+"textures/entity/farl/skin5",
+"textures/entity/farl/skin6",
+"textures/entity/farl/skin7",
+"textures/entity/farl/skin8",
+"textures/entity/farl/skin9",
+"textures/entity/farl/skin10",
+"textures/entity/farl/skin11",
+"textures/entity/farl/skin12",
+"textures/entity/farl/skin13",
+"textures/entity/farl/skin14",
+"textures/entity/farl/skin15",
+"textures/entity/farl/skin16",
+"textures/entity/farl/skin17",
+"textures/entity/farl/skin18",
+"textures/entity/farl/skin19",
+"textures/entity/farl/skin20",
+"textures/entity/farl/skin21",
+"textures/entity/farl/skin22"
+],
+"name": "MinerMan's Chungy",
+"equip": [
+[
+"head",
+"minecraft:diamond_helmet"
+],
+[
+"chest",
+"minecraft:diamond_chestplate"
+],
+[
+"legs",
+"minecraft:diamond_leggings"
+],
+[
+"feet",
+"minecraft:diamond_boots"
+],
+[
+"mainhand",
+"minecraft:diamond_sword"
+],
+[
+"offhand",
+"minecraft:shield"
+]
+]
+},
+"end_dukevael": {
+"hp": 50,
+"atk": 9,
+"speed": 0.36,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_end_dukevael"
+],
+"name": "DukeVael",
+"equip": [
+[
+"head",
+"minecraft:diamond_helmet"
+],
+[
+"chest",
+"minecraft:diamond_chestplate"
+],
+[
+"legs",
+"minecraft:diamond_leggings"
+],
+[
+"feet",
+"minecraft:diamond_boots"
+],
+[
+"mainhand",
+"minecraft:netherite_sword"
+],
+[
+"offhand",
+"minecraft:shield"
+]
+]
+},
+"end_fantst": {
+"hp": 50,
+"atk": 9,
+"speed": 0.36,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_end_fantst"
+],
+"name": "Fantst",
+"equip": [
+[
+"head",
+"minecraft:diamond_helmet"
+],
+[
+"chest",
+"minecraft:diamond_chestplate"
+],
+[
+"legs",
+"minecraft:diamond_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:netherite_sword"
+],
+[
+"offhand",
+"minecraft:shield"
+]
+]
+},
+"end_minerman": {
+"hp": 50,
+"atk": 9,
+"speed": 0.36,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_end_minerman"
+],
+"name": "MinerMan",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:netherite_sword"
+],
+[
+"offhand",
+"minecraft:shield"
+]
+]
+},
+"end_soldier": {
+"hp": 30,
+"atk": 6,
+"speed": 0.32,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/ven/skin0",
+"textures/entity/ven/skin1",
+"textures/entity/ven/skin2",
+"textures/entity/ven/skin3",
+"textures/entity/ven/skin4",
+"textures/entity/ven/skin5",
+"textures/entity/ven/skin6",
+"textures/entity/ven/skin7",
+"textures/entity/ven/skin8",
+"textures/entity/ven/skin9",
+"textures/entity/ven/skin10",
+"textures/entity/ven/skin11",
+"textures/entity/ven/skin12",
+"textures/entity/ven/skin13",
+"textures/entity/ven/skin14",
+"textures/entity/ven/skin15",
+"textures/entity/ven/skin16",
+"textures/entity/ven/skin17",
+"textures/entity/ven/skin18",
+"textures/entity/ven/skin19",
+"textures/entity/ven/skin20",
+"textures/entity/ven/skin21",
+"textures/entity/ven/skin22",
+"textures/entity/ven/skin23",
+"textures/entity/ven/skin24",
+"textures/entity/ven/skin25",
+"textures/entity/ven/skin26",
+"textures/entity/ven/skin27",
+"textures/entity/ven/skin28"
+],
+"name": "End Soldier",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:netherite_sword"
+],
+[
+"offhand",
+"minecraft:shield"
+]
+]
+},
+"end_timedeo": {
+"hp": 60,
+"atk": 10,
+"speed": 0.38,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_end_timedeo"
+],
+"name": "TimeDeo",
+"equip": []
+},
+"end_voidmoon": {
+"hp": 50,
+"atk": 9,
+"speed": 0.36,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_end_voidmoon"
+],
+"name": "VoidMoon",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:netherite_sword"
+]
+]
+},
+"farl_cookie": {
+"hp": 30,
+"atk": 7,
+"speed": 0.32,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/farl/skin0",
+"textures/entity/farl/skin1",
+"textures/entity/farl/skin2",
+"textures/entity/farl/skin3",
+"textures/entity/farl/skin4",
+"textures/entity/farl/skin5",
+"textures/entity/farl/skin6",
+"textures/entity/farl/skin7",
+"textures/entity/farl/skin8",
+"textures/entity/farl/skin9",
+"textures/entity/farl/skin10",
+"textures/entity/farl/skin11",
+"textures/entity/farl/skin12",
+"textures/entity/farl/skin13",
+"textures/entity/farl/skin14",
+"textures/entity/farl/skin15",
+"textures/entity/farl/skin16",
+"textures/entity/farl/skin17",
+"textures/entity/farl/skin18",
+"textures/entity/farl/skin19",
+"textures/entity/farl/skin20",
+"textures/entity/farl/skin21",
+"textures/entity/farl/skin22"
+],
+"name": "Cookie Farlander",
+"equip": [
+[
+"head",
+"minecraft:diamond_helmet"
+],
+[
+"chest",
+"minecraft:diamond_chestplate"
+],
+[
+"legs",
+"minecraft:diamond_leggings"
+],
+[
+"feet",
+"minecraft:diamond_boots"
+],
+[
+"mainhand",
+"minecraft:diamond_sword"
+],
+[
+"offhand",
+"minecraft:shield"
+]
+]
+},
+"farl_cookiebunsquat": {
+"hp": 60,
+"atk": 10,
+"speed": 0.38,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_farl_cookiebunsquat"
+],
+"name": "CookieBunsquat",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:netherite_sword"
+]
+]
+},
+"farl_magickarthur": {
+"hp": 40,
+"atk": 8,
+"speed": 0.36,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_farl_magickarthur"
+],
+"name": "MagickArthur",
+"equip": []
+},
+"farl_planetlord": {
+"hp": 50,
+"atk": 9,
+"speed": 0.36,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_farl_planetlord"
+],
+"name": "PlanetLord",
+"equip": [
+[
+"head",
+"minecraft:chainmail_helmet"
+],
+[
+"chest",
+"minecraft:chainmail_chestplate"
+],
+[
+"legs",
+"minecraft:chainmail_leggings"
+],
+[
+"feet",
+"minecraft:chainmail_boots"
+],
+[
+"mainhand",
+"minecraft:diamond_sword"
+],
+[
+"offhand",
+"minecraft:shield"
+]
+]
+},
+"farl_village": {
+"hp": 24,
+"atk": 6,
+"speed": 0.32,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/farl/skin0",
+"textures/entity/farl/skin1",
+"textures/entity/farl/skin2",
+"textures/entity/farl/skin3",
+"textures/entity/farl/skin4",
+"textures/entity/farl/skin5",
+"textures/entity/farl/skin6",
+"textures/entity/farl/skin7",
+"textures/entity/farl/skin8",
+"textures/entity/farl/skin9",
+"textures/entity/farl/skin10",
+"textures/entity/farl/skin11",
+"textures/entity/farl/skin12",
+"textures/entity/farl/skin13",
+"textures/entity/farl/skin14",
+"textures/entity/farl/skin15",
+"textures/entity/farl/skin16",
+"textures/entity/farl/skin17",
+"textures/entity/farl/skin18",
+"textures/entity/farl/skin19",
+"textures/entity/farl/skin20",
+"textures/entity/farl/skin21",
+"textures/entity/farl/skin22"
+],
+"name": "Village Farlander",
+"equip": [
+[
+"head",
+"minecraft:chainmail_helmet"
+],
+[
+"chest",
+"minecraft:chainmail_chestplate"
+],
+[
+"legs",
+"minecraft:chainmail_leggings"
+],
+[
+"feet",
+"minecraft:chainmail_boots"
+],
+[
+"mainhand",
+"minecraft:diamond_sword"
+],
+[
+"offhand",
+"minecraft:shield"
+]
+]
+},
+"general": {
+"hp": 30,
+"atk": 7,
+"speed": 0.32,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/null/black"
+],
+"name": "Null General",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:netherite_sword"
+],
+[
+"offhand",
+"minecraft:shield"
+]
+]
+},
+"jamatop": {
+"hp": 50,
+"atk": 9,
+"speed": 0.36,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_jamatop"
+],
+"name": "JamatoP",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:netherite_sword"
+]
+]
+},
+"law_deputy_ace": {
+"hp": 50,
+"atk": 9,
+"speed": 0.36,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_law_deputy_ace"
+],
+"name": "Deputy_Ace",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:netherite_sword"
+],
+[
+"offhand",
+"minecraft:shield"
+]
+]
+},
+"law_godofwar": {
+"hp": 50,
+"atk": 12,
+"speed": 0.42,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_law_godofwar"
+],
+"name": "TheG0DofWar",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:netherite_sword"
+],
+[
+"offhand",
+"minecraft:shield"
+]
+]
+},
+"law_lettucek_new": {
+"hp": 50,
+"atk": 9,
+"speed": 0.36,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_law_lettucek_new"
+],
+"name": "LettuceK",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:mace"
+],
+[
+"offhand",
+"minecraft:shield"
+]
+]
+},
+"law_lettucek_old": {
+"hp": 50,
+"atk": 9,
+"speed": 0.36,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_law_lettucek_old"
+],
+"name": "LettuceK",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:mace"
+],
+[
+"offhand",
+"minecraft:shield"
+]
+]
+},
+"law_man": {
+"hp": 20,
+"atk": 5,
+"speed": 0.3,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/skin0",
+"textures/entity/law/skin1",
+"textures/entity/law/skin2",
+"textures/entity/law/skin3",
+"textures/entity/law/skin4",
+"textures/entity/law/skin5",
+"textures/entity/law/skin6",
+"textures/entity/law/skin7",
+"textures/entity/law/skin8",
+"textures/entity/law/skin9",
+"textures/entity/law/skin10",
+"textures/entity/law/skin11",
+"textures/entity/law/skin12",
+"textures/entity/law/skin13",
+"textures/entity/law/skin14",
+"textures/entity/law/skin15",
+"textures/entity/law/skin16",
+"textures/entity/law/skin17",
+"textures/entity/law/skin18",
+"textures/entity/law/skin19",
+"textures/entity/law/skin20",
+"textures/entity/law/skin21",
+"textures/entity/law/skin22",
+"textures/entity/law/skin23",
+"textures/entity/law/skin24",
+"textures/entity/law/skin25",
+"textures/entity/law/skin26",
+"textures/entity/law/skin27",
+"textures/entity/law/skin28",
+"textures/entity/law/skin29",
+"textures/entity/law/skin30",
+"textures/entity/law/skin31",
+"textures/entity/law/skin32",
+"textures/entity/law/skin33",
+"textures/entity/law/skin34",
+"textures/entity/law/skin35",
+"textures/entity/law/skin36",
+"textures/entity/law/skin37",
+"textures/entity/law/skin38",
+"textures/entity/law/skin39",
+"textures/entity/law/skin40",
+"textures/entity/law/skin41",
+"textures/entity/law/skin42",
+"textures/entity/law/skin43",
+"textures/entity/law/skin44",
+"textures/entity/law/skin45",
+"textures/entity/law/skin46",
+"textures/entity/law/skin47",
+"textures/entity/law/skin48",
+"textures/entity/law/skin49",
+"textures/entity/law/skin50",
+"textures/entity/law/skin51",
+"textures/entity/law/skin52",
+"textures/entity/law/skin53",
+"textures/entity/law/skin54",
+"textures/entity/law/skin55",
+"textures/entity/law/skin56",
+"textures/entity/law/skin57",
+"textures/entity/law/skin58",
+"textures/entity/law/skin59",
+"textures/entity/law/skin60",
+"textures/entity/law/skin61",
+"textures/entity/law/skin62",
+"textures/entity/law/skin63",
+"textures/entity/law/skin64",
+"textures/entity/law/skin65",
+"textures/entity/law/skin66",
+"textures/entity/law/skin67",
+"textures/entity/law/skin68",
+"textures/entity/law/skin69",
+"textures/entity/law/skin70",
+"textures/entity/law/skin71",
+"textures/entity/law/skin72",
+"textures/entity/law/skin73",
+"textures/entity/law/skin74",
+"textures/entity/law/skin75",
+"textures/entity/law/skin76",
+"textures/entity/law/skin77",
+"textures/entity/law/skin78",
+"textures/entity/law/skin79",
+"textures/entity/law/skin80"
+],
+"name": "Law Man",
+"equip": [
+[
+"head",
+"minecraft:diamond_helmet"
+],
+[
+"chest",
+"minecraft:diamond_chestplate"
+],
+[
+"legs",
+"minecraft:diamond_leggings"
+],
+[
+"feet",
+"minecraft:diamond_boots"
+],
+[
+"mainhand",
+"minecraft:diamond_sword"
+],
+[
+"offhand",
+"minecraft:shield"
+]
+]
+},
+"law_morrow": {
+"hp": 50,
+"atk": 9,
+"speed": 0.36,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_law_morrow"
+],
+"name": "Morr0w_",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:netherite_sword"
+],
+[
+"offhand",
+"minecraft:shield"
+]
+]
+},
+"law_orioncat": {
+"hp": 50,
+"atk": 9,
+"speed": 0.36,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_law_orioncat"
+],
+"name": "OrionCat",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:netherite_sword"
+],
+[
+"offhand",
+"minecraft:shield"
+]
+]
+},
+"law_oroboros": {
+"hp": 50,
+"atk": 9,
+"speed": 0.36,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_law_oroboros"
+],
+"name": "the_Oroboros",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:crossbow"
+],
+[
+"offhand",
+"minecraft:shield"
+]
+]
+},
+"law_reginald": {
+"hp": 30,
+"atk": 7,
+"speed": 0.32,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_law_reginald"
+],
+"name": "ReginaldVonBacon",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:netherite_sword"
+],
+[
+"offhand",
+"minecraft:shield"
+]
+]
+},
+"law_sargelaw": {
+"hp": 50,
+"atk": 9,
+"speed": 0.36,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_law_sargelaw"
+],
+"name": "SargeLAW",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:netherite_sword"
+],
+[
+"offhand",
+"minecraft:shield"
+]
+]
+},
+"law_sargeraxby": {
+"hp": 50,
+"atk": 9,
+"speed": 0.36,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_law_sargeraxby"
+],
+"name": "SargeRaxby",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:netherite_sword"
+],
+[
+"offhand",
+"minecraft:shield"
+]
+]
+},
+"law_spepticle": {
+"hp": 30,
+"atk": 7,
+"speed": 0.32,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_law_spepticle"
+],
+"name": "Spepticle",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:netherite_sword"
+],
+[
+"offhand",
+"minecraft:shield"
+]
+]
+},
+"law_swight": {
+"hp": 50,
+"atk": 9,
+"speed": 0.36,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_law_swight"
+],
+"name": "Swight",
+"equip": [
+[
+"head",
+"minecraft:diamond_helmet"
+],
+[
+"chest",
+"minecraft:diamond_chestplate"
+],
+[
+"legs",
+"minecraft:diamond_leggings"
+],
+[
+"feet",
+"minecraft:diamond_boots"
+],
+[
+"mainhand",
+"minecraft:netherite_sword"
+],
+[
+"offhand",
+"minecraft:shield"
+]
+]
+},
+"law_venthatguy": {
+"hp": 50,
+"atk": 9,
+"speed": 0.36,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_law_venthatguy"
+],
+"name": "_venthatguy",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:mace"
+],
+[
+"offhand",
+"minecraft:shield"
+]
+]
+},
+"mafia_ashwagg": {
+"hp": 60,
+"atk": 1,
+"speed": 0.3,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_mafia_ashwagg"
+],
+"name": "ashwagg",
+"equip": []
+},
+"mafia_clownpierce": {
+"hp": 60,
+"atk": 10,
+"speed": 0.38,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_mafia_clownpierce"
+],
+"name": "ClownPierce",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:netherite_sword"
+]
+]
+},
+"mafia_cocomelon": {
+"hp": 50,
+"atk": 9,
+"speed": 0.36,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/null/black"
+],
+"name": "Cocomelon2",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:mace"
+]
+]
+},
+"mafia_copper": {
+"hp": 30,
+"atk": 6,
+"speed": 0.32,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/null/black"
+],
+"name": "Mafia Copper",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:netherite_sword"
+]
+]
+},
+"mafia_crystzx": {
+"hp": 50,
+"atk": 9,
+"speed": 0.36,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/null/black"
+],
+"name": "Crystzx",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:mace"
+]
+]
+},
+"mafia_ferremc": {
+"hp": 50,
+"atk": 9,
+"speed": 0.36,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_mafia_ferremc"
+],
+"name": "FerreMC",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:mace"
+]
+]
+},
+"mafia_flamefrags": {
+"hp": 50,
+"atk": 9,
+"speed": 0.36,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/null/black"
+],
+"name": "FlameFrags",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:netherite_sword"
+]
+]
+},
+"mafia_gold": {
+"hp": 34,
+"atk": 7,
+"speed": 0.35,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/null/black"
+],
+"name": "Mafia Gold",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:netherite_sword"
+]
+]
+},
+"mafia_iqcniq": {
+"hp": 50,
+"atk": 9,
+"speed": 0.36,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/null/black"
+],
+"name": "Iqcniq",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:mace"
+]
+]
+},
+"mafia_iron": {
+"hp": 30,
+"atk": 6,
+"speed": 0.34,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/null/black"
+],
+"name": "Mafia Iron",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:netherite_sword"
+]
+]
+},
+"mafia_marlowww": {
+"hp": 50,
+"atk": 9,
+"speed": 0.36,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_mafia_marlowww"
+],
+"name": "Marlowww",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:mace"
+]
+]
+},
+"mafia_minutetech": {
+"hp": 50,
+"atk": 9,
+"speed": 0.36,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/null/black"
+],
+"name": "MinuteTech",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:mace"
+]
+]
+},
+"mafia_mp6": {
+"hp": 50,
+"atk": 9,
+"speed": 0.36,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/null/black"
+],
+"name": "mp6",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:mace"
+]
+]
+},
+"mafia_quackenstein": {
+"hp": 50,
+"atk": 9,
+"speed": 0.36,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/null/black"
+],
+"name": "Quackenstein123",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:mace"
+]
+]
+},
+"mafia_squiddo": {
+"hp": 40,
+"atk": 8,
+"speed": 0.34,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_mafia_squiddo"
+],
+"name": "Squiddo",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:netherite_sword"
+]
+]
+},
+"mafia_untrimmed": {
+"hp": 30,
+"atk": 6,
+"speed": 0.32,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/null/black"
+],
+"name": "Mafia Untrimmed",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:netherite_sword"
+]
+]
+},
+"mafia_venom": {
+"hp": 50,
+"atk": 9,
+"speed": 0.36,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/null/black"
+],
+"name": "VEN0M",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:mace"
+]
+]
+},
+"mafia_wyll": {
+"hp": 50,
+"atk": 9,
+"speed": 0.36,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_mafia_wyll"
+],
+"name": "WyLL_",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:netherite_sword"
+]
+]
+},
+"mapicc": {
+"hp": 50,
+"atk": 9,
+"speed": 0.36,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_mapicc"
+],
+"name": "Mapicc",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:netherite_sword"
+],
+[
+"offhand",
+"minecraft:shield"
+]
+]
+},
+"mist_flowtives": {
+"hp": 50,
+"atk": 9,
+"speed": 0.36,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_mist_flowtives"
+],
+"name": "Flowtives",
+"equip": [
+[
+"head",
+"minecraft:diamond_helmet"
+],
+[
+"chest",
+"minecraft:diamond_chestplate"
+],
+[
+"legs",
+"minecraft:diamond_leggings"
+],
+[
+"feet",
+"minecraft:diamond_boots"
+],
+[
+"mainhand",
+"minecraft:netherite_sword"
+]
+]
+},
+"mist_member": {
+"hp": 20,
+"atk": 5,
+"speed": 0.3,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/mist/skin0",
+"textures/entity/mist/skin1",
+"textures/entity/mist/skin2",
+"textures/entity/mist/skin3",
+"textures/entity/mist/skin4",
+"textures/entity/mist/skin5",
+"textures/entity/mist/skin6",
+"textures/entity/mist/skin7",
+"textures/entity/mist/skin8",
+"textures/entity/mist/skin9",
+"textures/entity/mist/skin10",
+"textures/entity/mist/skin11",
+"textures/entity/mist/skin12",
+"textures/entity/mist/skin13",
+"textures/entity/mist/skin14",
+"textures/entity/mist/skin15",
+"textures/entity/mist/skin16",
+"textures/entity/mist/skin17"
+],
+"name": "Mist Member",
+"equip": [
+[
+"head",
+"minecraft:diamond_helmet"
+],
+[
+"chest",
+"minecraft:diamond_chestplate"
+],
+[
+"legs",
+"minecraft:diamond_leggings"
+],
+[
+"feet",
+"minecraft:diamond_boots"
+],
+[
+"mainhand",
+"minecraft:diamond_sword"
+]
+]
+},
+"mist_mistrul": {
+"hp": 50,
+"atk": 9,
+"speed": 0.36,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_mist_mistrul"
+],
+"name": "Mistrul",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:mace"
+]
+]
+},
+"nfriend": {
+"hp": 20,
+"atk": 5,
+"speed": 0.3,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/null/black"
+],
+"name": "Null Friend",
+"equip": []
+},
+"null": {
+"hp": 20,
+"atk": 5,
+"speed": 0.3,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/null/black"
+],
+"name": "Null",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:netherite_sword"
+],
+[
+"offhand",
+"minecraft:shield"
+]
+]
+},
+"parrot_4cvit": {
+"hp": 50,
+"atk": 9,
+"speed": 0.36,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_parrot_4cvit"
+],
+"name": "4CVIT",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:netherite_sword"
+]
+]
+},
+"parrot_bandit": {
+"hp": 20,
+"atk": 5,
+"speed": 0.3,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/band/skin0",
+"textures/entity/band/skin1",
+"textures/entity/band/skin2",
+"textures/entity/band/skin3",
+"textures/entity/band/skin4",
+"textures/entity/band/skin5",
+"textures/entity/band/skin6",
+"textures/entity/band/skin7",
+"textures/entity/band/skin8",
+"textures/entity/band/skin9",
+"textures/entity/band/skin10"
+],
+"name": "Bandit",
+"equip": [
+[
+"head",
+"minecraft:diamond_helmet"
+],
+[
+"chest",
+"minecraft:diamond_chestplate"
+],
+[
+"legs",
+"minecraft:diamond_leggings"
+],
+[
+"feet",
+"minecraft:diamond_boots"
+],
+[
+"mainhand",
+"minecraft:diamond_sword"
+]
+]
+},
+"parrot_boosfer": {
+"hp": 50,
+"atk": 9,
+"speed": 0.36,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_parrot_boosfer"
+],
+"name": "Boosfer",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:netherite_sword"
+]
+]
+},
+"parrot_bossstream": {
+"hp": 50,
+"atk": 9,
+"speed": 0.36,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_parrot_bossstream"
+],
+"name": "Bossstream",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:netherite_sword"
+]
+]
+},
+"parrot_canary": {
+"hp": 20,
+"atk": 5,
+"speed": 0.3,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/parrot/skin0",
+"textures/entity/parrot/skin1",
+"textures/entity/parrot/skin2",
+"textures/entity/parrot/skin3",
+"textures/entity/parrot/skin4",
+"textures/entity/parrot/skin5",
+"textures/entity/parrot/skin6",
+"textures/entity/parrot/skin7",
+"textures/entity/parrot/skin8",
+"textures/entity/parrot/skin9",
+"textures/entity/parrot/skin10",
+"textures/entity/parrot/skin11",
+"textures/entity/parrot/skin12",
+"textures/entity/parrot/skin13",
+"textures/entity/parrot/skin14",
+"textures/entity/parrot/skin15",
+"textures/entity/parrot/skin16",
+"textures/entity/parrot/skin17",
+"textures/entity/parrot/skin18",
+"textures/entity/parrot/skin19"
+],
+"name": "Canary Empire Member",
+"equip": [
+[
+"head",
+"minecraft:diamond_helmet"
+],
+[
+"chest",
+"minecraft:diamond_chestplate"
+],
+[
+"legs",
+"minecraft:diamond_leggings"
+],
+[
+"feet",
+"minecraft:diamond_boots"
+],
+[
+"mainhand",
+"minecraft:diamond_sword"
+]
+]
+},
+"parrot_canaryleader": {
+"hp": 50,
+"atk": 9,
+"speed": 0.36,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_parrot_canaryleader"
+],
+"name": "LeaderCanary",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:netherite_sword"
+]
+]
+},
+"parrot_falconu": {
+"hp": 50,
+"atk": 9,
+"speed": 0.36,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_parrot_falconu"
+],
+"name": "Falconu",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:netherite_sword"
+]
+]
+},
+"parrot_fields": {
+"hp": 50,
+"atk": 9,
+"speed": 0.36,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_parrot_fields"
+],
+"name": "FieldsOfElysium",
+"equip": [
+[
+"head",
+"minecraft:diamond_helmet"
+],
+[
+"chest",
+"minecraft:diamond_chestplate"
+],
+[
+"legs",
+"minecraft:diamond_leggings"
+],
+[
+"feet",
+"minecraft:diamond_boots"
+],
+[
+"mainhand",
+"minecraft:mace"
+]
+]
+},
+"parrot_fymada": {
+"hp": 50,
+"atk": 9,
+"speed": 0.36,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_parrot_fymada"
+],
+"name": "Fymada",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:netherite_sword"
+]
+]
+},
+"parrot_highwater": {
+"hp": 20,
+"atk": 5,
+"speed": 0.3,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/parrot/skin0",
+"textures/entity/parrot/skin1",
+"textures/entity/parrot/skin2",
+"textures/entity/parrot/skin3",
+"textures/entity/parrot/skin4",
+"textures/entity/parrot/skin5",
+"textures/entity/parrot/skin6",
+"textures/entity/parrot/skin7",
+"textures/entity/parrot/skin8",
+"textures/entity/parrot/skin9",
+"textures/entity/parrot/skin10",
+"textures/entity/parrot/skin11",
+"textures/entity/parrot/skin12",
+"textures/entity/parrot/skin13",
+"textures/entity/parrot/skin14",
+"textures/entity/parrot/skin15",
+"textures/entity/parrot/skin16",
+"textures/entity/parrot/skin17",
+"textures/entity/parrot/skin18",
+"textures/entity/parrot/skin19"
+],
+"name": "Highwater City Member",
+"equip": [
+[
+"head",
+"minecraft:diamond_helmet"
+],
+[
+"chest",
+"minecraft:diamond_chestplate"
+],
+[
+"legs",
+"minecraft:diamond_leggings"
+],
+[
+"feet",
+"minecraft:diamond_boots"
+],
+[
+"mainhand",
+"minecraft:diamond_sword"
+]
+]
+},
+"parrot_horace": {
+"hp": 50,
+"atk": 9,
+"speed": 0.36,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_parrot_horace"
+],
+"name": "Horace_Altman",
+"equip": [
+[
+"head",
+"minecraft:diamond_helmet"
+],
+[
+"chest",
+"minecraft:diamond_chestplate"
+],
+[
+"legs",
+"minecraft:diamond_leggings"
+],
+[
+"feet",
+"minecraft:diamond_boots"
+],
+[
+"mainhand",
+"minecraft:netherite_sword"
+]
+]
+},
+"parrot_jungle": {
+"hp": 20,
+"atk": 5,
+"speed": 0.3,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/parrot/skin0",
+"textures/entity/parrot/skin1",
+"textures/entity/parrot/skin2",
+"textures/entity/parrot/skin3",
+"textures/entity/parrot/skin4",
+"textures/entity/parrot/skin5",
+"textures/entity/parrot/skin6",
+"textures/entity/parrot/skin7",
+"textures/entity/parrot/skin8",
+"textures/entity/parrot/skin9",
+"textures/entity/parrot/skin10",
+"textures/entity/parrot/skin11",
+"textures/entity/parrot/skin12",
+"textures/entity/parrot/skin13",
+"textures/entity/parrot/skin14",
+"textures/entity/parrot/skin15",
+"textures/entity/parrot/skin16",
+"textures/entity/parrot/skin17",
+"textures/entity/parrot/skin18",
+"textures/entity/parrot/skin19"
+],
+"name": "Jungle Civilization Member",
+"equip": [
+[
+"head",
+"minecraft:diamond_helmet"
+],
+[
+"chest",
+"minecraft:diamond_chestplate"
+],
+[
+"legs",
+"minecraft:diamond_leggings"
+],
+[
+"feet",
+"minecraft:diamond_boots"
+],
+[
+"mainhand",
+"minecraft:diamond_sword"
+]
+]
+},
+"parrot_minutetech": {
+"hp": 50,
+"atk": 9,
+"speed": 0.36,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_parrot_minutetech"
+],
+"name": "MinuteTech",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:mace"
+]
+]
+},
+"parrot_outlaw": {
+"hp": 50,
+"atk": 9,
+"speed": 0.36,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_parrot_outlaw"
+],
+"name": "OutlawAndrew",
+"equip": [
+[
+"head",
+"minecraft:diamond_helmet"
+],
+[
+"chest",
+"minecraft:diamond_chestplate"
+],
+[
+"legs",
+"minecraft:diamond_leggings"
+],
+[
+"feet",
+"minecraft:diamond_boots"
+],
+[
+"mainhand",
+"minecraft:diamond_sword"
+]
+]
+},
+"parrot_parrotx2": {
+"hp": 60,
+"atk": 10,
+"speed": 0.4,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_parrot_parrotx2"
+],
+"name": "ParrotX2",
+"equip": [
+[
+"head",
+"minecraft:diamond_helmet"
+],
+[
+"chest",
+"minecraft:diamond_chestplate"
+],
+[
+"legs",
+"minecraft:diamond_leggings"
+],
+[
+"feet",
+"minecraft:diamond_boots"
+],
+[
+"mainhand",
+"minecraft:netherite_sword"
+]
+]
+},
+"parrot_pesto": {
+"hp": 50,
+"atk": 9,
+"speed": 0.36,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_parrot_pesto"
+],
+"name": "PestoPasta2009",
+"equip": [
+[
+"head",
+"minecraft:diamond_helmet"
+],
+[
+"chest",
+"minecraft:diamond_chestplate"
+],
+[
+"legs",
+"minecraft:diamond_leggings"
+],
+[
+"feet",
+"minecraft:copper_boots"
+],
+[
+"mainhand",
+"minecraft:diamond_sword"
+]
+]
+},
+"parrot_police": {
+"hp": 30,
+"atk": 6,
+"speed": 0.31,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/parrot/skin0",
+"textures/entity/parrot/skin1",
+"textures/entity/parrot/skin2",
+"textures/entity/parrot/skin3",
+"textures/entity/parrot/skin4",
+"textures/entity/parrot/skin5",
+"textures/entity/parrot/skin6",
+"textures/entity/parrot/skin7",
+"textures/entity/parrot/skin8",
+"textures/entity/parrot/skin9",
+"textures/entity/parrot/skin10",
+"textures/entity/parrot/skin11",
+"textures/entity/parrot/skin12",
+"textures/entity/parrot/skin13",
+"textures/entity/parrot/skin14",
+"textures/entity/parrot/skin15",
+"textures/entity/parrot/skin16",
+"textures/entity/parrot/skin17",
+"textures/entity/parrot/skin18",
+"textures/entity/parrot/skin19"
+],
+"name": "Capital City Police",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:netherite_sword"
+]
+]
+},
+"parrot_ralamus": {
+"hp": 50,
+"atk": 9,
+"speed": 0.36,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_parrot_ralamus"
+],
+"name": "Ralamus",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:netherite_sword"
+]
+]
+},
+"parrot_reinadrop": {
+"hp": 50,
+"atk": 9,
+"speed": 0.36,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_parrot_reinadrop"
+],
+"name": "ReinaDrop",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:netherite_sword"
+]
+]
+},
+"parrot_snowleader": {
+"hp": 50,
+"atk": 9,
+"speed": 0.36,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_parrot_snowleader"
+],
+"name": "Snowlicker_",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:diamond_leggings"
+],
+[
+"feet",
+"minecraft:diamond_boots"
+],
+[
+"mainhand",
+"minecraft:netherite_sword"
+]
+]
+},
+"parrot_snowlicker": {
+"hp": 20,
+"atk": 5,
+"speed": 0.3,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/snow/skin0",
+"textures/entity/snow/skin1",
+"textures/entity/snow/skin2",
+"textures/entity/snow/skin3",
+"textures/entity/snow/skin4",
+"textures/entity/snow/skin5",
+"textures/entity/snow/skin6",
+"textures/entity/snow/skin7",
+"textures/entity/snow/skin8"
+],
+"name": "Snowlicker",
+"equip": [
+[
+"head",
+"minecraft:diamond_helmet"
+],
+[
+"chest",
+"minecraft:diamond_chestplate"
+],
+[
+"legs",
+"minecraft:diamond_leggings"
+],
+[
+"feet",
+"minecraft:diamond_boots"
+],
+[
+"mainhand",
+"minecraft:diamond_sword"
+]
+]
+},
+"parrot_theobald": {
+"hp": 50,
+"atk": 9,
+"speed": 0.36,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_parrot_theobald"
+],
+"name": "TheobaldTheBird",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:netherite_sword"
+],
+[
+"mainhand",
+"minecraft:crossbow"
+]
+]
+},
+"parrot_vanguard": {
+"hp": 30,
+"atk": 6,
+"speed": 0.31,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/parrot/skin0",
+"textures/entity/parrot/skin1",
+"textures/entity/parrot/skin2",
+"textures/entity/parrot/skin3",
+"textures/entity/parrot/skin4",
+"textures/entity/parrot/skin5",
+"textures/entity/parrot/skin6",
+"textures/entity/parrot/skin7",
+"textures/entity/parrot/skin8",
+"textures/entity/parrot/skin9",
+"textures/entity/parrot/skin10",
+"textures/entity/parrot/skin11",
+"textures/entity/parrot/skin12",
+"textures/entity/parrot/skin13",
+"textures/entity/parrot/skin14",
+"textures/entity/parrot/skin15",
+"textures/entity/parrot/skin16",
+"textures/entity/parrot/skin17",
+"textures/entity/parrot/skin18",
+"textures/entity/parrot/skin19"
+],
+"name": "Merchant City Vanguard",
+"equip": [
+[
+"head",
+"minecraft:diamond_helmet"
+],
+[
+"chest",
+"minecraft:diamond_chestplate"
+],
+[
+"legs",
+"minecraft:diamond_leggings"
+],
+[
+"feet",
+"minecraft:diamond_boots"
+],
+[
+"mainhand",
+"minecraft:diamond_sword"
+]
+]
+},
+"parrot_wheat": {
+"hp": 20,
+"atk": 5,
+"speed": 0.3,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/parrot/skin0",
+"textures/entity/parrot/skin1",
+"textures/entity/parrot/skin2",
+"textures/entity/parrot/skin3",
+"textures/entity/parrot/skin4",
+"textures/entity/parrot/skin5",
+"textures/entity/parrot/skin6",
+"textures/entity/parrot/skin7",
+"textures/entity/parrot/skin8",
+"textures/entity/parrot/skin9",
+"textures/entity/parrot/skin10",
+"textures/entity/parrot/skin11",
+"textures/entity/parrot/skin12",
+"textures/entity/parrot/skin13",
+"textures/entity/parrot/skin14",
+"textures/entity/parrot/skin15",
+"textures/entity/parrot/skin16",
+"textures/entity/parrot/skin17",
+"textures/entity/parrot/skin18",
+"textures/entity/parrot/skin19"
+],
+"name": "Wheat Civilization Member",
+"equip": [
+[
+"head",
+"minecraft:diamond_helmet"
+],
+[
+"chest",
+"minecraft:diamond_chestplate"
+],
+[
+"legs",
+"minecraft:diamond_leggings"
+],
+[
+"feet",
+"minecraft:diamond_boots"
+],
+[
+"mainhand",
+"minecraft:diamond_sword"
+]
+]
+},
+"parrot_windgrove": {
+"hp": 20,
+"atk": 5,
+"speed": 0.3,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/parrot/skin0",
+"textures/entity/parrot/skin1",
+"textures/entity/parrot/skin2",
+"textures/entity/parrot/skin3",
+"textures/entity/parrot/skin4",
+"textures/entity/parrot/skin5",
+"textures/entity/parrot/skin6",
+"textures/entity/parrot/skin7",
+"textures/entity/parrot/skin8",
+"textures/entity/parrot/skin9",
+"textures/entity/parrot/skin10",
+"textures/entity/parrot/skin11",
+"textures/entity/parrot/skin12",
+"textures/entity/parrot/skin13",
+"textures/entity/parrot/skin14",
+"textures/entity/parrot/skin15",
+"textures/entity/parrot/skin16",
+"textures/entity/parrot/skin17",
+"textures/entity/parrot/skin18",
+"textures/entity/parrot/skin19"
+],
+"name": "Windgrove Resistance Member",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:netherite_sword"
+]
+]
+},
+"pirate_crew": {
+"hp": 20,
+"atk": 5,
+"speed": 0.3,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/pirate/skin0",
+"textures/entity/pirate/skin1",
+"textures/entity/pirate/skin2",
+"textures/entity/pirate/skin3",
+"textures/entity/pirate/skin4",
+"textures/entity/pirate/skin5",
+"textures/entity/pirate/skin6",
+"textures/entity/pirate/skin7",
+"textures/entity/pirate/skin8",
+"textures/entity/pirate/skin9",
+"textures/entity/pirate/skin10",
+"textures/entity/pirate/skin11",
+"textures/entity/pirate/skin12",
+"textures/entity/pirate/skin13",
+"textures/entity/pirate/skin14",
+"textures/entity/pirate/skin15",
+"textures/entity/pirate/skin16",
+"textures/entity/pirate/skin17",
+"textures/entity/pirate/skin18",
+"textures/entity/pirate/skin19",
+"textures/entity/pirate/skin20",
+"textures/entity/pirate/skin21",
+"textures/entity/pirate/skin22",
+"textures/entity/pirate/skin23",
+"textures/entity/pirate/skin24",
+"textures/entity/pirate/skin25",
+"textures/entity/pirate/skin26",
+"textures/entity/pirate/skin27",
+"textures/entity/pirate/skin28",
+"textures/entity/pirate/skin29",
+"textures/entity/pirate/skin30",
+"textures/entity/pirate/skin31",
+"textures/entity/pirate/skin32",
+"textures/entity/pirate/skin33",
+"textures/entity/pirate/skin34",
+"textures/entity/pirate/skin35",
+"textures/entity/pirate/skin36"
+],
+"name": "Pirate",
+"equip": [
+[
+"mainhand",
+"minecraft:netherite_sword"
+]
+]
+},
+"pirate_elite": {
+"hp": 40,
+"atk": 8,
+"speed": 0.33,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/pirate/skin0",
+"textures/entity/pirate/skin1",
+"textures/entity/pirate/skin2",
+"textures/entity/pirate/skin3",
+"textures/entity/pirate/skin4",
+"textures/entity/pirate/skin5",
+"textures/entity/pirate/skin6",
+"textures/entity/pirate/skin7",
+"textures/entity/pirate/skin8",
+"textures/entity/pirate/skin9",
+"textures/entity/pirate/skin10",
+"textures/entity/pirate/skin11",
+"textures/entity/pirate/skin12",
+"textures/entity/pirate/skin13",
+"textures/entity/pirate/skin14",
+"textures/entity/pirate/skin15",
+"textures/entity/pirate/skin16",
+"textures/entity/pirate/skin17",
+"textures/entity/pirate/skin18",
+"textures/entity/pirate/skin19",
+"textures/entity/pirate/skin20",
+"textures/entity/pirate/skin21",
+"textures/entity/pirate/skin22",
+"textures/entity/pirate/skin23",
+"textures/entity/pirate/skin24",
+"textures/entity/pirate/skin25",
+"textures/entity/pirate/skin26",
+"textures/entity/pirate/skin27",
+"textures/entity/pirate/skin28",
+"textures/entity/pirate/skin29",
+"textures/entity/pirate/skin30",
+"textures/entity/pirate/skin31",
+"textures/entity/pirate/skin32",
+"textures/entity/pirate/skin33",
+"textures/entity/pirate/skin34",
+"textures/entity/pirate/skin35",
+"textures/entity/pirate/skin36"
+],
+"name": "Elite Pirate",
+"equip": [
+[
+"head",
+"minecraft:diamond_helmet"
+],
+[
+"chest",
+"minecraft:diamond_chestplate"
+],
+[
+"legs",
+"minecraft:diamond_leggings"
+],
+[
+"feet",
+"minecraft:diamond_boots"
+]
+]
+},
+"pirate_jaden": {
+"hp": 60,
+"atk": 10,
+"speed": 0.38,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_pirate_jaden"
+],
+"name": "Jaden_MAN",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:mace"
+]
+]
+},
+"pirate_lobster": {
+"hp": 50,
+"atk": 9,
+"speed": 0.36,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_pirate_lobster"
+],
+"name": "TheLobsterMan",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:netherite_sword"
+]
+]
+},
+"pirate_loppezz": {
+"hp": 50,
+"atk": 9,
+"speed": 0.36,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_pirate_loppezz"
+],
+"name": "Loppezz",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:netherite_sword"
+]
+]
+},
+"pirate_lynnwyrm": {
+"hp": 50,
+"atk": 9,
+"speed": 0.36,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_pirate_lynnwyrm"
+],
+"name": "lynnwyrm",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:netherite_sword"
+]
+]
+},
+"pirate_ouroboroid": {
+"hp": 50,
+"atk": 9,
+"speed": 0.36,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_pirate_ouroboroid"
+],
+"name": "Ouroboroid",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:netherite_sword"
+]
+]
+},
+"pirate_pr1smarina": {
+"hp": 50,
+"atk": 9,
+"speed": 0.36,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_pirate_pr1smarina"
+],
+"name": "Pr1smarina",
+"equip": [
+[
+"head",
+"minecraft:diamond_helmet"
+],
+[
+"chest",
+"minecraft:diamond_chestplate"
+],
+[
+"legs",
+"minecraft:diamond_leggings"
+],
+[
+"feet",
+"minecraft:diamond_boots"
+],
+[
+"mainhand",
+"minecraft:netherite_sword"
+]
+]
+},
+"pirate_wemmbu": {
+"hp": 50,
+"atk": 9,
+"speed": 0.36,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_pirate_wemmbu"
+],
+"name": "Wemmbu",
+"equip": [
+[
+"head",
+"minecraft:diamond_helmet"
+],
+[
+"chest",
+"minecraft:diamond_chestplate"
+],
+[
+"legs",
+"minecraft:diamond_leggings"
+],
+[
+"feet",
+"minecraft:diamond_boots"
+],
+[
+"mainhand",
+"minecraft:mace"
+]
+]
+},
+"pirate_whirlwind": {
+"hp": 50,
+"atk": 9,
+"speed": 0.36,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_pirate_whirlwind"
+],
+"name": "LordWhirlwind",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:netherite_sword"
+]
+]
+},
+"shelldon": {
+"hp": 40,
+"atk": 8,
+"speed": 0.34,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_shelldon"
+],
+"name": "_Shelldon",
+"equip": [
+[
+"head",
+"minecraft:turtle_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:netherite_sword"
+],
+[
+"offhand",
+"minecraft:shield"
+]
+]
+},
+"sleepy_bacon": {
+"hp": 50,
+"atk": 9,
+"speed": 0.36,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_sleepy_bacon"
+],
+"name": "baconnwaffles0",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:netherite_sword"
+],
+[
+"offhand",
+"minecraft:shield"
+]
+]
+},
+"sleepy_elite": {
+"hp": 30,
+"atk": 7,
+"speed": 0.34,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/slp/skin0",
+"textures/entity/slp/skin1",
+"textures/entity/slp/skin2",
+"textures/entity/slp/skin3",
+"textures/entity/slp/skin4",
+"textures/entity/slp/skin5",
+"textures/entity/slp/skin6",
+"textures/entity/slp/skin7",
+"textures/entity/slp/skin8",
+"textures/entity/slp/skin9",
+"textures/entity/slp/skin10",
+"textures/entity/slp/skin11",
+"textures/entity/slp/skin12",
+"textures/entity/slp/skin13",
+"textures/entity/slp/skin14",
+"textures/entity/slp/skin15",
+"textures/entity/slp/skin16",
+"textures/entity/slp/skin17",
+"textures/entity/slp/skin18",
+"textures/entity/slp/skin19"
+],
+"name": "Sleepy Elite",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:netherite_sword"
+],
+[
+"offhand",
+"minecraft:shield"
+]
+]
+},
+"sleepy_hannah": {
+"hp": 50,
+"atk": 9,
+"speed": 0.36,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_sleepy_hannah"
+],
+"name": "hannahxxrose",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:netherite_sword"
+],
+[
+"offhand",
+"minecraft:shield"
+]
+]
+},
+"sleepy_member": {
+"hp": 24,
+"atk": 6,
+"speed": 0.32,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/slp/skin0",
+"textures/entity/slp/skin1",
+"textures/entity/slp/skin2",
+"textures/entity/slp/skin3",
+"textures/entity/slp/skin4",
+"textures/entity/slp/skin5",
+"textures/entity/slp/skin6",
+"textures/entity/slp/skin7",
+"textures/entity/slp/skin8",
+"textures/entity/slp/skin9",
+"textures/entity/slp/skin10",
+"textures/entity/slp/skin11",
+"textures/entity/slp/skin12",
+"textures/entity/slp/skin13",
+"textures/entity/slp/skin14",
+"textures/entity/slp/skin15",
+"textures/entity/slp/skin16",
+"textures/entity/slp/skin17",
+"textures/entity/slp/skin18",
+"textures/entity/slp/skin19"
+],
+"name": "Sleepy Member",
+"equip": [
+[
+"head",
+"minecraft:diamond_helmet"
+],
+[
+"chest",
+"minecraft:diamond_chestplate"
+],
+[
+"legs",
+"minecraft:diamond_leggings"
+],
+[
+"feet",
+"minecraft:diamond_boots"
+],
+[
+"mainhand",
+"minecraft:diamond_sword"
+],
+[
+"offhand",
+"minecraft:shield"
+]
+]
+},
+"sleepy_squidkid": {
+"hp": 50,
+"atk": 9,
+"speed": 0.36,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_sleepy_squidkid"
+],
+"name": "im_a_squid_kid",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:netherite_sword"
+],
+[
+"offhand",
+"minecraft:shield"
+]
+]
+},
+"slicee": {
+"hp": 40,
+"atk": 8,
+"speed": 0.32,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_slicee"
+],
+"name": "_slicee",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:mace"
+],
+[
+"offhand",
+"minecraft:shield"
+]
+]
+},
+"soul_firestar": {
+"hp": 50,
+"atk": 9,
+"speed": 0.36,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_soul_firestar"
+],
+"name": "Firestar2006",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:netherite_sword"
+]
+]
+},
+"soul_geegee": {
+"hp": 50,
+"atk": 9,
+"speed": 0.36,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_soul_geegee"
+],
+"name": "GeeGeeGamer",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:netherite_sword"
+]
+]
+},
+"soul_keeper": {
+"hp": 30,
+"atk": 6,
+"speed": 0.32,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/null/black"
+],
+"name": "Soulkeeper",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:netherite_sword"
+]
+]
+},
+"soul_lakarek": {
+"hp": 50,
+"atk": 9,
+"speed": 0.36,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_soul_lakarek"
+],
+"name": "Lakerek",
+"equip": [
+[
+"head",
+"minecraft:diamond_helmet"
+],
+[
+"chest",
+"minecraft:diamond_chestplate"
+],
+[
+"legs",
+"minecraft:diamond_leggings"
+],
+[
+"feet",
+"minecraft:diamond_boots"
+],
+[
+"mainhand",
+"minecraft:netherite_sword"
+]
+]
+},
+"soul_mxsterwu": {
+"hp": 40,
+"atk": 8,
+"speed": 0.34,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_soul_mxsterwu"
+],
+"name": "mxsterwu",
+"equip": [
+[
+"head",
+"minecraft:diamond_helmet"
+],
+[
+"chest",
+"minecraft:diamond_chestplate"
+],
+[
+"legs",
+"minecraft:diamond_leggings"
+],
+[
+"feet",
+"minecraft:diamond_boots"
+],
+[
+"mainhand",
+"minecraft:netherite_sword"
+]
+]
+},
+"soul_nitenly": {
+"hp": 50,
+"atk": 9,
+"speed": 0.36,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_soul_nitenly"
+],
+"name": "Nitenly",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:netherite_sword"
+]
+]
+},
+"soul_oathbinder": {
+"hp": 60,
+"atk": 10,
+"speed": 0.38,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/null/black"
+],
+"name": "TheOathBinder",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:netherite_sword"
+]
+]
+},
+"soul_serpentbound": {
+"hp": 50,
+"atk": 9,
+"speed": 0.36,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_soul_serpentbound"
+],
+"name": "Serpentbound333",
+"equip": [
+[
+"head",
+"minecraft:diamond_helmet"
+],
+[
+"chest",
+"minecraft:diamond_chestplate"
+],
+[
+"legs",
+"minecraft:diamond_leggings"
+],
+[
+"feet",
+"minecraft:diamond_boots"
+],
+[
+"mainhand",
+"minecraft:netherite_sword"
+]
+]
+},
+"soul_sharpness": {
+"hp": 60,
+"atk": 11,
+"speed": 0.4,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_soul_sharpness"
+],
+"name": "Sharpness",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:netherite_sword"
+]
+]
+},
+"spider_arachn1d": {
+"hp": 60,
+"atk": 10,
+"speed": 0.38,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/spider/skin46"
+],
+"name": "arachn1d_",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:netherite_sword"
+]
+]
+},
+"spider_codmaster": {
+"hp": 50,
+"atk": 9,
+"speed": 0.36,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/spider/skin46"
+],
+"name": "The_CodMaster14",
+"equip": [
+[
+"chest",
+"minecraft:diamond_chestplate"
+],
+[
+"legs",
+"minecraft:diamond_leggings"
+],
+[
+"feet",
+"minecraft:diamond_boots"
+],
+[
+"mainhand",
+"minecraft:diamond_sword"
+]
+]
+},
+"spider_feeder": {
+"hp": 20,
+"atk": 4,
+"speed": 0.3,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/spider/skin0",
+"textures/entity/spider/skin1",
+"textures/entity/spider/skin2",
+"textures/entity/spider/skin3",
+"textures/entity/spider/skin4",
+"textures/entity/spider/skin5",
+"textures/entity/spider/skin6",
+"textures/entity/spider/skin7",
+"textures/entity/spider/skin8",
+"textures/entity/spider/skin9",
+"textures/entity/spider/skin10",
+"textures/entity/spider/skin11",
+"textures/entity/spider/skin12",
+"textures/entity/spider/skin13",
+"textures/entity/spider/skin14",
+"textures/entity/spider/skin15",
+"textures/entity/spider/skin16",
+"textures/entity/spider/skin17",
+"textures/entity/spider/skin18",
+"textures/entity/spider/skin19",
+"textures/entity/spider/skin20",
+"textures/entity/spider/skin21",
+"textures/entity/spider/skin22",
+"textures/entity/spider/skin23",
+"textures/entity/spider/skin24",
+"textures/entity/spider/skin25",
+"textures/entity/spider/skin26",
+"textures/entity/spider/skin27",
+"textures/entity/spider/skin28",
+"textures/entity/spider/skin29",
+"textures/entity/spider/skin30",
+"textures/entity/spider/skin31",
+"textures/entity/spider/skin32",
+"textures/entity/spider/skin33",
+"textures/entity/spider/skin34",
+"textures/entity/spider/skin35",
+"textures/entity/spider/skin36",
+"textures/entity/spider/skin37",
+"textures/entity/spider/skin38",
+"textures/entity/spider/skin39",
+"textures/entity/spider/skin40",
+"textures/entity/spider/skin41",
+"textures/entity/spider/skin42",
+"textures/entity/spider/skin43",
+"textures/entity/spider/skin44",
+"textures/entity/spider/skin45",
+"textures/entity/spider/skin46"
+],
+"name": "Bottom Feeder",
+"equip": []
+},
+"spider_infamousjj": {
+"hp": 50,
+"atk": 9,
+"speed": 0.36,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/spider/skin46"
+],
+"name": "InfamousJJ",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:netherite_sword"
+]
+]
+},
+"spider_royal": {
+"hp": 30,
+"atk": 7,
+"speed": 0.32,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/spider/skin0",
+"textures/entity/spider/skin1",
+"textures/entity/spider/skin2",
+"textures/entity/spider/skin3",
+"textures/entity/spider/skin4",
+"textures/entity/spider/skin5",
+"textures/entity/spider/skin6",
+"textures/entity/spider/skin7",
+"textures/entity/spider/skin8",
+"textures/entity/spider/skin9",
+"textures/entity/spider/skin10",
+"textures/entity/spider/skin11",
+"textures/entity/spider/skin12",
+"textures/entity/spider/skin13",
+"textures/entity/spider/skin14",
+"textures/entity/spider/skin15",
+"textures/entity/spider/skin16",
+"textures/entity/spider/skin17",
+"textures/entity/spider/skin18",
+"textures/entity/spider/skin19",
+"textures/entity/spider/skin20",
+"textures/entity/spider/skin21",
+"textures/entity/spider/skin22",
+"textures/entity/spider/skin23",
+"textures/entity/spider/skin24",
+"textures/entity/spider/skin25",
+"textures/entity/spider/skin26",
+"textures/entity/spider/skin27",
+"textures/entity/spider/skin28",
+"textures/entity/spider/skin29",
+"textures/entity/spider/skin30",
+"textures/entity/spider/skin31",
+"textures/entity/spider/skin32",
+"textures/entity/spider/skin33",
+"textures/entity/spider/skin34",
+"textures/entity/spider/skin35",
+"textures/entity/spider/skin36",
+"textures/entity/spider/skin37",
+"textures/entity/spider/skin38",
+"textures/entity/spider/skin39",
+"textures/entity/spider/skin40",
+"textures/entity/spider/skin41",
+"textures/entity/spider/skin42",
+"textures/entity/spider/skin43",
+"textures/entity/spider/skin44",
+"textures/entity/spider/skin45",
+"textures/entity/spider/skin46"
+],
+"name": "Arachnid Royalty",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:netherite_sword"
+]
+]
+},
+"spider_sculk": {
+"hp": 20,
+"atk": 5,
+"speed": 0.3,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/spider/skin0",
+"textures/entity/spider/skin1",
+"textures/entity/spider/skin2",
+"textures/entity/spider/skin3",
+"textures/entity/spider/skin4",
+"textures/entity/spider/skin5",
+"textures/entity/spider/skin6",
+"textures/entity/spider/skin7",
+"textures/entity/spider/skin8",
+"textures/entity/spider/skin9",
+"textures/entity/spider/skin10",
+"textures/entity/spider/skin11",
+"textures/entity/spider/skin12",
+"textures/entity/spider/skin13",
+"textures/entity/spider/skin14",
+"textures/entity/spider/skin15",
+"textures/entity/spider/skin16",
+"textures/entity/spider/skin17",
+"textures/entity/spider/skin18",
+"textures/entity/spider/skin19",
+"textures/entity/spider/skin20",
+"textures/entity/spider/skin21",
+"textures/entity/spider/skin22",
+"textures/entity/spider/skin23",
+"textures/entity/spider/skin24",
+"textures/entity/spider/skin25",
+"textures/entity/spider/skin26",
+"textures/entity/spider/skin27",
+"textures/entity/spider/skin28",
+"textures/entity/spider/skin29",
+"textures/entity/spider/skin30",
+"textures/entity/spider/skin31",
+"textures/entity/spider/skin32",
+"textures/entity/spider/skin33",
+"textures/entity/spider/skin34",
+"textures/entity/spider/skin35",
+"textures/entity/spider/skin36",
+"textures/entity/spider/skin37",
+"textures/entity/spider/skin38",
+"textures/entity/spider/skin39",
+"textures/entity/spider/skin40",
+"textures/entity/spider/skin41",
+"textures/entity/spider/skin42",
+"textures/entity/spider/skin43",
+"textures/entity/spider/skin44",
+"textures/entity/spider/skin45",
+"textures/entity/spider/skin46"
+],
+"name": "Sculk Kingdom Member",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:netherite_sword"
+]
+]
+},
+"spider_soldier": {
+"hp": 20,
+"atk": 5,
+"speed": 0.3,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/spider/skin0",
+"textures/entity/spider/skin1",
+"textures/entity/spider/skin2",
+"textures/entity/spider/skin3",
+"textures/entity/spider/skin4",
+"textures/entity/spider/skin5",
+"textures/entity/spider/skin6",
+"textures/entity/spider/skin7",
+"textures/entity/spider/skin8",
+"textures/entity/spider/skin9",
+"textures/entity/spider/skin10",
+"textures/entity/spider/skin11",
+"textures/entity/spider/skin12",
+"textures/entity/spider/skin13",
+"textures/entity/spider/skin14",
+"textures/entity/spider/skin15",
+"textures/entity/spider/skin16",
+"textures/entity/spider/skin17",
+"textures/entity/spider/skin18",
+"textures/entity/spider/skin19",
+"textures/entity/spider/skin20",
+"textures/entity/spider/skin21",
+"textures/entity/spider/skin22",
+"textures/entity/spider/skin23",
+"textures/entity/spider/skin24",
+"textures/entity/spider/skin25",
+"textures/entity/spider/skin26",
+"textures/entity/spider/skin27",
+"textures/entity/spider/skin28",
+"textures/entity/spider/skin29",
+"textures/entity/spider/skin30",
+"textures/entity/spider/skin31",
+"textures/entity/spider/skin32",
+"textures/entity/spider/skin33",
+"textures/entity/spider/skin34",
+"textures/entity/spider/skin35",
+"textures/entity/spider/skin36",
+"textures/entity/spider/skin37",
+"textures/entity/spider/skin38",
+"textures/entity/spider/skin39",
+"textures/entity/spider/skin40",
+"textures/entity/spider/skin41",
+"textures/entity/spider/skin42",
+"textures/entity/spider/skin43",
+"textures/entity/spider/skin44",
+"textures/entity/spider/skin45",
+"textures/entity/spider/skin46"
+],
+"name": "Arachnid Soldier",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:netherite_sword"
+]
+]
+},
+"spider_wemmbu": {
+"hp": 50,
+"atk": 9,
+"speed": 0.36,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/spider/skin46"
+],
+"name": "Wemmbu",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:mace"
+]
+]
+},
+"spider_wraith": {
+"hp": 24,
+"atk": 7,
+"speed": 0.36,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/spider/skin0",
+"textures/entity/spider/skin1",
+"textures/entity/spider/skin2",
+"textures/entity/spider/skin3",
+"textures/entity/spider/skin4",
+"textures/entity/spider/skin5",
+"textures/entity/spider/skin6",
+"textures/entity/spider/skin7",
+"textures/entity/spider/skin8",
+"textures/entity/spider/skin9",
+"textures/entity/spider/skin10",
+"textures/entity/spider/skin11",
+"textures/entity/spider/skin12",
+"textures/entity/spider/skin13",
+"textures/entity/spider/skin14",
+"textures/entity/spider/skin15",
+"textures/entity/spider/skin16",
+"textures/entity/spider/skin17",
+"textures/entity/spider/skin18",
+"textures/entity/spider/skin19",
+"textures/entity/spider/skin20",
+"textures/entity/spider/skin21",
+"textures/entity/spider/skin22",
+"textures/entity/spider/skin23",
+"textures/entity/spider/skin24",
+"textures/entity/spider/skin25",
+"textures/entity/spider/skin26",
+"textures/entity/spider/skin27",
+"textures/entity/spider/skin28",
+"textures/entity/spider/skin29",
+"textures/entity/spider/skin30",
+"textures/entity/spider/skin31",
+"textures/entity/spider/skin32",
+"textures/entity/spider/skin33",
+"textures/entity/spider/skin34",
+"textures/entity/spider/skin35",
+"textures/entity/spider/skin36",
+"textures/entity/spider/skin37",
+"textures/entity/spider/skin38",
+"textures/entity/spider/skin39",
+"textures/entity/spider/skin40",
+"textures/entity/spider/skin41",
+"textures/entity/spider/skin42",
+"textures/entity/spider/skin43",
+"textures/entity/spider/skin44",
+"textures/entity/spider/skin45",
+"textures/entity/spider/skin46"
+],
+"name": "Arachnid Wraith",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:mace"
+]
+]
+},
+"spider_yungyx": {
+"hp": 50,
+"atk": 9,
+"speed": 0.36,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/spider/skin46"
+],
+"name": "yungyx",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:netherite_sword"
+]
+]
+},
+"spokeishere": {
+"hp": 50,
+"atk": 9,
+"speed": 0.36,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_spokeishere"
+],
+"name": "SpokeIsHere",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:netherite_sword"
+]
+]
+},
+"toxic_getintheocean": {
+"hp": 50,
+"atk": 9,
+"speed": 0.36,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_toxic_getintheocean"
+],
+"name": "Get_in_the_ocean",
+"equip": [
+[
+"head",
+"minecraft:diamond_helmet"
+],
+[
+"chest",
+"minecraft:diamond_chestplate"
+],
+[
+"legs",
+"minecraft:diamond_leggings"
+],
+[
+"feet",
+"minecraft:diamond_boots"
+],
+[
+"mainhand",
+"minecraft:diamond_sword"
+]
+]
+},
+"toxic_gyatterson": {
+"hp": 50,
+"atk": 9,
+"speed": 0.36,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_toxic_gyatterson"
+],
+"name": "gyatterson",
+"equip": [
+[
+"head",
+"minecraft:diamond_helmet"
+],
+[
+"chest",
+"minecraft:diamond_chestplate"
+],
+[
+"legs",
+"minecraft:diamond_leggings"
+],
+[
+"feet",
+"minecraft:diamond_boots"
+],
+[
+"mainhand",
+"minecraft:diamond_sword"
+]
+]
+},
+"toxic_instant": {
+"hp": 30,
+"atk": 6,
+"speed": 0.32,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/tox/skin0",
+"textures/entity/tox/skin1",
+"textures/entity/tox/skin2",
+"textures/entity/tox/skin3",
+"textures/entity/tox/skin4",
+"textures/entity/tox/skin5",
+"textures/entity/tox/skin6",
+"textures/entity/tox/skin7",
+"textures/entity/tox/skin8",
+"textures/entity/tox/skin9",
+"textures/entity/tox/skin10",
+"textures/entity/tox/skin11",
+"textures/entity/tox/skin12",
+"textures/entity/tox/skin13",
+"textures/entity/tox/skin14",
+"textures/entity/tox/skin15",
+"textures/entity/tox/skin16",
+"textures/entity/tox/skin17",
+"textures/entity/tox/skin18",
+"textures/entity/tox/skin19"
+],
+"name": "Instant Damage Chungy",
+"equip": [
+[
+"head",
+"minecraft:iron_helmet"
+],
+[
+"chest",
+"minecraft:iron_chestplate"
+],
+[
+"legs",
+"minecraft:iron_leggings"
+],
+[
+"feet",
+"minecraft:iron_boots"
+],
+[
+"mainhand",
+"minecraft:iron_sword"
+]
+]
+},
+"toxic_madison": {
+"hp": 50,
+"atk": 9,
+"speed": 0.36,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_toxic_madison"
+],
+"name": "_madison2017",
+"equip": [
+[
+"head",
+"minecraft:diamond_helmet"
+],
+[
+"chest",
+"minecraft:diamond_chestplate"
+],
+[
+"legs",
+"minecraft:diamond_leggings"
+],
+[
+"feet",
+"minecraft:diamond_boots"
+],
+[
+"mainhand",
+"minecraft:diamond_sword"
+]
+]
+},
+"toxic_melvinnxx": {
+"hp": 50,
+"atk": 9,
+"speed": 0.36,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_toxic_melvinnxx"
+],
+"name": "melvinnxx",
+"equip": [
+[
+"head",
+"minecraft:diamond_helmet"
+],
+[
+"chest",
+"minecraft:diamond_chestplate"
+],
+[
+"legs",
+"minecraft:diamond_leggings"
+],
+[
+"feet",
+"minecraft:diamond_boots"
+],
+[
+"mainhand",
+"minecraft:diamond_sword"
+]
+]
+},
+"toxic_poison": {
+"hp": 30,
+"atk": 6,
+"speed": 0.32,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/tox/skin0",
+"textures/entity/tox/skin1",
+"textures/entity/tox/skin2",
+"textures/entity/tox/skin3",
+"textures/entity/tox/skin4",
+"textures/entity/tox/skin5",
+"textures/entity/tox/skin6",
+"textures/entity/tox/skin7",
+"textures/entity/tox/skin8",
+"textures/entity/tox/skin9",
+"textures/entity/tox/skin10",
+"textures/entity/tox/skin11",
+"textures/entity/tox/skin12",
+"textures/entity/tox/skin13",
+"textures/entity/tox/skin14",
+"textures/entity/tox/skin15",
+"textures/entity/tox/skin16",
+"textures/entity/tox/skin17",
+"textures/entity/tox/skin18",
+"textures/entity/tox/skin19"
+],
+"name": "Poison Chungy",
+"equip": [
+[
+"head",
+"minecraft:iron_helmet"
+],
+[
+"chest",
+"minecraft:iron_chestplate"
+],
+[
+"legs",
+"minecraft:iron_leggings"
+],
+[
+"feet",
+"minecraft:iron_boots"
+],
+[
+"mainhand",
+"minecraft:iron_sword"
+]
+]
+},
+"toxic_razor": {
+"hp": 25,
+"atk": 5,
+"speed": 0.3,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/tox/skin0",
+"textures/entity/tox/skin1",
+"textures/entity/tox/skin2",
+"textures/entity/tox/skin3",
+"textures/entity/tox/skin4",
+"textures/entity/tox/skin5",
+"textures/entity/tox/skin6",
+"textures/entity/tox/skin7",
+"textures/entity/tox/skin8",
+"textures/entity/tox/skin9",
+"textures/entity/tox/skin10",
+"textures/entity/tox/skin11",
+"textures/entity/tox/skin12",
+"textures/entity/tox/skin13",
+"textures/entity/tox/skin14",
+"textures/entity/tox/skin15",
+"textures/entity/tox/skin16",
+"textures/entity/tox/skin17",
+"textures/entity/tox/skin18",
+"textures/entity/tox/skin19"
+],
+"name": "Razor's Chungy",
+"equip": [
+[
+"head",
+"minecraft:iron_helmet"
+],
+[
+"chest",
+"minecraft:iron_chestplate"
+],
+[
+"legs",
+"minecraft:iron_leggings"
+],
+[
+"feet",
+"minecraft:iron_boots"
+],
+[
+"mainhand",
+"minecraft:iron_sword"
+]
+]
+},
+"toxic_razor2gud": {
+"hp": 50,
+"atk": 9,
+"speed": 0.36,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_toxic_razor2gud"
+],
+"name": "Razor2gud",
+"equip": [
+[
+"head",
+"minecraft:diamond_helmet"
+],
+[
+"chest",
+"minecraft:diamond_chestplate"
+],
+[
+"legs",
+"minecraft:diamond_leggings"
+],
+[
+"feet",
+"minecraft:diamond_boots"
+],
+[
+"mainhand",
+"minecraft:diamond_sword"
+]
+]
+},
+"toxic_regen": {
+"hp": 30,
+"atk": 6,
+"speed": 0.32,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/tox/skin0",
+"textures/entity/tox/skin1",
+"textures/entity/tox/skin2",
+"textures/entity/tox/skin3",
+"textures/entity/tox/skin4",
+"textures/entity/tox/skin5",
+"textures/entity/tox/skin6",
+"textures/entity/tox/skin7",
+"textures/entity/tox/skin8",
+"textures/entity/tox/skin9",
+"textures/entity/tox/skin10",
+"textures/entity/tox/skin11",
+"textures/entity/tox/skin12",
+"textures/entity/tox/skin13",
+"textures/entity/tox/skin14",
+"textures/entity/tox/skin15",
+"textures/entity/tox/skin16",
+"textures/entity/tox/skin17",
+"textures/entity/tox/skin18",
+"textures/entity/tox/skin19"
+],
+"name": "Regeneration Chungy",
+"equip": [
+[
+"head",
+"minecraft:iron_helmet"
+],
+[
+"chest",
+"minecraft:iron_chestplate"
+],
+[
+"legs",
+"minecraft:iron_leggings"
+],
+[
+"feet",
+"minecraft:iron_boots"
+],
+[
+"mainhand",
+"minecraft:iron_sword"
+]
+]
+},
+"toxic_renderingaura": {
+"hp": 50,
+"atk": 9,
+"speed": 0.36,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_toxic_renderingaura"
+],
+"name": "RenderingAura",
+"equip": [
+[
+"head",
+"minecraft:diamond_helmet"
+],
+[
+"chest",
+"minecraft:diamond_chestplate"
+],
+[
+"legs",
+"minecraft:diamond_leggings"
+],
+[
+"feet",
+"minecraft:diamond_boots"
+],
+[
+"mainhand",
+"minecraft:diamond_sword"
+]
+]
+},
+"toxic_sovial": {
+"hp": 50,
+"atk": 9,
+"speed": 0.36,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_toxic_sovial"
+],
+"name": "Sovial_Merryment",
+"equip": [
+[
+"head",
+"minecraft:diamond_helmet"
+],
+[
+"chest",
+"minecraft:diamond_chestplate"
+],
+[
+"legs",
+"minecraft:diamond_leggings"
+],
+[
+"feet",
+"minecraft:diamond_boots"
+],
+[
+"mainhand",
+"minecraft:diamond_sword"
+]
+]
+},
+"toxic_speed": {
+"hp": 30,
+"atk": 6,
+"speed": 0.32,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/tox/skin0",
+"textures/entity/tox/skin1",
+"textures/entity/tox/skin2",
+"textures/entity/tox/skin3",
+"textures/entity/tox/skin4",
+"textures/entity/tox/skin5",
+"textures/entity/tox/skin6",
+"textures/entity/tox/skin7",
+"textures/entity/tox/skin8",
+"textures/entity/tox/skin9",
+"textures/entity/tox/skin10",
+"textures/entity/tox/skin11",
+"textures/entity/tox/skin12",
+"textures/entity/tox/skin13",
+"textures/entity/tox/skin14",
+"textures/entity/tox/skin15",
+"textures/entity/tox/skin16",
+"textures/entity/tox/skin17",
+"textures/entity/tox/skin18",
+"textures/entity/tox/skin19"
+],
+"name": "Speed Chungy",
+"equip": [
+[
+"head",
+"minecraft:iron_helmet"
+],
+[
+"chest",
+"minecraft:iron_chestplate"
+],
+[
+"legs",
+"minecraft:iron_leggings"
+],
+[
+"feet",
+"minecraft:iron_boots"
+],
+[
+"mainhand",
+"minecraft:iron_sword"
+]
+]
+},
+"toxic_strength": {
+"hp": 30,
+"atk": 6,
+"speed": 0.32,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/tox/skin0",
+"textures/entity/tox/skin1",
+"textures/entity/tox/skin2",
+"textures/entity/tox/skin3",
+"textures/entity/tox/skin4",
+"textures/entity/tox/skin5",
+"textures/entity/tox/skin6",
+"textures/entity/tox/skin7",
+"textures/entity/tox/skin8",
+"textures/entity/tox/skin9",
+"textures/entity/tox/skin10",
+"textures/entity/tox/skin11",
+"textures/entity/tox/skin12",
+"textures/entity/tox/skin13",
+"textures/entity/tox/skin14",
+"textures/entity/tox/skin15",
+"textures/entity/tox/skin16",
+"textures/entity/tox/skin17",
+"textures/entity/tox/skin18",
+"textures/entity/tox/skin19"
+],
+"name": "Strength Chungy",
+"equip": [
+[
+"head",
+"minecraft:iron_helmet"
+],
+[
+"chest",
+"minecraft:iron_chestplate"
+],
+[
+"legs",
+"minecraft:iron_leggings"
+],
+[
+"feet",
+"minecraft:iron_boots"
+],
+[
+"mainhand",
+"minecraft:iron_sword"
+]
+]
+},
+"toxic_t0x1n": {
+"hp": 60,
+"atk": 10,
+"speed": 0.38,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_toxic_t0x1n"
+],
+"name": "T0X1N",
+"equip": [
+[
+"head",
+"minecraft:diamond_helmet"
+],
+[
+"chest",
+"minecraft:diamond_chestplate"
+],
+[
+"legs",
+"minecraft:diamond_leggings"
+],
+[
+"feet",
+"minecraft:diamond_boots"
+],
+[
+"mainhand",
+"minecraft:diamond_sword"
+]
+]
+},
+"toxic_venom": {
+"hp": 60,
+"atk": 10,
+"speed": 0.38,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_toxic_venom"
+],
+"name": "VEN0M",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:mace"
+]
+]
+},
+"toxic_venom_member": {
+"hp": 35,
+"atk": 7,
+"speed": 0.33,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/ven/skin0",
+"textures/entity/ven/skin1",
+"textures/entity/ven/skin2",
+"textures/entity/ven/skin3",
+"textures/entity/ven/skin4",
+"textures/entity/ven/skin5",
+"textures/entity/ven/skin6",
+"textures/entity/ven/skin7",
+"textures/entity/ven/skin8",
+"textures/entity/ven/skin9",
+"textures/entity/ven/skin10",
+"textures/entity/ven/skin11",
+"textures/entity/ven/skin12",
+"textures/entity/ven/skin13",
+"textures/entity/ven/skin14",
+"textures/entity/ven/skin15",
+"textures/entity/ven/skin16",
+"textures/entity/ven/skin17",
+"textures/entity/ven/skin18",
+"textures/entity/ven/skin19",
+"textures/entity/ven/skin20",
+"textures/entity/ven/skin21",
+"textures/entity/ven/skin22",
+"textures/entity/ven/skin23",
+"textures/entity/ven/skin24",
+"textures/entity/ven/skin25",
+"textures/entity/ven/skin26",
+"textures/entity/ven/skin27",
+"textures/entity/ven/skin28"
+],
+"name": "VEN0M's Chungy",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:netherite_sword"
+]
+]
+},
+"toxic_water": {
+"hp": 30,
+"atk": 6,
+"speed": 0.32,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/tox/skin0",
+"textures/entity/tox/skin1",
+"textures/entity/tox/skin2",
+"textures/entity/tox/skin3",
+"textures/entity/tox/skin4",
+"textures/entity/tox/skin5",
+"textures/entity/tox/skin6",
+"textures/entity/tox/skin7",
+"textures/entity/tox/skin8",
+"textures/entity/tox/skin9",
+"textures/entity/tox/skin10",
+"textures/entity/tox/skin11",
+"textures/entity/tox/skin12",
+"textures/entity/tox/skin13",
+"textures/entity/tox/skin14",
+"textures/entity/tox/skin15",
+"textures/entity/tox/skin16",
+"textures/entity/tox/skin17",
+"textures/entity/tox/skin18",
+"textures/entity/tox/skin19"
+],
+"name": "Water Breathing Chungy",
+"equip": [
+[
+"head",
+"minecraft:iron_helmet"
+],
+[
+"chest",
+"minecraft:iron_chestplate"
+],
+[
+"legs",
+"minecraft:iron_leggings"
+],
+[
+"feet",
+"minecraft:iron_boots"
+],
+[
+"mainhand",
+"minecraft:iron_sword"
+]
+]
+},
+"warrior_antaggg": {
+"hp": 60,
+"atk": 10,
+"speed": 0.38,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_warrior_antaggg"
+],
+"name": "antaggg",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:netherite_sword"
+]
+]
+},
+"warrior_antaggg_clone": {
+"hp": 30,
+"atk": 6,
+"speed": 0.32,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_warrior_antaggg_clone"
+],
+"name": "antaggg",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:netherite_sword"
+]
+]
+},
+"warrior_member": {
+"hp": 30,
+"atk": 6,
+"speed": 0.32,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/warrior/skin0",
+"textures/entity/warrior/skin1",
+"textures/entity/warrior/skin2",
+"textures/entity/warrior/skin3",
+"textures/entity/warrior/skin4",
+"textures/entity/warrior/skin5",
+"textures/entity/warrior/skin6",
+"textures/entity/warrior/skin7",
+"textures/entity/warrior/skin8",
+"textures/entity/warrior/skin9",
+"textures/entity/warrior/skin10",
+"textures/entity/warrior/skin11",
+"textures/entity/warrior/skin12",
+"textures/entity/warrior/skin13",
+"textures/entity/warrior/skin14",
+"textures/entity/warrior/skin15",
+"textures/entity/warrior/skin16",
+"textures/entity/warrior/skin17"
+],
+"name": "Warrior",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:netherite_sword"
+]
+]
+},
+"warrior_phantom": {
+"hp": 50,
+"atk": 9,
+"speed": 0.36,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_warrior_phantom"
+],
+"name": "PhantomZ0NE",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:netherite_sword"
+]
+]
+},
+"warrior_smokebomb": {
+"hp": 50,
+"atk": 9,
+"speed": 0.36,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_warrior_smokebomb"
+],
+"name": "Smokebomb_",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:mace"
+]
+]
+},
+"warrior_whirlwind": {
+"hp": 50,
+"atk": 9,
+"speed": 0.36,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_warrior_whirlwind"
+],
+"name": "LordWhirlwind",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:netherite_sword"
+]
+]
+},
+"warrior_witherstorm": {
+"hp": 50,
+"atk": 9,
+"speed": 0.36,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_warrior_witherstorm"
+],
+"name": "Witherst0rm",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:netherite_sword"
+]
+]
+},
+"wraith": {
+"hp": 24,
+"atk": 7,
+"speed": 0.36,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/null/black"
+],
+"name": "Null Wraith",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:mace"
+]
+]
+},
+"zam_dol9hin": {
+"hp": 50,
+"atk": 9,
+"speed": 0.36,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_zam_dol9hin"
+],
+"name": "Dol9hin",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:mace"
+]
+]
+},
+"zam_flamefrags": {
+"hp": 50,
+"atk": 9,
+"speed": 0.36,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_zam_flamefrags"
+],
+"name": "FlameFrags",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:netherite_sword"
+]
+]
+},
+"zam_lezy": {
+"hp": 50,
+"atk": 9,
+"speed": 0.36,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_zam_lezy"
+],
+"name": "lezy",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:netherite_sword"
+]
+]
+},
+"zam_luigitoan": {
+"hp": 50,
+"atk": 9,
+"speed": 0.36,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_zam_luigitoan"
+],
+"name": "LuigiToan",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:netherite_sword"
+]
+]
+},
+"zam_manepear": {
+"hp": 50,
+"atk": 9,
+"speed": 0.36,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_zam_manepear"
+],
+"name": "Manepear",
+"equip": []
+},
+"zam_pangi": {
+"hp": 50,
+"atk": 9,
+"speed": 0.36,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_zam_pangi"
+],
+"name": "Pangi",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:netherite_sword"
+]
+]
+},
+"zam_peentar": {
+"hp": 50,
+"atk": 9,
+"speed": 0.36,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_zam_peentar"
+],
+"name": "Peentar",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:netherite_sword"
+]
+]
+},
+"zam_princezam": {
+"hp": 60,
+"atk": 10,
+"speed": 0.38,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/zamp/skin0",
+"textures/entity/zamp/skin1",
+"textures/entity/zamp/skin2",
+"textures/entity/zamp/skin3",
+"textures/entity/zamp/skin4",
+"textures/entity/zamp/skin5"
+],
+"name": "PrinceZam",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:netherite_sword"
+]
+]
+},
+"zam_soldier": {
+"hp": 20,
+"atk": 5,
+"speed": 0.3,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/zam/skin0",
+"textures/entity/zam/skin1",
+"textures/entity/zam/skin2",
+"textures/entity/zam/skin3",
+"textures/entity/zam/skin4",
+"textures/entity/zam/skin5",
+"textures/entity/zam/skin6",
+"textures/entity/zam/skin7",
+"textures/entity/zam/skin8",
+"textures/entity/zam/skin9",
+"textures/entity/zam/skin10",
+"textures/entity/zam/skin11",
+"textures/entity/zam/skin12",
+"textures/entity/zam/skin13",
+"textures/entity/zam/skin14",
+"textures/entity/zam/skin15",
+"textures/entity/zam/skin16",
+"textures/entity/zam/skin17"
+],
+"name": "PrinceZam Soldier",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:netherite_sword"
+]
+]
+},
+"zam_sorhin": {
+"hp": 50,
+"atk": 9,
+"speed": 0.36,
+"follow": 48,
+"w": 0.6,
+"h": 1.8,
+"skins": [
+"textures/entity/law/cmd_zam_sorhin"
+],
+"name": "Sorhin",
+"equip": [
+[
+"head",
+"minecraft:netherite_helmet"
+],
+[
+"chest",
+"minecraft:netherite_chestplate"
+],
+[
+"legs",
+"minecraft:netherite_leggings"
+],
+[
+"feet",
+"minecraft:netherite_boots"
+],
+[
+"mainhand",
+"minecraft:netherite_sword"
+]
+]
+}
+}
