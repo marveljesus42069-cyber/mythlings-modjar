@@ -1,6 +1,8 @@
 package dev.unarmies;
 
 import net.fabricmc.fabric.api.event.lifecycle.v1.ServerTickEvents;
+import net.minecraft.core.registries.BuiltInRegistries;
+import net.minecraft.resources.Identifier;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.world.entity.Entity;
 import net.minecraft.world.entity.EntitySpawnReason;
@@ -36,8 +38,13 @@ public final class Cannons {
         l.explode(null, x, y, z, power, Level.ExplosionInteraction.TNT);
     }
 
-    private static void spawn(ServerLevel l, EntityType<?> type, double x, double y, double z, double dy) {
-        Entity e = type.create(l, EntitySpawnReason.MOB_SUMMONED);
+    private static Entity make(ServerLevel l, String id) {
+        EntityType<?> type = BuiltInRegistries.ENTITY_TYPE.getOptional(Identifier.parse(id)).orElse(null);
+        return type == null ? null : type.create(l, EntitySpawnReason.MOB_SUMMONED);
+    }
+
+    private static void spawn(ServerLevel l, String id, double x, double y, double z, double dy) {
+        Entity e = make(l, id);
         if (e == null) return;
         e.setPos(x, y, z);
         e.setDeltaMovement(0.0, dy, 0.0);
@@ -63,20 +70,20 @@ public final class Cannons {
             case "wither" -> {
                 for (int i = 0; i < 30; i++) {
                     double dx = (rnd.nextDouble() - 0.5) * 14, dz = (rnd.nextDouble() - 0.5) * 14;
-                    later(l, 10 + i * 3, () -> spawn(l, EntityType.WITHER_SKULL, x + dx, y + 40, z + dz, -1.2));
+                    later(l, 10 + i * 3, () -> spawn(l, "minecraft:wither_skull", x + dx, y + 40, z + dz, -1.2));
                 }
             }
             case "arrows" -> {
                 for (int i = 0; i < 80; i++) {
                     double dx = (rnd.nextDouble() - 0.5) * 16, dz = (rnd.nextDouble() - 0.5) * 16;
-                    later(l, 10 + i, () -> spawn(l, EntityType.ARROW, x + dx, y + 35, z + dz, -2.5));
+                    later(l, 10 + i, () -> spawn(l, "minecraft:arrow", x + dx, y + 35, z + dz, -2.5));
                 }
             }
             case "tnt" -> {
                 for (int i = 0; i < 12; i++) {
                     double dx = (rnd.nextDouble() - 0.5) * 8, dz = (rnd.nextDouble() - 0.5) * 8;
                     later(l, 5 + i * 3, () -> {
-                        Entity e = EntityType.TNT.create(l, EntitySpawnReason.MOB_SUMMONED);
+                        Entity e = make(l, "minecraft:tnt");
                         if (e == null) return;
                         e.setPos(x + dx, y + 25, z + dz);
                         if (e instanceof PrimedTnt t) t.setFuse(60);
