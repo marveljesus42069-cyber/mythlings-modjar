@@ -4,6 +4,9 @@ import dev.unarmies.ArmiesMod;
 import dev.unarmies.ArmyEntity;
 import net.minecraft.client.renderer.entity.EntityRendererProvider;
 import net.minecraft.client.renderer.entity.HumanoidMobRenderer;
+import net.minecraft.client.model.geom.ModelLayers;
+import net.minecraft.client.model.ArmorModelSet;
+import net.minecraft.client.renderer.entity.layers.HumanoidArmorLayer;
 import net.minecraft.resources.Identifier;
 
 import java.util.HashMap;
@@ -14,6 +17,9 @@ public class ArmyRenderer extends HumanoidMobRenderer<ArmyEntity, ArmyRenderStat
 
     public ArmyRenderer(EntityRendererProvider.Context ctx) {
         super(ctx, new ArmyModel(), 0.5f);
+        this.addLayer(new HumanoidArmorLayer<>(this,
+                ArmorModelSet.bake(ModelLayers.PLAYER_ARMOR, ctx.getModelSet(), ArmyModel::new),
+                ctx.getEquipmentRenderer()));
     }
 
     @Override
