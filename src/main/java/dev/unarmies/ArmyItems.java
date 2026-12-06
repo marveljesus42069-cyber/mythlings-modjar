@@ -1,18 +1,24 @@
 package dev.unarmies;
 
 import com.google.gson.JsonObject;
+import net.minecraft.core.BlockPos;
 import net.minecraft.core.Registry;
 import net.minecraft.core.component.DataComponents;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
+import net.minecraft.network.chat.Component;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.server.level.ServerLevel;
+import net.minecraft.world.InteractionHand;
 import net.minecraft.world.InteractionResult;
 import net.minecraft.world.entity.EntitySpawnReason;
 import net.minecraft.world.entity.EntityType;
+import net.minecraft.world.entity.Entity;
+import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.Item;
-import net.minecraft.world.item.context.UseOnContext;
-import net.minecraft.core.BlockPos;
+import net.minecraft.world.level.Level;
+import net.minecraft.world.phys.AABB;
+import net.minecraft.world.phys.Vec3;
 
 import java.util.ArrayList;
 import java.util.LinkedHashMap;
@@ -22,27 +28,65 @@ import java.util.Map;
 public final class ArmyItems {
     public static final Map<String, Item> ITEMS = new LinkedHashMap<>();
 
-    /** A totem summons a small squad of its legion where it is used: totem_of_null -> null_*, totem_of_mafia -> mafia_*, ... */
-    static class TotemItem extends Item {
+    /** Trigger item -> legion prefix of the soldiers it summons (from the original addon's main.js). */
+    static final Map<String, String> TRIGGERS = new LinkedHashMap<>();
+    static {
+        String[][] t = {
+            {"totem_of_null", "null"}, {"totem_of_mafia", "mafia"}, {"purple_dye_toxic", "toxic"},
+            {"flow_trim_of_director", "director"}, {"popped_chorus_of_end", "end"}, {"cyan_dye_d13", "d13"},
+            {"dark_blue_dye_sleepy", "sleepy"}, {"slime_of_farlanders", "farl"}, {"book_of_eggchan", "egg"},
+            {"emerald_of_soulkeepers", "soul"}, {"goat_horn_of_law", "law"}, {"clowns_mask", "clown"},
+            {"enchanted_spider_eye", "spider"}, {"enchanted_breeze_rod", "mist"}, {"raw_gold_of_zam", "zam"},
+            {"nautilus_shell_of_pirates", "pirate"}, {"parrots_feather", "parrot"}, {"raw_iron_of_warriors", "warrior"},
+            {"diamond_of_bat", "bat"}, {"powder_of_cindercrest", "cinder"},
+            {"rodstub_squad_bat", "bat"}, {"rodstub_squad_cinder", "cinder"}, {"rodstub_squad_clown", "clown"},
+            {"rodstub_squad_d13", "d13"}, {"rodstub_squad_dir", "director"}, {"rodstub_squad_egg", "egg"},
+            {"rodstub_squad_end", "end"}, {"rodstub_squad_farl", "farl"}, {"rodstub_squad_law", "law"},
+            {"rodstub_squad_mafia", "mafia"}, {"rodstub_squad_mist", "mist"}, {"rodstub_squad_null", "null"},
+            {"rodstub_squad_sleepy", "sleepy"}, {"rodstub_squad_soul", "soul"}, {"rodstub_squad_spider", "spider"},
+            {"rodstub_squad_tox", "toxic"}, {"rodstub_squad_warrior", "warrior"}, {"rodstub_squad_zam", "zam"},
+        };
+        for (String[] e : t) TRIGGERS.put(e[0], e[1]);
+    }
+
+    /**
+     * Right-click: summon a squad of the legion that is yours (follows you, attacks hostile mobs).
+     * Sneak + right-click: dismiss your soldiers of that legion within 64 blocks.
+     */
+    static class SummonItem extends Item {
         final String prefix;
-        TotemItem(String prefix, Properties p) { super(p); this.prefix = prefix; }
+        SummonItem(String prefix, Properties p) { super(p); this.prefix = prefix; }
 
         @Override
-        public InteractionResult useOn(UseOnContext ctx) {
-            if (!(ctx.getLevel() instanceof ServerLevel level)) return InteractionResult.SUCCESS;
-            List<String> pool = new ArrayList<>();
-            for (String n : ArmiesMod.TYPES.keySet()) if (n.startsWith(prefix + "_")) pool.add(n);
-            if (pool.isEmpty()) return InteractionResult.FAIL;
-            BlockPos at = ctx.getClickedPos().above();
-            for (int i = 0; i < 5; i++) {
-                EntityType<ArmyEntity> t = ArmiesMod.TYPES.get(pool.get(level.getRandom().nextInt(pool.size())));
-                ArmyEntity e = t.create(level, EntitySpawnReason.MOB_SUMMONED);
-                if (e == null) continue;
-                e.setPos(at.getX() + 0.5 + (i - 2) * 1.2, at.getY(), at.getZ() + 0.5);
-                e.finalizeSpawn(level, level.getCurrentDifficultyAt(at), EntitySpawnReason.MOB_SUMMONED, null);
-                level.addFreshEntity(e);
+        public InteractionResult use(Level level, Player player, InteractionHand hand) {
+            if (!(level instanceof ServerLevel server)) return InteractionResult.SUCCESS;
+            if (player.isShiftKeyDown()) {
+                int n = 0;
+                AABB box = player.getBoundingBox().inflate(64);
+                for (Entity e : server.getEntities((Entity) null, box, x -> x instanceof ArmyEntity)) {
+                    ArmyEntity a = (ArmyEntity) e;
+                    if (a.isOwnedBy(player) && a.legion().equals(prefix)) { a.discard(); n++; }
+                }
+                player.displayClientMessage(Component.literal("Dismissed " + n + " soldiers."), true);
+                return InteractionResult.SUCCESS;
             }
-            if (ctx.getPlayer() != null && !ctx.getPlayer().isCreative()) ctx.getItemInHand().shrink(1);
+            List<String> pool = new ArrayList<>();
+            for (String n : ArmiesMod.TYPES.keySet()) if (n.equals(prefix) || n.startsWith(prefix + "_")) pool.add(n);
+            if (pool.isEmpty()) return InteractionResult.FAIL;
+            Vec3 look = player.getLookAngle();
+            for (int i = 0; i < 5; i++) {
+                EntityType<ArmyEntity> t = ArmiesMod.TYPES.get(pool.get(server.getRandom().nextInt(pool.size())));
+                ArmyEntity e = t.create(server, EntitySpawnReason.MOB_SUMMONED);
+                if (e == null) continue;
+                double x = player.getX() + look.x * 3 + (i - 2) * 1.2;
+                double z = player.getZ() + look.z * 3 + (i - 2) * 0.4;
+                e.setPos(x, player.getY(), z);
+                e.finalizeSpawn(server, server.getCurrentDifficultyAt(BlockPos.containing(x, player.getY(), z)),
+                        EntitySpawnReason.MOB_SUMMONED, null);
+                e.setOwner(player);
+                server.addFreshEntity(e);
+            }
+            player.displayClientMessage(Component.literal("Summoned 5 soldiers. Right-click one to make it stay or follow."), true);
             return InteractionResult.SUCCESS;
         }
     }
@@ -54,8 +98,8 @@ public final class ArmyItems {
             ResourceKey<Item> key = ResourceKey.create(Registries.ITEM, ArmiesMod.id(name));
             Item.Properties props = new Item.Properties().setId(key).stacksTo(d.get("stack").getAsInt());
             if (d.get("glint").getAsBoolean()) props = props.component(DataComponents.ENCHANTMENT_GLINT_OVERRIDE, true);
-            Item item = name.startsWith("totem_of_")
-                    ? new TotemItem(name.substring("totem_of_".length()), props) : new Item(props);
+            String prefix = TRIGGERS.get(name);
+            Item item = prefix != null ? new SummonItem(prefix, props) : new Item(props);
             ITEMS.put(name, Registry.register(BuiltInRegistries.ITEM, key, item));
         }
     }

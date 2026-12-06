@@ -22,6 +22,13 @@ import net.minecraft.world.entity.ai.goal.target.HurtByTargetGoal;
 import net.minecraft.world.entity.ai.goal.target.NearestAttackableTargetGoal;
 import net.minecraft.world.entity.monster.Monster;
 import net.minecraft.world.entity.player.Player;
+import net.minecraft.world.entity.LivingEntity;
+import net.minecraft.world.entity.ai.goal.Goal;
+import net.minecraft.world.InteractionHand;
+import net.minecraft.world.InteractionResult;
+import net.minecraft.network.chat.Component;
+import java.util.EnumSet;
+import java.util.UUID;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.ServerLevelAccessor;
@@ -47,8 +54,76 @@ public class ArmyEntity extends PathfinderMob {
         return skins.get(i).getAsString();
     }
 
+    private static final String OWNER_TAG = "unarmies_owner_";
+    private static final String STAY_TAG = "unarmies_stay";
+
+    /** Legion prefix, e.g. "null" for null_bat_spy, "d13" for d13_*. */
+    public String legion() {
+        String k = key();
+        int i = k.indexOf('_');
+        return i < 0 ? k : k.substring(0, i);
+    }
+
+    public void setOwner(Player p) { addTag(OWNER_TAG + p.getUUID()); }
+
+    public UUID ownerId() {
+        for (String t : getTags()) if (t.startsWith(OWNER_TAG)) {
+            try { return UUID.fromString(t.substring(OWNER_TAG.length())); } catch (IllegalArgumentException ignored) { }
+        }
+        return null;
+    }
+
+    public boolean isOwnedBy(Player p) { UUID o = ownerId(); return o != null && o.equals(p.getUUID()); }
+    public boolean isStaying() { return getTags().contains(STAY_TAG); }
+
+    @Override
+    public boolean canAttack(LivingEntity target) {
+        UUID o = ownerId();
+        if (o != null) {
+            if (target.getUUID().equals(o)) return false;
+            if (target instanceof ArmyEntity a && o.equals(a.ownerId())) return false;
+        }
+        if (target instanceof Player) return false;
+        return super.canAttack(target);
+    }
+
+    @Override
+    public InteractionResult mobInteract(Player player, InteractionHand hand) {
+        if (isOwnedBy(player) && hand == InteractionHand.MAIN_HAND && player.getMainHandItem().isEmpty()) {
+            if (!level().isClientSide()) {
+                if (isStaying()) removeTag(STAY_TAG); else addTag(STAY_TAG);
+                player.displayClientMessage(Component.literal(isStaying() ? "Staying here." : "Following you."), true);
+            }
+            return InteractionResult.SUCCESS;
+        }
+        return super.mobInteract(player, hand);
+    }
+
+    /** Keeps owned soldiers near their owner unless told to stay. */
+    static class FollowOwnerGoal extends Goal {
+        private final ArmyEntity mob;
+        private Player owner;
+        FollowOwnerGoal(ArmyEntity mob) { this.mob = mob; setFlags(EnumSet.of(Flag.MOVE)); }
+
+        @Override public boolean canUse() {
+            UUID id = mob.ownerId();
+            if (id == null || mob.isStaying() || mob.getTarget() != null) return false;
+            owner = mob.level().getPlayerByUUID(id);
+            return owner != null && mob.distanceToSqr(owner) > 36.0;
+        }
+        @Override public boolean canContinueToUse() {
+            return owner != null && !mob.isStaying() && mob.getTarget() == null && mob.distanceToSqr(owner) > 9.0;
+        }
+        @Override public void tick() {
+            if (mob.distanceToSqr(owner) > 1024.0) mob.setPos(owner.getX(), owner.getY(), owner.getZ());
+            else mob.getNavigation().moveTo(owner, 1.2);
+        }
+        @Override public void stop() { mob.getNavigation().stop(); owner = null; }
+    }
+
     @Override
     protected void registerGoals() {
+        goalSelector.addGoal(3, new FollowOwnerGoal(this));
         goalSelector.addGoal(0, new FloatGoal(this));
         goalSelector.addGoal(2, new MeleeAttackGoal(this, 1.1, true));
         goalSelector.addGoal(5, new WaterAvoidingRandomStrollGoal(this, 0.8));
