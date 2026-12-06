@@ -1,4 +1,4 @@
-package dev.unarmies;
+package dev.unstableunits;
 
 import com.google.gson.Gson;
 import com.google.gson.JsonObject;
@@ -23,7 +23,7 @@ import java.util.LinkedHashMap;
 import java.util.Map;
 
 public class ArmiesMod implements ModInitializer {
-    public static final String MOD_ID = "unarmies";
+    public static final String MOD_ID = "unstableunits";
     /** Per-soldier data parsed from armies.json (generated from the Bedrock addon). */
     public static final Map<String, JsonObject> DATA = new LinkedHashMap<>();
     public static final Map<String, EntityType<ArmyEntity>> TYPES = new LinkedHashMap<>();
@@ -52,7 +52,7 @@ public class ArmiesMod implements ModInitializer {
         }
         ArmyItems.register();
         CreativeModeTab tab = FabricCreativeModeTab.builder()
-                .title(Component.translatable("itemGroup.unarmies"))
+                .title(Component.translatable("itemGroup.unstableunits"))
                 .icon(() -> new ItemStack(ArmyItems.ITEMS.values().iterator().next()))
                 .displayItems((params, out) -> ArmyItems.ITEMS.values().forEach(out::accept)).build();
         Registry.register(BuiltInRegistries.CREATIVE_MODE_TAB, id("main"), tab);

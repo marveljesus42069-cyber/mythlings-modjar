@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "id": "unarmies",
+  "id": "unstableunits",
   "version": "${version}",
-  "name": "All The Armies",
-  "description": "210 named soldiers from the All The Armies addon, ported to Fabric. Right-click the Totem of Null to summon the Null Legion.",
+  "name": "Unstable Units",
+  "description": "210 named soldiers from the Unstable Units addon, ported to Fabric. Right-click the Totem of Null to summon the Null Legion.",
   "icon": "icon.png",
   "environment": "*",
   "entrypoints": {
-    "main": ["dev.unarmies.ArmiesMod"],
-    "client": ["dev.unarmies.client.ArmiesClient"]
+    "main": ["dev.unstableunits.ArmiesMod"],
+    "client": ["dev.unstableunits.client.ArmiesClient"]
   },
   "depends": {
     "fabricloader": ">=0.19.5",
