@@ -20,7 +20,10 @@ jobs:
         if: failure()
         shell: bash
         run: |
-          grep -E "error:|warning: \[removal\]" build.log | head -40 | while read -r l; do echo "::error::${l}"; done
+          grep -E -A2 "error:" build.log | grep -v '^--$' | paste -sd' ' | sed 's/ \/home\/runner/\n\/home\/runner/g' | head -40 | while read -r l; do echo "::error::${l}"; done
+          for j in $(find ~/.gradle -name '*.jar' -path '*minecraft*' 2>/dev/null | head -20); do
+            unzip -l "$j" 2>/dev/null | grep -iE "ArmorModelSet|EquipmentLayerRenderer|HumanoidArmorLayer|EquipmentRenderer" | awk '{print $4}' | head -10 | while read -r c; do echo "::error::CLASS ${c}"; done
+          done
       - uses: actions/upload-artifact@v4
         with:
           name: unstableunits-jar
