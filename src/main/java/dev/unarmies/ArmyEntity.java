@@ -54,6 +54,10 @@ public class ArmyEntity extends PathfinderMob {
         return skins.get(i).getAsString();
     }
 
+    static void msg(Player p, Component c) {
+        if (p instanceof net.minecraft.server.level.ServerPlayer sp) sp.sendSystemMessage(c, true);
+    }
+
     private static final String OWNER_TAG = "unarmies_owner_";
     private static final String STAY_TAG = "unarmies_stay";
 
@@ -67,14 +71,14 @@ public class ArmyEntity extends PathfinderMob {
     public void setOwner(Player p) { addTag(OWNER_TAG + p.getUUID()); }
 
     public UUID ownerId() {
-        for (String t : getTags()) if (t.startsWith(OWNER_TAG)) {
+        for (String t : entityTags()) if (t.startsWith(OWNER_TAG)) {
             try { return UUID.fromString(t.substring(OWNER_TAG.length())); } catch (IllegalArgumentException ignored) { }
         }
         return null;
     }
 
     public boolean isOwnedBy(Player p) { UUID o = ownerId(); return o != null && o.equals(p.getUUID()); }
-    public boolean isStaying() { return getTags().contains(STAY_TAG); }
+    public boolean isStaying() { return entityTags().contains(STAY_TAG); }
 
     @Override
     public boolean canAttack(LivingEntity target) {
@@ -92,7 +96,7 @@ public class ArmyEntity extends PathfinderMob {
         if (isOwnedBy(player) && hand == InteractionHand.MAIN_HAND && player.getMainHandItem().isEmpty()) {
             if (!level().isClientSide()) {
                 if (isStaying()) removeTag(STAY_TAG); else addTag(STAY_TAG);
-                player.displayClientMessage(Component.literal(isStaying() ? "Staying here." : "Following you."), true);
+                msg(player, Component.literal(isStaying() ? "Staying here." : "Following you."));
             }
             return InteractionResult.SUCCESS;
         }

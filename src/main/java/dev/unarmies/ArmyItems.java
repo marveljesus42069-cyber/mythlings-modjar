@@ -28,6 +28,10 @@ import java.util.Map;
 public final class ArmyItems {
     public static final Map<String, Item> ITEMS = new LinkedHashMap<>();
 
+    static void msg(Player p, Component c) {
+        if (p instanceof net.minecraft.server.level.ServerPlayer sp) sp.sendSystemMessage(c, true);
+    }
+
     /** Trigger item -> legion prefix of the soldiers it summons (from the original addon's main.js). */
     static final Map<String, String> TRIGGERS = new LinkedHashMap<>();
     static {
@@ -67,7 +71,7 @@ public final class ArmyItems {
                     ArmyEntity a = (ArmyEntity) e;
                     if (a.isOwnedBy(player) && a.legion().equals(prefix)) { a.discard(); n++; }
                 }
-                player.displayClientMessage(Component.literal("Dismissed " + n + " soldiers."), true);
+                msg(player, Component.literal("Dismissed " + n + " soldiers."));
                 return InteractionResult.SUCCESS;
             }
             List<String> pool = new ArrayList<>();
@@ -86,7 +90,7 @@ public final class ArmyItems {
                 e.setOwner(player);
                 server.addFreshEntity(e);
             }
-            player.displayClientMessage(Component.literal("Summoned 5 soldiers. Right-click one to make it stay or follow."), true);
+            msg(player, Component.literal("Summoned 5 soldiers. Right-click one to make it stay or follow."));
             return InteractionResult.SUCCESS;
         }
     }
