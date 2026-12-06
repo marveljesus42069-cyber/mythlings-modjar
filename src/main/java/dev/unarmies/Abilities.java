@@ -47,13 +47,42 @@ public final class Abilities {
         }
         // Spies and the Mafia stay invisible (armour still shows, like the original's hidden skins)
         if (k.contains("spy") || k.startsWith("mafia_dmem") || k.endsWith("_dmem")) eff(e, MobEffects.INVISIBILITY, 0);
-        if (e.getMainHandItem().is(Items.MACE)) {
-            eff(e, MobEffects.SLOW_FALLING, 0); // stands in for the original's Feather Falling IV boots
+        // Totems of Undying: vanilla pops them from either hand for any living entity
+        boolean totemUser = k.equals("soul_sharpness") || k.equals("end_timedeo") || k.equals("warrior_phantom") || k.equals("pirate_wemmbu");
+        if (totemUser || (hp >= 60 && e.getOffhandItem().isEmpty())) e.setItemSlot(EquipmentSlot.OFFHAND, new net.minecraft.world.item.ItemStack(Items.TOTEM_OF_UNDYING));
+    }
+
+    static final java.util.Set<String> ELYTRA = java.util.Set.of("elytra_commander", "cinder_shoebilly", "clown_shoebilly", "law_venthatguy",
+            "mist_mistrul", "spider_wemmbu", "pirate_wemmbu", "d13_wemmbu", "egg_wemmbu", "parrot_minutetech", "mafia_marlowww");
+
+    static boolean noFall(ArmyEntity e) { return ELYTRA.contains(e.key()) || e.getMainHandItem().is(Items.MACE); }
+
+    public static void init() {
+        net.fabricmc.fabric.api.entity.event.v1.ServerLivingEntityEvents.ALLOW_DAMAGE.register((victim, source, amount) ->
+                !(victim instanceof ArmyEntity a && noFall(a) && source.is(net.minecraft.tags.DamageTypeTags.IS_FALL)));
+    }
+
+    /** Elytra mace technique: launch toward a distant target, then dive onto it (the mace smashes using the fall distance). */
+    static void elytraTick(ArmyEntity e) {
+        var t = e.getTarget();
+        if (t == null || !ELYTRA.contains(e.key()) || !e.getMainHandItem().is(Items.MACE)) return;
+        double d = e.distanceTo(t);
+        if (e.tickCount % 120 == 0 && e.onGround() && d > 6 && d < 40) {
+            double dx = t.getX() - e.getX(), dz = t.getZ() - e.getZ(), len = Math.max(0.1, Math.sqrt(dx * dx + dz * dz));
+            e.setDeltaMovement(dx / len * 0.9, 1.5, dz / len * 0.9);
+            e.hurtMarked = true;
+            e.level().playSound(null, e.blockPosition(), SoundEvents.ELYTRA_FLYING, SoundSource.NEUTRAL, 1f, 1f);
+        } else if (!e.onGround() && e.getDeltaMovement().y < 0.1 && d < 40) {
+            // glide toward the target and dive onto it
+            double dx = t.getX() - e.getX(), dz = t.getZ() - e.getZ(), len = Math.max(0.1, Math.sqrt(dx * dx + dz * dz));
+            var m = e.getDeltaMovement();
+            e.setDeltaMovement(m.x * 0.8 + dx / len * 0.12, m.y - 0.04, m.z * 0.8 + dz / len * 0.12);
         }
     }
 
     /** Called every tick on the server: emergency healing like the original's golden apple eating. */
     public static void tick(ArmyEntity e) {
+        elytraTick(e);
         if (e.tickCount % 200 == 0 && e.getHealth() < e.getMaxHealth() * 0.5f && e.getTarget() != null) {
             e.addEffect(new MobEffectInstance(MobEffects.REGENERATION, 100, 1));
             e.addEffect(new MobEffectInstance(MobEffects.ABSORPTION, 600, 1));
