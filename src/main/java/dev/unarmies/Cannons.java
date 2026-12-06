@@ -1,0 +1,91 @@
+package dev.unarmies;
+
+import net.fabricmc.fabric.api.event.lifecycle.v1.ServerTickEvents;
+import net.minecraft.server.level.ServerLevel;
+import net.minecraft.world.entity.Entity;
+import net.minecraft.world.entity.EntitySpawnReason;
+import net.minecraft.world.entity.EntityType;
+import net.minecraft.world.entity.item.PrimedTnt;
+import net.minecraft.world.level.Level;
+
+import java.util.ArrayList;
+import java.util.List;
+
+/** Orbital cannons rebuilt from the addon's descriptions: the rod is used on a block and the shot falls on that spot. */
+public final class Cannons {
+    private record Task(ServerLevel level, long at, Runnable run) { }
+
+    private static final List<Task> TASKS = new ArrayList<>();
+    private static long now = 0;
+
+    public static void init() {
+        ServerTickEvents.END_SERVER_TICK.register(server -> {
+            now++;
+            List<Task> due = new ArrayList<>();
+            for (Task t : TASKS) if (t.at <= now) due.add(t);
+            TASKS.removeAll(due);
+            for (Task t : due) {
+                try { t.run.run(); } catch (RuntimeException ignored) { }
+            }
+        });
+    }
+
+    private static void later(ServerLevel l, int delay, Runnable r) { TASKS.add(new Task(l, now + delay, r)); }
+
+    private static void boom(ServerLevel l, double x, double y, double z, float power) {
+        l.explode(null, x, y, z, power, Level.ExplosionInteraction.TNT);
+    }
+
+    private static void spawn(ServerLevel l, EntityType<?> type, double x, double y, double z, double dy) {
+        Entity e = type.create(l, EntitySpawnReason.MOB_SUMMONED);
+        if (e == null) return;
+        e.setPos(x, y, z);
+        e.setDeltaMovement(0.0, dy, 0.0);
+        l.addFreshEntity(e);
+    }
+
+    /** kind: nuke | stab | wither | arrows | tnt. Returns false for an unknown kind. */
+    public static boolean fire(String kind, ServerLevel l, double x, double y, double z) {
+        var rnd = l.getRandom();
+        switch (kind) {
+            case "nuke" -> {
+                for (int i = 0; i < 60; i++) {
+                    double dx = (rnd.nextDouble() - 0.5) * 36, dz = (rnd.nextDouble() - 0.5) * 36;
+                    later(l, 20 + i, () -> boom(l, x + dx, y, z + dz, 6.0f));
+                }
+            }
+            case "stab" -> {
+                for (int k = 0; k < 60; k++) {
+                    final int kk = k;
+                    later(l, 20 + k, () -> boom(l, x, y - kk * 2.5, z, 5.0f));
+                }
+            }
+            case "wither" -> {
+                for (int i = 0; i < 30; i++) {
+                    double dx = (rnd.nextDouble() - 0.5) * 14, dz = (rnd.nextDouble() - 0.5) * 14;
+                    later(l, 10 + i * 3, () -> spawn(l, EntityType.WITHER_SKULL, x + dx, y + 40, z + dz, -1.2));
+                }
+            }
+            case "arrows" -> {
+                for (int i = 0; i < 80; i++) {
+                    double dx = (rnd.nextDouble() - 0.5) * 16, dz = (rnd.nextDouble() - 0.5) * 16;
+                    later(l, 10 + i, () -> spawn(l, EntityType.ARROW, x + dx, y + 35, z + dz, -2.5));
+                }
+            }
+            case "tnt" -> {
+                for (int i = 0; i < 12; i++) {
+                    double dx = (rnd.nextDouble() - 0.5) * 8, dz = (rnd.nextDouble() - 0.5) * 8;
+                    later(l, 5 + i * 3, () -> {
+                        Entity e = EntityType.TNT.create(l, EntitySpawnReason.MOB_SUMMONED);
+                        if (e == null) return;
+                        e.setPos(x + dx, y + 25, z + dz);
+                        if (e instanceof PrimedTnt t) t.setFuse(60);
+                        l.addFreshEntity(e);
+                    });
+                }
+            }
+            default -> { return false; }
+        }
+        return true;
+    }
+}

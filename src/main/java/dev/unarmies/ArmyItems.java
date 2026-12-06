@@ -17,6 +17,7 @@ import net.minecraft.world.entity.Entity;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.level.Level;
+import net.minecraft.world.item.context.UseOnContext;
 import net.minecraft.world.phys.AABB;
 import net.minecraft.world.phys.Vec3;
 
@@ -97,6 +98,28 @@ public final class ArmyItems {
         }
     }
 
+    static final Map<String, String> CANNONS = Map.of(
+            "rodstub_nuke", "nuke", "rodstub_stab", "stab", "rodstub_wither", "wither",
+            "rodstub_arrows", "arrows", "rodstub_tntrod", "tnt");
+
+    /** Use on a block: the shot falls on that spot. The rod is used up (like the addon's rods breaking). */
+    static class CannonItem extends Item {
+        final String kind;
+        CannonItem(String kind, Properties p) { super(p); this.kind = kind; }
+
+        @Override
+        public InteractionResult useOn(UseOnContext ctx) {
+            if (!(ctx.getLevel() instanceof ServerLevel server)) return InteractionResult.SUCCESS;
+            BlockPos at = ctx.getClickedPos().above();
+            Cannons.fire(kind, server, at.getX() + 0.5, at.getY(), at.getZ() + 0.5);
+            if (ctx.getPlayer() != null) {
+                msg(ctx.getPlayer(), Component.literal("Cannon fired! Stand clear."));
+                if (!ctx.getPlayer().isCreative()) ctx.getItemInHand().shrink(1);
+            }
+            return InteractionResult.SUCCESS;
+        }
+    }
+
     public static void register() {
         JsonObject all = ArmiesMod.readJson("items.json");
         JsonObject RANKS = ArmiesMod.readJson("ranks.json");
@@ -108,7 +131,7 @@ public final class ArmyItems {
             String prefix = TRIGGERS.get(name);
             String rank = RANKS.has(name) ? RANKS.get(name).getAsString() : null;
             if (rank != null) { int u = rank.indexOf('_'); prefix = u < 0 ? rank : rank.substring(0, u); }
-            Item item = prefix != null ? new SummonItem(prefix, rank, props) : new Item(props);
+            Item item = CANNONS.containsKey(name) ? new CannonItem(CANNONS.get(name), props) : prefix != null ? new SummonItem(prefix, rank, props) : new Item(props);
             ITEMS.put(name, Registry.register(BuiltInRegistries.ITEM, key, item));
         }
     }
