@@ -64,7 +64,11 @@ public final class ArmyItems {
         final String prefix;
         final String fixed; // exact soldier type for rank rods, else null
         final int count;
-        SummonItem(String prefix, String fixed, int count, Properties p) { super(p); this.prefix = prefix; this.fixed = fixed; this.count = count; }
+        final boolean squad; // squad rod: 10 soldiers + one commander
+        SummonItem(String prefix, String fixed, int count, boolean squad, Properties p) { super(p); this.prefix = prefix; this.fixed = fixed; this.count = count; this.squad = squad; }
+
+        private static final JsonObject SQUADS = ArmiesMod.readJson("squads.json");
+        private static String squadKey(String legion) { return legion.equals("toxic") ? "tox" : legion.equals("director") ? "dir" : legion; }
 
         @Override
         public InteractionResult use(Level level, Player player, InteractionHand hand) {
@@ -80,7 +84,16 @@ public final class ArmyItems {
                 return InteractionResult.SUCCESS;
             }
             List<String> pool = new ArrayList<>();
+            String commander = null;
+            JsonObject sq = SQUADS.has(squadKey(prefix)) ? SQUADS.getAsJsonObject(squadKey(prefix)) : null;
             if (fixed != null) pool.add(fixed);
+            else if (sq != null && sq.getAsJsonArray("soldiers").size() > 0) {
+                for (var el : sq.getAsJsonArray("soldiers")) pool.add(el.getAsString());
+                if (squad && sq.getAsJsonArray("commanders").size() > 0) {
+                    var cs = sq.getAsJsonArray("commanders");
+                    commander = cs.get(server.getRandom().nextInt(cs.size())).getAsString();
+                }
+            }
             else for (String n : ArmiesMod.TYPES.keySet()) if (n.equals(prefix) || n.startsWith(prefix + "_")) pool.add(n);
             if (pool.isEmpty()) return InteractionResult.FAIL;
             Vec3 look = player.getLookAngle();
@@ -96,7 +109,17 @@ public final class ArmyItems {
                 e.setOwner(player);
                 server.addFreshEntity(e);
             }
-            msg(player, Component.literal("Summoned " + count + " soldiers. Right-click one to make it stay or follow."));
+            if (commander != null && ArmiesMod.TYPES.containsKey(commander)) {
+                ArmyEntity c = ArmiesMod.TYPES.get(commander).create(server, EntitySpawnReason.MOB_SUMMONED);
+                if (c != null) {
+                    double cx = player.getX() + look.x * 5, cz = player.getZ() + look.z * 5;
+                    c.setPos(cx, player.getY(), cz);
+                    c.finalizeSpawn(server, server.getCurrentDifficultyAt(BlockPos.containing(cx, player.getY(), cz)), EntitySpawnReason.MOB_SUMMONED, null);
+                    c.setOwner(player);
+                    server.addFreshEntity(c);
+                }
+            }
+            msg(player, Component.literal("Summoned " + count + (commander != null ? " soldiers and a commander." : " soldiers.") + " Right-click one to make it stay or follow."));
             return InteractionResult.SUCCESS;
         }
     }
@@ -175,7 +198,7 @@ public final class ArmyItems {
                 ITEMS.put(name, Registry.register(BuiltInRegistries.ITEM, key, new Rods.RodItem(Rods.KINDS.get(name), props)));
                 continue;
             }
-            Item item = CANNONS.containsKey(name) ? new CannonItem(CANNONS.get(name), props) : prefix != null ? new SummonItem(prefix, rank, name.startsWith("rodstub_squad_") ? 10 : 5, props) : new Item(props);
+            Item item = CANNONS.containsKey(name) ? new CannonItem(CANNONS.get(name), props) : prefix != null ? new SummonItem(prefix, rank, name.startsWith("rodstub_squad_") ? 10 : 5, name.startsWith("rodstub_squad_"), props) : new Item(props);
             ITEMS.put(name, Registry.register(BuiltInRegistries.ITEM, key, item));
         }
     }

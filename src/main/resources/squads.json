@@ -1,0 +1,236 @@
+{
+"null": {
+"soldiers": [
+"null"
+],
+"commanders": [
+"commander",
+"elytra_commander",
+"wraith",
+"slicee",
+"shelldon"
+]
+},
+"law": {
+"soldiers": [
+"law_man"
+],
+"commanders": [
+"law_deputy_ace",
+"law_oroboros",
+"law_sargelaw",
+"law_godofwar",
+"law_sargeraxby",
+"law_morrow",
+"law_orioncat",
+"law_swight",
+"law_venthatguy"
+]
+},
+"cinder": {
+"soldiers": [
+"cinder_member"
+],
+"commanders": [
+"cinder_shoebilly",
+"cinder_bossstream",
+"cinder_flamefrags"
+]
+},
+"clown": {
+"soldiers": [
+"clown_member"
+],
+"commanders": [
+"clown_pierce",
+"clown_emberrat",
+"clown_torrin",
+"clown_ferre",
+"clown_mugm",
+"clown_4blaze",
+"clown_shoebilly"
+]
+},
+"spider": {
+"soldiers": [
+"spider_soldier"
+],
+"commanders": [
+"spider_yungyx",
+"spider_wemmbu",
+"spider_infamousjj",
+"spider_codmaster",
+"spider_wraith"
+]
+},
+"mist": {
+"soldiers": [
+"mist_member"
+],
+"commanders": [
+"mist_mistrul"
+]
+},
+"zam": {
+"soldiers": [
+"zam_soldier"
+],
+"commanders": [
+"zam_manepear",
+"zam_pangi",
+"zam_sorhin",
+"zam_lezy",
+"zam_luigitoan",
+"zam_peentar",
+"zam_dol9hin",
+"zam_flamefrags"
+]
+},
+"warrior": {
+"soldiers": [
+"warrior_member"
+],
+"commanders": [
+"warrior_smokebomb",
+"warrior_phantom",
+"warrior_witherstorm",
+"warrior_whirlwind"
+]
+},
+"bat": {
+"soldiers": [
+"bat_spy"
+],
+"commanders": [
+"bat_jumperwho",
+"bat_nufuli",
+"bat_derapchu"
+]
+},
+"mafia": {
+"soldiers": [
+"mafia_untrimmed",
+"mafia_copper",
+"mafia_iron",
+"mafia_gold"
+],
+"commanders": [
+"mafia_flamefrags",
+"mafia_minutetech",
+"mafia_venom",
+"mafia_quackenstein",
+"mafia_cocomelon",
+"mafia_iqcniq",
+"mafia_crystzx",
+"mafia_mp6"
+]
+},
+"soul": {
+"soldiers": [
+"soul_keeper"
+],
+"commanders": []
+},
+"sleepy": {
+"soldiers": [
+"sleepy_member",
+"sleepy_elite"
+],
+"commanders": [
+"sleepy_squidkid",
+"sleepy_bacon"
+]
+},
+"d13": {
+"soldiers": [
+"d13_member"
+],
+"commanders": [
+"d13_wifies",
+"d13_theobald",
+"d13_spoke",
+"d13_mapicc",
+"d13_wemmbu",
+"d13_eggchan",
+"d13_flamefrags",
+"d13_jaden",
+"d13_princezam",
+"d13_minutetech",
+"d13_derapchu",
+"d13_jumperwho",
+"d13_horace",
+"d13_fymada",
+"d13_wato",
+"egg_kenadian_a",
+"d13_rekrap2",
+"d13_r4trick",
+"d13_f1nlo"
+]
+},
+"dir": {
+"soldiers": [
+"director_member"
+],
+"commanders": [
+"director_itzrealme",
+"director_mrcube6",
+"director_truoriginal"
+]
+},
+"egg": {
+"soldiers": [
+"egg_soldier"
+],
+"commanders": [
+"egg_wemmbu",
+"egg_arcn",
+"egg_dione4k",
+"egg_spongs",
+"egg_wato1876"
+]
+},
+"end": {
+"soldiers": [
+"end_soldier",
+"end_chungy"
+],
+"commanders": [
+"end_voidmoon",
+"end_minerman",
+"end_timedeo"
+]
+},
+"farl": {
+"soldiers": [
+"farl_village",
+"farl_cookie"
+],
+"commanders": [
+"farl_planetlord",
+"farl_magickarthur",
+"soul_serpentbound",
+"soul_nitenly",
+"soul_firestar",
+"soul_geegee",
+"soul_lakarek",
+"soul_mxsterwu",
+"soul_sharpness"
+]
+},
+"tox": {
+"soldiers": [
+"toxic_razor",
+"toxic_strength",
+"toxic_speed",
+"toxic_regen",
+"toxic_water",
+"toxic_poison",
+"toxic_instant",
+"toxic_venom_member"
+],
+"commanders": [
+"toxic_razor2gud",
+"toxic_t0x1n"
+]
+}
+}
