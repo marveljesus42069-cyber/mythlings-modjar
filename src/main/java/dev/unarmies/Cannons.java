@@ -105,6 +105,25 @@ public final class Cannons {
                     later(l, 10 + i * 2, () -> spawn(l, "minecraft:wind_charge", x + dx, y + 30, z + dz, -1.5));
                 }
             }
+            case "orbital" -> {
+                for (int i = 0; i < 30; i++) {
+                    double dx = (rnd.nextDouble() - 0.5) * 24, dz = (rnd.nextDouble() - 0.5) * 24;
+                    later(l, 15 + i * 2, () -> spawn(l, "minecraft:lightning_bolt", x + dx, y, z + dz, 0.0));
+                    later(l, 16 + i * 2, () -> boom(l, x + dx, y, z + dz, 3.0f));
+                }
+            }
+            case "warden" -> {
+                for (int i = 0; i < 25; i++) {
+                    double dx = (rnd.nextDouble() - 0.5) * 8, dz = (rnd.nextDouble() - 0.5) * 8;
+                    later(l, 20 + i * 2, () -> boom(l, x + dx, y, z + dz, 4.5f));
+                }
+            }
+            case "spiders" -> {
+                for (int i = 0; i < 15; i++) {
+                    double dx = (rnd.nextDouble() - 0.5) * 10, dz = (rnd.nextDouble() - 0.5) * 10;
+                    later(l, 10 + i * 3, () -> spawn(l, "minecraft:cave_spider", x + dx, y + 25, z + dz, -0.5));
+                }
+            }
             default -> { return false; }
         }
         return true;
