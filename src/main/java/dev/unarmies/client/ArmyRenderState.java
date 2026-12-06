@@ -1,4 +1,4 @@
-package dev.unstableunits.client;
+package dev.unarmies.client;
 
 import net.minecraft.client.renderer.entity.state.HumanoidRenderState;
 import net.minecraft.resources.Identifier;

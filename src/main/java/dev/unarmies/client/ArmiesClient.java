@@ -1,6 +1,6 @@
-package dev.unstableunits.client;
+package dev.unarmies.client;
 
-import dev.unstableunits.ArmiesMod;
+import dev.unarmies.ArmiesMod;
 import net.fabricmc.api.ClientModInitializer;
 import net.fabricmc.fabric.api.client.rendering.v1.EntityRendererRegistry;
 

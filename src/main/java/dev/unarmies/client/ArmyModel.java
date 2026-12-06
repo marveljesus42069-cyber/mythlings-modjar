@@ -1,4 +1,4 @@
-package dev.unstableunits.client;
+package dev.unarmies.client;
 
 import net.minecraft.client.model.HumanoidModel;
 import net.minecraft.client.model.geom.builders.CubeDeformation;

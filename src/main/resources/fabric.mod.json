@@ -7,8 +7,8 @@
   "icon": "icon.png",
   "environment": "*",
   "entrypoints": {
-    "main": ["dev.unstableunits.ArmiesMod"],
-    "client": ["dev.unstableunits.client.ArmiesClient"]
+    "main": ["dev.unarmies.ArmiesMod"],
+    "client": ["dev.unarmies.client.ArmiesClient"]
   },
   "depends": {
     "fabricloader": ">=0.19.5",

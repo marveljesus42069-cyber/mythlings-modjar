@@ -1,4 +1,4 @@
-package dev.unstableunits;
+package dev.unarmies;
 
 import com.google.gson.Gson;
 import com.google.gson.JsonObject;

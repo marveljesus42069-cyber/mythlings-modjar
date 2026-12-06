@@ -1,7 +1,7 @@
-package dev.unstableunits.client;
+package dev.unarmies.client;
 
-import dev.unstableunits.ArmiesMod;
-import dev.unstableunits.ArmyEntity;
+import dev.unarmies.ArmiesMod;
+import dev.unarmies.ArmyEntity;
 import net.minecraft.client.renderer.entity.EntityRendererProvider;
 import net.minecraft.client.renderer.entity.HumanoidMobRenderer;
 import net.minecraft.resources.Identifier;
