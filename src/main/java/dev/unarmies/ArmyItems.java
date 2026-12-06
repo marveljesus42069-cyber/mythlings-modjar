@@ -100,11 +100,20 @@ public final class ArmyItems {
         }
     }
 
-    static final Map<String, String> CANNONS = Map.of(
-            "rodstub_nuke", "nuke", "rodstub_stab", "stab", "rodstub_wither", "wither",
-            "rodstub_arrows", "arrows", "rodstub_tntrod", "tnt",
-            "rodstub_orbital", "orbital", "rodstub_wardenrod", "warden", "rodstub_arachnid", "spiders",
-            "rodstub_dogs", "dogs", "rodstub_horse", "horse", "rodstub_windrod", "wind");
+    static final Map<String, String> CANNONS = new LinkedHashMap<>();
+    static {
+        CANNONS.put("rodstub_nuke", "nuke");
+        CANNONS.put("rodstub_stab", "stab");
+        CANNONS.put("rodstub_wither", "wither");
+        CANNONS.put("rodstub_arrows", "arrows");
+        CANNONS.put("rodstub_tntrod", "tnt");
+        CANNONS.put("rodstub_orbital", "orbital");
+        CANNONS.put("rodstub_wardenrod", "warden");
+        CANNONS.put("rodstub_arachnid", "spiders");
+        CANNONS.put("rodstub_dogs", "dogs");
+        CANNONS.put("rodstub_horse", "horse");
+        CANNONS.put("rodstub_windrod", "wind");
+    }
 
     /** Use on a block: the shot falls on that spot. The rod is used up (like the addon's rods breaking). */
     static class CannonItem extends Item {
