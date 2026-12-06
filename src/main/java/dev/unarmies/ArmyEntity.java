@@ -45,7 +45,7 @@ public class ArmyEntity extends PathfinderMob {
                 .add(Attributes.FOLLOW_RANGE, d.get("follow").getAsDouble());
     }
 
-    private String key() { return BuiltInRegistries.ENTITY_TYPE.getKey(getType()).getPath(); }
+    String key() { return BuiltInRegistries.ENTITY_TYPE.getKey(getType()).getPath(); }
 
     /** Skin variant: stable per entity (UUID based), computed identically on client and server. */
     public String skin() {
