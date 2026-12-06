@@ -91,6 +91,20 @@ public final class Cannons {
                     });
                 }
             }
+            case "dogs", "horse" -> {
+                String id = kind.equals("dogs") ? "minecraft:wolf" : "minecraft:horse";
+                int n = kind.equals("dogs") ? 10 : 6;
+                for (int i = 0; i < n; i++) {
+                    double dx = (rnd.nextDouble() - 0.5) * 10, dz = (rnd.nextDouble() - 0.5) * 10;
+                    later(l, 10 + i * 4, () -> spawn(l, id, x + dx, y + 30, z + dz, -0.5));
+                }
+            }
+            case "wind" -> {
+                for (int i = 0; i < 40; i++) {
+                    double dx = (rnd.nextDouble() - 0.5) * 14, dz = (rnd.nextDouble() - 0.5) * 14;
+                    later(l, 10 + i * 2, () -> spawn(l, "minecraft:wind_charge", x + dx, y + 30, z + dz, -1.5));
+                }
+            }
             default -> { return false; }
         }
         return true;

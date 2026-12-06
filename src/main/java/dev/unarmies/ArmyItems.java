@@ -17,6 +17,8 @@ import net.minecraft.world.entity.Entity;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.level.Level;
+import net.minecraft.world.effect.MobEffectInstance;
+import net.minecraft.world.effect.MobEffects;
 import net.minecraft.world.item.context.UseOnContext;
 import net.minecraft.world.phys.AABB;
 import net.minecraft.world.phys.Vec3;
@@ -100,7 +102,8 @@ public final class ArmyItems {
 
     static final Map<String, String> CANNONS = Map.of(
             "rodstub_nuke", "nuke", "rodstub_stab", "stab", "rodstub_wither", "wither",
-            "rodstub_arrows", "arrows", "rodstub_tntrod", "tnt");
+            "rodstub_arrows", "arrows", "rodstub_tntrod", "tnt",
+            "rodstub_dogs", "dogs", "rodstub_horse", "horse", "rodstub_windrod", "wind");
 
     /** Use on a block: the shot falls on that spot. The rod is used up (like the addon's rods breaking). */
     static class CannonItem extends Item {
@@ -120,6 +123,27 @@ public final class ArmyItems {
         }
     }
 
+    /** Invisibility rods: your soldiers of that legion turn invisible for a minute. */
+    static class InvisItem extends Item {
+        final String prefix;
+        InvisItem(String prefix, Properties p) { super(p); this.prefix = prefix; }
+
+        @Override
+        public InteractionResult use(Level level, Player player, InteractionHand hand) {
+            if (!(level instanceof ServerLevel server)) return InteractionResult.SUCCESS;
+            int n = 0;
+            for (Entity e : server.getEntities((Entity) null, player.getBoundingBox().inflate(64), x -> x instanceof ArmyEntity)) {
+                ArmyEntity a = (ArmyEntity) e;
+                if (a.isOwnedBy(player) && a.legion().equals(prefix)) {
+                    a.addEffect(new MobEffectInstance(MobEffects.INVISIBILITY, 1200, 0));
+                    n++;
+                }
+            }
+            msg(player, Component.literal(n + " soldiers vanished."));
+            return InteractionResult.SUCCESS;
+        }
+    }
+
     public static void register() {
         JsonObject all = ArmiesMod.readJson("items.json");
         JsonObject RANKS = ArmiesMod.readJson("ranks.json");
@@ -131,6 +155,11 @@ public final class ArmyItems {
             String prefix = TRIGGERS.get(name);
             String rank = RANKS.has(name) ? RANKS.get(name).getAsString() : null;
             if (rank != null) { int u = rank.indexOf('_'); prefix = u < 0 ? rank : rank.substring(0, u); }
+            if (name.startsWith("rodstub_invis_")) {
+                String l = name.substring("rodstub_invis_".length());
+                ITEMS.put(name, Registry.register(BuiltInRegistries.ITEM, key, new InvisItem(l, props)));
+                continue;
+            }
             Item item = CANNONS.containsKey(name) ? new CannonItem(CANNONS.get(name), props) : prefix != null ? new SummonItem(prefix, rank, props) : new Item(props);
             ITEMS.put(name, Registry.register(BuiltInRegistries.ITEM, key, item));
         }
