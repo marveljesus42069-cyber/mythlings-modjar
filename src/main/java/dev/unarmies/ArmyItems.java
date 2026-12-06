@@ -124,7 +124,7 @@ public final class ArmyItems {
         public InteractionResult useOn(UseOnContext ctx) {
             if (!(ctx.getLevel() instanceof ServerLevel server)) return InteractionResult.SUCCESS;
             BlockPos at = ctx.getClickedPos().above();
-            Cannons.fire(kind, server, at.getX() + 0.5, at.getY(), at.getZ() + 0.5);
+            Cannons.fire(kind, server, at.getX() + 0.5, at.getY(), at.getZ() + 0.5, ctx.getPlayer());
             if (ctx.getPlayer() != null) {
                 msg(ctx.getPlayer(), Component.literal("Cannon fired! Stand clear."));
                 if (!ctx.getPlayer().isCreative()) ctx.getItemInHand().shrink(1);

@@ -52,7 +52,7 @@ public final class Cannons {
     }
 
     /** kind: nuke | stab | wither | arrows | tnt. Returns false for an unknown kind. */
-    public static boolean fire(String kind, ServerLevel l, double x, double y, double z) {
+    public static boolean fire(String kind, ServerLevel l, double x, double y, double z, net.minecraft.world.entity.player.Player owner) {
         var rnd = l.getRandom();
         switch (kind) {
             case "nuke" -> {
@@ -106,10 +106,22 @@ public final class Cannons {
                 }
             }
             case "orbital" -> {
-                for (int i = 0; i < 30; i++) {
-                    double dx = (rnd.nextDouble() - 0.5) * 24, dz = (rnd.nextDouble() - 0.5) * 24;
-                    later(l, 15 + i * 2, () -> spawn(l, "minecraft:lightning_bolt", x + dx, y, z + dz, 0.0));
-                    later(l, 16 + i * 2, () -> boom(l, x + dx, y, z + dz, 3.0f));
+                // the original loads 25-60 Null and fires them to the aimed block: they arrive as YOUR soldiers
+                EntityType<ArmyEntity> t = ArmiesMod.TYPES.get("null");
+                if (t == null) return false;
+                int n = 25 + rnd.nextInt(36);
+                for (int i = 0; i < n; i++) {
+                    double a = rnd.nextDouble() * Math.PI * 2, r = 1.5 + rnd.nextDouble() * 5;
+                    double dx = Math.cos(a) * r, dz = Math.sin(a) * r;
+                    later(l, 10 + i, () -> {
+                        ArmyEntity e = t.create(l, EntitySpawnReason.MOB_SUMMONED);
+                        if (e == null) return;
+                        e.setPos(x + dx, y + 1, z + dz);
+                        e.finalizeSpawn(l, l.getCurrentDifficultyAt(net.minecraft.core.BlockPos.containing(x + dx, y + 1, z + dz)),
+                                EntitySpawnReason.MOB_SUMMONED, null);
+                        if (owner != null) e.setOwner(owner);
+                        l.addFreshEntity(e);
+                    });
                 }
             }
             case "warden" -> {
