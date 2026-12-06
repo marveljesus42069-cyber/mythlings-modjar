@@ -63,7 +63,8 @@ public final class ArmyItems {
     static class SummonItem extends Item {
         final String prefix;
         final String fixed; // exact soldier type for rank rods, else null
-        SummonItem(String prefix, String fixed, Properties p) { super(p); this.prefix = prefix; this.fixed = fixed; }
+        final int count;
+        SummonItem(String prefix, String fixed, int count, Properties p) { super(p); this.prefix = prefix; this.fixed = fixed; this.count = count; }
 
         @Override
         public InteractionResult use(Level level, Player player, InteractionHand hand) {
@@ -83,19 +84,19 @@ public final class ArmyItems {
             else for (String n : ArmiesMod.TYPES.keySet()) if (n.equals(prefix) || n.startsWith(prefix + "_")) pool.add(n);
             if (pool.isEmpty()) return InteractionResult.FAIL;
             Vec3 look = player.getLookAngle();
-            for (int i = 0; i < 5; i++) {
+            for (int i = 0; i < count; i++) {
                 EntityType<ArmyEntity> t = ArmiesMod.TYPES.get(pool.get(server.getRandom().nextInt(pool.size())));
                 ArmyEntity e = t.create(server, EntitySpawnReason.MOB_SUMMONED);
                 if (e == null) continue;
-                double x = player.getX() + look.x * 3 + (i - 2) * 1.2;
-                double z = player.getZ() + look.z * 3 + (i - 2) * 0.4;
+                double x = player.getX() + look.x * 3 + (i - count / 2.0) * 1.2;
+                double z = player.getZ() + look.z * 3 + (i - count / 2.0) * 0.4;
                 e.setPos(x, player.getY(), z);
                 e.finalizeSpawn(server, server.getCurrentDifficultyAt(BlockPos.containing(x, player.getY(), z)),
                         EntitySpawnReason.MOB_SUMMONED, null);
                 e.setOwner(player);
                 server.addFreshEntity(e);
             }
-            msg(player, Component.literal("Summoned 5 soldiers. Right-click one to make it stay or follow."));
+            msg(player, Component.literal("Summoned " + count + " soldiers. Right-click one to make it stay or follow."));
             return InteractionResult.SUCCESS;
         }
     }
@@ -109,7 +110,6 @@ public final class ArmyItems {
         CANNONS.put("rodstub_tntrod", "tnt");
         CANNONS.put("rodstub_orbital", "orbital");
         CANNONS.put("rodstub_wardenrod", "warden");
-        CANNONS.put("rodstub_arachnid", "spiders");
         CANNONS.put("rodstub_dogs", "dogs");
         CANNONS.put("rodstub_horse", "horse");
         CANNONS.put("rodstub_windrod", "wind");
@@ -170,7 +170,11 @@ public final class ArmyItems {
                 ITEMS.put(name, Registry.register(BuiltInRegistries.ITEM, key, new InvisItem(l, props)));
                 continue;
             }
-            Item item = CANNONS.containsKey(name) ? new CannonItem(CANNONS.get(name), props) : prefix != null ? new SummonItem(prefix, rank, props) : new Item(props);
+            if (Rods.KINDS.containsKey(name)) {
+                ITEMS.put(name, Registry.register(BuiltInRegistries.ITEM, key, new Rods.RodItem(Rods.KINDS.get(name), props)));
+                continue;
+            }
+            Item item = CANNONS.containsKey(name) ? new CannonItem(CANNONS.get(name), props) : prefix != null ? new SummonItem(prefix, rank, name.startsWith("rodstub_squad_") ? 10 : 5, props) : new Item(props);
             ITEMS.put(name, Registry.register(BuiltInRegistries.ITEM, key, item));
         }
     }

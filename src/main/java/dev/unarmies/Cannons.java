@@ -32,7 +32,7 @@ public final class Cannons {
         });
     }
 
-    private static void later(ServerLevel l, int delay, Runnable r) { TASKS.add(new Task(l, now + delay, r)); }
+    static void later(ServerLevel l, int delay, Runnable r) { TASKS.add(new Task(l, now + delay, r)); }
 
     private static void boom(ServerLevel l, double x, double y, double z, float power) {
         l.explode(null, x, y, z, power, Level.ExplosionInteraction.TNT);
@@ -42,6 +42,8 @@ public final class Cannons {
         EntityType<?> type = BuiltInRegistries.ENTITY_TYPE.getOptional(Identifier.parse(id)).orElse(null);
         return type == null ? null : type.create(l, EntitySpawnReason.MOB_SUMMONED);
     }
+
+    static void spawnAt(ServerLevel l, String id, double x, double y, double z, double dy) { spawn(l, id, x, y, z, dy); }
 
     private static void spawn(ServerLevel l, String id, double x, double y, double z, double dy) {
         Entity e = make(l, id);
@@ -80,15 +82,9 @@ public final class Cannons {
                 }
             }
             case "tnt" -> {
-                for (int i = 0; i < 12; i++) {
-                    double dx = (rnd.nextDouble() - 0.5) * 8, dz = (rnd.nextDouble() - 0.5) * 8;
-                    later(l, 5 + i * 3, () -> {
-                        Entity e = make(l, "minecraft:tnt");
-                        if (e == null) return;
-                        e.setPos(x + dx, y + 25, z + dz);
-                        if (e instanceof PrimedTnt t) t.setFuse(60);
-                        l.addFreshEntity(e);
-                    });
+                for (int i = 0; i < 8; i++) {
+                    double dx = (rnd.nextDouble() - 0.5) * 6, dz = (rnd.nextDouble() - 0.5) * 6;
+                    later(l, 5, () -> spawn(l, "minecraft:tnt_minecart", x + dx, y + 30, z + dz, -1.5));
                 }
             }
             case "dogs", "horse" -> {
@@ -100,9 +96,12 @@ public final class Cannons {
                 }
             }
             case "wind" -> {
-                for (int i = 0; i < 40; i++) {
-                    double dx = (rnd.nextDouble() - 0.5) * 14, dz = (rnd.nextDouble() - 0.5) * 14;
-                    later(l, 10 + i * 2, () -> spawn(l, "minecraft:wind_charge", x + dx, y + 30, z + dz, -1.5));
+                for (int i = 0; i < 8; i++) {
+                    double dx = (rnd.nextDouble() - 0.5) * 8, dz = (rnd.nextDouble() - 0.5) * 8;
+                    later(l, 5 + i * 2, () -> {
+                        spawn(l, "minecraft:chicken", x + dx, y + 2, z + dz, 0.0);
+                        spawn(l, "minecraft:wind_charge", x + dx, y + 3, z + dz, -1.0);
+                    });
                 }
             }
             case "orbital" -> {
@@ -128,12 +127,6 @@ public final class Cannons {
                 for (int i = 0; i < 25; i++) {
                     double dx = (rnd.nextDouble() - 0.5) * 8, dz = (rnd.nextDouble() - 0.5) * 8;
                     later(l, 20 + i * 2, () -> boom(l, x + dx, y, z + dz, 4.5f));
-                }
-            }
-            case "spiders" -> {
-                for (int i = 0; i < 15; i++) {
-                    double dx = (rnd.nextDouble() - 0.5) * 10, dz = (rnd.nextDouble() - 0.5) * 10;
-                    later(l, 10 + i * 3, () -> spawn(l, "minecraft:cave_spider", x + dx, y + 25, z + dz, -0.5));
                 }
             }
             default -> { return false; }
