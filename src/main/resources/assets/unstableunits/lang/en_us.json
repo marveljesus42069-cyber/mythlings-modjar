@@ -326,5 +326,9 @@
  "item.unstableunits.slime_of_farlanders": "Slime Ball of the Farlanders",
  "item.unstableunits.totem_of_mafia": "Totem of the Mafia",
  "item.unstableunits.totem_of_null": "Totem of Null",
- "itemGroup.unstableunits": "Unstable Units"
+ "itemGroup.unstableunits": "Unstable Units",
+ "item.unstableunits.ship_blimp": "Cindercrest Blimp",
+ "item.unstableunits.ship_bomber": "Mafia Bomber",
+ "item.unstableunits.ship_skull": "Null Moving Skull",
+ "item.unstableunits.ship_tank": "Director Tank"
 }

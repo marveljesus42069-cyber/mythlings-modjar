@@ -53,6 +53,7 @@ public class ArmiesMod implements ModInitializer {
         ArmyItems.register();
         Cannons.init();
         Rods.init();
+        Structures.init();
         CreativeModeTab tab = FabricCreativeModeTab.builder()
                 .title(Component.translatable("itemGroup.unstableunits"))
                 .icon(() -> new ItemStack(ArmyItems.ITEMS.values().iterator().next()))

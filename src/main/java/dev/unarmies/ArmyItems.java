@@ -155,6 +155,7 @@ public final class ArmyItems {
     }
 
     public static void register() {
+        Ships.register();
         JsonObject all = ArmiesMod.readJson("items.json");
         JsonObject RANKS = ArmiesMod.readJson("ranks.json");
         for (String name : all.keySet()) {
