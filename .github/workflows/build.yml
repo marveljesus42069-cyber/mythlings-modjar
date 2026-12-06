@@ -21,8 +21,9 @@ jobs:
         shell: bash
         run: |
           grep -E -A2 "error:" build.log | grep -v '^--$' | paste -sd' ' | sed 's/ \/home\/runner/\n\/home\/runner/g' | head -40 | while read -r l; do echo "::error::${l}"; done
-          for j in $(find ~/.gradle ~/.cache build -name '*.jar' -size +5M 2>/dev/null | head -20); do
-            unzip -l "$j" 2>/dev/null | grep -iE "ArmorModelSet|EquipmentLayerRenderer|HumanoidArmorLayer|EquipmentRenderer" | awk '{print $4}' | head -10 | while read -r c; do echo "::error::CLASS ${c}"; done
+          find / -name '*.jar' -size +8M -not -path '/proc/*' 2>/dev/null | head -15 | while read -r j; do echo "::error::JAR ${j}"; done
+          for j in $(find / -name '*.jar' -size +8M -not -path '/proc/*' 2>/dev/null | head -15); do
+            unzip -l "$j" 2>/dev/null | grep -E "Armor(ModelSet|Layer)|EquipmentLayerRenderer|EquipmentRenderer" | awk '{print $4}' | head -8 | while read -r c; do echo "::error::CLASS ${c}"; done
           done
       - uses: actions/upload-artifact@v4
         with:
