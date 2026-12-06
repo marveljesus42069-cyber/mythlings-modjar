@@ -127,7 +127,7 @@ public final class Rods {
             String[] k = kind.split(":");
             switch (k[0]) {
                 case "rain" -> {
-                    l.setWeatherParameters(0, 6000, true, false);
+                    l.getServer().getCommands().performPrefixedCommand(l.getServer().createCommandSourceStack(), "weather rain");
                     msg(p, "The weather turns to rain.");
                     if (!p.isCreative()) p.getItemInHand(hand).shrink(1);
                 }
@@ -175,7 +175,7 @@ public final class Rods {
                         if (ghast == null) continue;
                         ghast.setPos(p.getX() + (g - ghasts / 2.0) * 5, p.getY() + 4, p.getZ() + 4);
                         l.addFreshEntity(ghast);
-                        for (int s = 0; s < 4 && idx < mine.size(); s++, idx++) mine.get(idx).startRiding(ghast, true);
+                        for (int s = 0; s < 4 && idx < mine.size(); s++, idx++) mine.get(idx).startRiding(ghast, true, true);
                     }
                     msg(p, ghasts + " Happy Ghasts arrived.");
                     if (!p.isCreative()) p.getItemInHand(hand).shrink(1);
