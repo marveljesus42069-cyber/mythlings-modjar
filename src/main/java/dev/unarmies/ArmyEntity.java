@@ -125,6 +125,18 @@ public class ArmyEntity extends PathfinderMob {
         @Override public void stop() { mob.getNavigation().stop(); owner = null; }
     }
 
+    /** Vanilla hostile mobs (zombies, skeletons, ...) have no goal to attack custom mobs, so we point idle ones at the nearest soldier. */
+    @Override
+    public void tick() {
+        super.tick();
+        if (!level().isClientSide() && tickCount % 20 == 0) {
+            for (Monster m : level().getEntitiesOfClass(Monster.class, getBoundingBox().inflate(16.0),
+                    x -> x.getTarget() == null && x.isAlive() && Cannons.wardOwner(x) == null)) {
+                m.setTarget(this);
+            }
+        }
+    }
+
     @Override
     protected void registerGoals() {
         goalSelector.addGoal(3, new FollowOwnerGoal(this));
