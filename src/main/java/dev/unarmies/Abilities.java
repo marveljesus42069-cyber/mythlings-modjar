@@ -87,8 +87,9 @@ public final class Abilities {
             if (--cooldown <= 0 && d < 24 && mob.getSensing().hasLineOfSight(t)) {
                 cooldown = 25;
                 if (mob.level() instanceof ServerLevel sl) {
-                    var arrow = EntityType.ARROW.create(sl, EntitySpawnReason.TRIGGERED);
-                    if (arrow != null) {
+                    EntityType<?> at = net.minecraft.core.registries.BuiltInRegistries.ENTITY_TYPE.getOptional(net.minecraft.resources.Identifier.parse("minecraft:arrow")).orElse(null);
+                    var made = at == null ? null : at.create(sl, EntitySpawnReason.TRIGGERED);
+                    if (made instanceof AbstractArrow arrow) {
                         arrow.setPos(mob.getX(), mob.getEyeY() - 0.1, mob.getZ());
                         arrow.setOwner(mob);
                         double dx = t.getX() - mob.getX(), dz = t.getZ() - mob.getZ();
