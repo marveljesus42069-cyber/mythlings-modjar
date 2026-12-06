@@ -59,7 +59,8 @@ public final class ArmyItems {
      */
     static class SummonItem extends Item {
         final String prefix;
-        SummonItem(String prefix, Properties p) { super(p); this.prefix = prefix; }
+        final String fixed; // exact soldier type for rank rods, else null
+        SummonItem(String prefix, String fixed, Properties p) { super(p); this.prefix = prefix; this.fixed = fixed; }
 
         @Override
         public InteractionResult use(Level level, Player player, InteractionHand hand) {
@@ -75,7 +76,8 @@ public final class ArmyItems {
                 return InteractionResult.SUCCESS;
             }
             List<String> pool = new ArrayList<>();
-            for (String n : ArmiesMod.TYPES.keySet()) if (n.equals(prefix) || n.startsWith(prefix + "_")) pool.add(n);
+            if (fixed != null) pool.add(fixed);
+            else for (String n : ArmiesMod.TYPES.keySet()) if (n.equals(prefix) || n.startsWith(prefix + "_")) pool.add(n);
             if (pool.isEmpty()) return InteractionResult.FAIL;
             Vec3 look = player.getLookAngle();
             for (int i = 0; i < 5; i++) {
@@ -97,13 +99,16 @@ public final class ArmyItems {
 
     public static void register() {
         JsonObject all = ArmiesMod.readJson("items.json");
+        JsonObject RANKS = ArmiesMod.readJson("ranks.json");
         for (String name : all.keySet()) {
             JsonObject d = all.getAsJsonObject(name);
             ResourceKey<Item> key = ResourceKey.create(Registries.ITEM, ArmiesMod.id(name));
             Item.Properties props = new Item.Properties().setId(key).stacksTo(d.get("stack").getAsInt());
             if (d.get("glint").getAsBoolean()) props = props.component(DataComponents.ENCHANTMENT_GLINT_OVERRIDE, true);
             String prefix = TRIGGERS.get(name);
-            Item item = prefix != null ? new SummonItem(prefix, props) : new Item(props);
+            String rank = RANKS.has(name) ? RANKS.get(name).getAsString() : null;
+            if (rank != null) { int u = rank.indexOf('_'); prefix = u < 0 ? rank : rank.substring(0, u); }
+            Item item = prefix != null ? new SummonItem(prefix, rank, props) : new Item(props);
             ITEMS.put(name, Registry.register(BuiltInRegistries.ITEM, key, item));
         }
     }
