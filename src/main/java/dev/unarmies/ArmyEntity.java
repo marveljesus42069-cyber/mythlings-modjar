@@ -129,6 +129,7 @@ public class ArmyEntity extends PathfinderMob {
     @Override
     public void tick() {
         super.tick();
+        if (!level().isClientSide()) Abilities.tick(this);
         if (!level().isClientSide() && tickCount % 20 == 0) {
             for (Monster m : level().getEntitiesOfClass(Monster.class, getBoundingBox().inflate(16.0),
                     x -> x.getTarget() == null && x.isAlive() && Cannons.wardOwner(x) == null)) {
@@ -141,6 +142,7 @@ public class ArmyEntity extends PathfinderMob {
     protected void registerGoals() {
         goalSelector.addGoal(3, new FollowOwnerGoal(this));
         goalSelector.addGoal(0, new FloatGoal(this));
+        goalSelector.addGoal(1, new Abilities.RangedGoal(this));
         goalSelector.addGoal(2, new MeleeAttackGoal(this, 1.1, true));
         goalSelector.addGoal(5, new WaterAvoidingRandomStrollGoal(this, 0.8));
         goalSelector.addGoal(6, new LookAtPlayerGoal(this, Player.class, 8.0f));
@@ -167,6 +169,7 @@ public class ArmyEntity extends PathfinderMob {
                     .ifPresent(item -> setItemSlot(slot, new ItemStack(item)));
         }
         setPersistenceRequired();
+        Abilities.onSpawn(this);
         setCustomName(net.minecraft.network.chat.Component.literal(d.get("name").getAsString()));
         setCustomNameVisible(true);
         return super.finalizeSpawn(level, difficulty, reason, data);
