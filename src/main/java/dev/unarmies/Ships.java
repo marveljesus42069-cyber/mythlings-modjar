@@ -69,7 +69,44 @@ public final class Ships {
         s.x += fx; s.z += fz;
     }
 
+    static java.nio.file.Path saveFile(net.minecraft.server.MinecraftServer srv) { return srv.getWorldPath(net.minecraft.world.level.storage.LevelResource.ROOT).resolve("unstableunits_ships.json"); }
+
+    static void saveShips(net.minecraft.server.MinecraftServer srv) {
+        try {
+            com.google.gson.JsonArray a = new com.google.gson.JsonArray();
+            for (Ship s : SHIPS) {
+                com.google.gson.JsonObject o = new com.google.gson.JsonObject();
+                o.addProperty("kind", s.kind); o.addProperty("dim", s.level.dimension().identifier().toString());
+                o.addProperty("k", s.k); o.addProperty("x", s.x); o.addProperty("y", s.y); o.addProperty("z", s.z);
+                o.addProperty("owner", s.owner.toString()); o.addProperty("placed", s.placed); o.addProperty("bomb", s.bomb);
+                a.add(o);
+            }
+            java.nio.file.Files.writeString(saveFile(srv), a.toString());
+        } catch (Exception ex) { /* best effort */ }
+    }
+
+    static void loadShips(net.minecraft.server.MinecraftServer srv) {
+        try {
+            java.nio.file.Path f = saveFile(srv);
+            if (!java.nio.file.Files.exists(f)) return;
+            SHIPS.clear();
+            for (var el : com.google.gson.JsonParser.parseString(java.nio.file.Files.readString(f)).getAsJsonArray()) {
+                var o = el.getAsJsonObject();
+                ServerLevel lv = null;
+                for (ServerLevel l : srv.getAllLevels()) if (l.dimension().identifier().toString().equals(o.get("dim").getAsString())) lv = l;
+                if (lv == null) continue;
+                String kind = o.get("kind").getAsString(); int k = o.get("k").getAsInt();
+                Ship sh = new Ship(kind, lv, k, o.get("x").getAsInt(), o.get("y").getAsInt(), o.get("z").getAsInt(), Structures.load(kind + "_" + k), UUID.fromString(o.get("owner").getAsString()));
+                sh.placed = o.get("placed").getAsBoolean(); sh.bomb = o.get("bomb").getAsBoolean();
+                SHIPS.add(sh);
+            }
+        } catch (Exception ex) { /* best effort */ }
+    }
+
     static void init() {
+        net.fabricmc.fabric.api.event.lifecycle.v1.ServerLifecycleEvents.SERVER_STARTED.register(Ships::loadShips);
+        net.fabricmc.fabric.api.event.lifecycle.v1.ServerLifecycleEvents.SERVER_STOPPING.register(Ships::saveShips);
+        ServerTickEvents.END_SERVER_TICK.register(server -> { if (server.getTickCount() % 600 == 0) saveShips(server); });
         ServerTickEvents.END_SERVER_TICK.register(server -> {
             for (Ship s : SHIPS) {
                 if (s.bomb && s.placed && ++s.bombAcc >= 25) { s.bombAcc = 0; dropBombs(s); }
