@@ -193,6 +193,31 @@ public final class Abilities {
         }
     }
 
+    // civil wars: two of YOUR armies fight each other (not Null, which never has civil wars)
+    static final java.util.Set<String> CIVIL = new java.util.HashSet<>();
+    static String civKey(java.util.UUID o, String a, String b) { return o + "|" + (a.compareTo(b) < 0 ? a + "|" + b : b + "|" + a); }
+    public static boolean civil(java.util.UUID o, String a, String b) { return !a.equals(b) && !a.equals("null") && !b.equals("null") && CIVIL.contains(civKey(o, a, b)); }
+
+    public static void civilCommands(com.mojang.brigadier.CommandDispatcher<net.minecraft.commands.CommandSourceStack> d) {
+        var str = com.mojang.brigadier.arguments.StringArgumentType.word();
+        d.register(net.minecraft.commands.Commands.literal("civilwar")
+            .then(net.minecraft.commands.Commands.argument("army1", str).then(net.minecraft.commands.Commands.argument("army2", str).executes(c -> {
+                var me = c.getSource().getPlayerOrException();
+                String a = com.mojang.brigadier.arguments.StringArgumentType.getString(c, "army1").toLowerCase(), b = com.mojang.brigadier.arguments.StringArgumentType.getString(c, "army2").toLowerCase();
+                if (a.equals("null") || b.equals("null")) { c.getSource().sendFailure(net.minecraft.network.chat.Component.literal("Null never has civil wars.")); return 0; }
+                if (a.equals(b)) return 0;
+                boolean ok1 = false, ok2 = false;
+                for (String k : ArmiesMod.TYPES.keySet()) { ok1 |= k.startsWith(a + "_"); ok2 |= k.startsWith(b + "_"); }
+                if (!ok1 || !ok2) { c.getSource().sendFailure(net.minecraft.network.chat.Component.literal("Unknown army. Use the legion name, e.g. law, cinder, mafia, soul.")); return 0; }
+                String k = civKey(me.getUUID(), a, b);
+                boolean on = CIVIL.add(k);
+                if (!on) CIVIL.remove(k);
+                String m = on ? "Civil war: your " + a + " and " + b + " soldiers now fight each other." : "Civil war between " + a + " and " + b + " is over.";
+                c.getSource().sendSuccess(() -> net.minecraft.network.chat.Component.literal(m), false);
+                return 1;
+            }))));
+    }
+
     public static void warCommands(com.mojang.brigadier.CommandDispatcher<net.minecraft.commands.CommandSourceStack> d) {
         d.register(net.minecraft.commands.Commands.literal("war").then(net.minecraft.commands.Commands.argument("player", net.minecraft.commands.arguments.EntityArgument.player()).executes(c -> {
             var me = c.getSource().getPlayerOrException();

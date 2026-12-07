@@ -96,7 +96,7 @@ public class ArmyEntity extends PathfinderMob {
         UUID o = ownerId();
         if (o != null) {
             if (target.getUUID().equals(o)) return false;
-            if (target instanceof ArmyEntity a && o.equals(a.ownerId())) return false;
+            if (target instanceof ArmyEntity a && o.equals(a.ownerId()) && !Abilities.civil(o, legion(), a.legion())) return false;
         }
         if (target instanceof Player pl) return Abilities.hostilePlayer(this, pl) && super.canAttack(target);
         return super.canAttack(target);
@@ -150,7 +150,7 @@ public class ArmyEntity extends PathfinderMob {
         if (!level().isClientSide() && tickCount % 40 == 0 && getTarget() == null && ownerId() != null) {
             // rival armies: soldiers of different players and different legions fight each other (a simple stand-in for the original's wars)
             for (ArmyEntity a : level().getEntitiesOfClass(ArmyEntity.class, getBoundingBox().inflate(20.0),
-                    x -> x != this && x.isAlive() && x.ownerId() != null && !x.ownerId().equals(ownerId()) && (Abilities.atWar(x.ownerId(), ownerId()) || !Abilities.allied(x.ownerId(), ownerId())) && (Abilities.atWar(x.ownerId(), ownerId()) || !x.legion().equals(legion())) && !truceWith(x))) {
+                    x -> x != this && x.isAlive() && x.ownerId() != null && (x.ownerId().equals(ownerId()) ? Abilities.civil(ownerId(), legion(), x.legion()) : true) && (x.ownerId().equals(ownerId()) || (Abilities.atWar(x.ownerId(), ownerId()) || !Abilities.allied(x.ownerId(), ownerId())) && (Abilities.atWar(x.ownerId(), ownerId()) || !x.legion().equals(legion())) && !truceWith(x)))) {
                 setTarget(a);
                 break;
             }
