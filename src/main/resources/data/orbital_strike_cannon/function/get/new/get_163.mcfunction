@@ -1,0 +1,1 @@
+give @s minecraft:fishing_rod[unbreakable={},custom_data={Orbital_Cannon:1010,osc_new_rod:1b,osc_new:163},custom_name={text:"Lightning Spirograph",color:"yellow",italic:false},lore=[{text:"New Orbital #163",color:"dark_gray",italic:false},{text:"Lightning bolts in a spirograph formation.",color:"gray",italic:false}],enchantment_glint_override=true]

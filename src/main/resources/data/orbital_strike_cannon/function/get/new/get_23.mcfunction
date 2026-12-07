@@ -1,0 +1,1 @@
+give @s minecraft:fishing_rod[unbreakable={},custom_data={Orbital_Cannon:1010,osc_new_rod:1b,osc_new:23},custom_name={text:"Wall of Doom",color:"dark_red",italic:false},lore=[{text:"New Orbital #23",color:"dark_gray",italic:false},{text:"A 41 wide wall of TNT across your line of sight.",color:"gray",italic:false}],enchantment_glint_override=true]

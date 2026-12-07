@@ -1,0 +1,1 @@
+give @s minecraft:fishing_rod[unbreakable={},custom_data={Orbital_Cannon:1010,osc_new_rod:1b,osc_new:11},custom_name={text:"Shockwave",color:"aqua",italic:false},lore=[{text:"New Orbital #11",color:"dark_gray",italic:false},{text:"Eight rings that blast outward one after another.",color:"gray",italic:false}],enchantment_glint_override=true]

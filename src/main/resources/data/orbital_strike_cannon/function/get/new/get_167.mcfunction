@@ -1,0 +1,1 @@
+give @s minecraft:fishing_rod[unbreakable={},custom_data={Orbital_Cannon:1010,osc_new_rod:1b,osc_new:167},custom_name={text:"Skull And Bones",color:"white",italic:false},lore=[{text:"New Orbital #167",color:"dark_gray",italic:false},{text:"Skull plus with a TNT saltire through it.",color:"gray",italic:false}],enchantment_glint_override=true]

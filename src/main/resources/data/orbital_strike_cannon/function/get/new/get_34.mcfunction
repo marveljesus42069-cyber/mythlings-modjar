@@ -1,0 +1,1 @@
+give @s minecraft:fishing_rod[unbreakable={},custom_data={Orbital_Cannon:1010,osc_new_rod:1b,osc_new:34},custom_name={text:"Skull Ring",color:"dark_purple",italic:false},lore=[{text:"New Orbital #34",color:"dark_gray",italic:false},{text:"32 wither skulls converge from a ring.",color:"gray",italic:false}],enchantment_glint_override=true]

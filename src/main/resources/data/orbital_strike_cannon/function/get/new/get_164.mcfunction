@@ -1,0 +1,1 @@
+give @s minecraft:fishing_rod[unbreakable={},custom_data={Orbital_Cannon:1010,osc_new_rod:1b,osc_new:164},custom_name={text:"Lightning Infinity",color:"yellow",italic:false},lore=[{text:"New Orbital #164",color:"dark_gray",italic:false},{text:"Lightning bolts in a infinity formation.",color:"gray",italic:false}],enchantment_glint_override=true]

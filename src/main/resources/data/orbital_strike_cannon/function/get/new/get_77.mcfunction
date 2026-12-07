@@ -1,0 +1,1 @@
+give @s minecraft:fishing_rod[unbreakable={},custom_data={Orbital_Cannon:1010,osc_new_rod:1b,osc_new:77},custom_name={text:"Spiral Staircase",color:"gold",italic:false},lore=[{text:"New Orbital #77",color:"dark_gray",italic:false},{text:"A tight ring that detonates around in a circle.",color:"gray",italic:false}],enchantment_glint_override=true]

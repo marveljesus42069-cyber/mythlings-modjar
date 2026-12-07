@@ -1,0 +1,1 @@
+give @s minecraft:fishing_rod[unbreakable={},custom_data={Orbital_Cannon:1010,osc_new_rod:1b,osc_new:21},custom_name={text:"Checkerboard",color:"dark_gray",italic:false},lore=[{text:"New Orbital #21",color:"dark_gray",italic:false},{text:"A 13x13 checkerboard of TNT, every other tile.",color:"gray",italic:false}],enchantment_glint_override=true]

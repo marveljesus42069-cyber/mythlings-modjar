@@ -1,0 +1,1 @@
+give @s minecraft:fishing_rod[unbreakable={},custom_data={Orbital_Cannon:1010,osc_new_rod:1b,osc_new:18},custom_name={text:"Heart",color:"light_purple",italic:false},lore=[{text:"New Orbital #18",color:"dark_gray",italic:false},{text:"A heart shaped bombing run, because why not.",color:"gray",italic:false}],enchantment_glint_override=true]

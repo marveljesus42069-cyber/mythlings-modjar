@@ -1,0 +1,1 @@
+give @s minecraft:fishing_rod[unbreakable={},custom_data={Orbital_Cannon:1010,osc_new_rod:1b,osc_new:2},custom_name={text:"Drill Bit",color:"gold",italic:false},lore=[{text:"New Orbital #2",color:"dark_gray",italic:false},{text:"A staggered column of 45 TNT that digs a deep shaft.",color:"gray",italic:false}],enchantment_glint_override=true]

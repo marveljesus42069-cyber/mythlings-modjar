@@ -1,0 +1,1 @@
+give @s minecraft:fishing_rod[unbreakable={},custom_data={Orbital_Cannon:1010,osc_new_rod:1b,osc_new:71},custom_name={text:"Quarry",color:"dark_gray",italic:false},lore=[{text:"New Orbital #71",color:"dark_gray",italic:false},{text:"Sixteen deep shafts on a 4x4 grid.",color:"gray",italic:false}],enchantment_glint_override=true]

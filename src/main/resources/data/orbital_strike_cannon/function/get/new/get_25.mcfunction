@@ -1,0 +1,1 @@
+give @s minecraft:fishing_rod[unbreakable={},custom_data={Orbital_Cannon:1010,osc_new_rod:1b,osc_new:25},custom_name={text:"Runway",color:"gray",italic:false},lore=[{text:"New Orbital #25",color:"dark_gray",italic:false},{text:"Two long parallel strips like a runway.",color:"gray",italic:false}],enchantment_glint_override=true]

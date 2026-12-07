@@ -1,0 +1,1 @@
+give @s minecraft:fishing_rod[unbreakable={},custom_data={Orbital_Cannon:1010,osc_new_rod:1b,osc_new:40},custom_name={text:"Arrow Spiral",color:"white",italic:false},lore=[{text:"New Orbital #40",color:"dark_gray",italic:false},{text:"A spiral of arrows, falling in sequence.",color:"gray",italic:false}],enchantment_glint_override=true]

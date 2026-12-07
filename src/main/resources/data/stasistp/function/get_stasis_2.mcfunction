@@ -1,0 +1,1 @@
+give @s minecraft:fishing_rod[custom_data={Stasis:1010},custom_name={text:"Stasis 2"}]

@@ -1,0 +1,1 @@
+give @s minecraft:fishing_rod[unbreakable={},custom_data={Orbital_Cannon:1010,osc_new_rod:1b,osc_new:50},custom_name={text:"Armageddon",color:"dark_red",italic:false},lore=[{text:"New Orbital #50",color:"dark_gray",italic:false},{text:"Everything at once: TNT, skulls, fireballs, creepers, lightning.",color:"gray",italic:false}],enchantment_glint_override=true]

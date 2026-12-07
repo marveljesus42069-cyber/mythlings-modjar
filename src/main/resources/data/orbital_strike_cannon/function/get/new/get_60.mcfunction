@@ -1,0 +1,1 @@
+give @s minecraft:fishing_rod[unbreakable={},custom_data={Orbital_Cannon:1010,osc_new_rod:1b,osc_new:60},custom_name={text:"Pentagram",color:"dark_red",italic:false},lore=[{text:"New Orbital #60",color:"dark_gray",italic:false},{text:"A pentagram inside a circle.",color:"gray",italic:false}],enchantment_glint_override=true]

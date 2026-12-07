@@ -1,0 +1,1 @@
+give @s minecraft:fishing_rod[unbreakable={},custom_data={Orbital_Cannon:1010,osc_new_rod:1b,osc_new:98},custom_name={text:"Ragnarok",color:"dark_red",italic:false},lore=[{text:"New Orbital #98",color:"dark_gray",italic:false},{text:"The end of the world: TNT, skulls, fireballs, creepers, anvils and lightning.",color:"gray",italic:false}],enchantment_glint_override=true]

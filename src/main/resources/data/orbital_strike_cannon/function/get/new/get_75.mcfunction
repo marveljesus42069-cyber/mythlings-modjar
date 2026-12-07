@@ -1,0 +1,1 @@
+give @s minecraft:fishing_rod[unbreakable={},custom_data={Orbital_Cannon:1010,osc_new_rod:1b,osc_new:75},custom_name={text:"Ocean Wave",color:"blue",italic:false},lore=[{text:"New Orbital #75",color:"dark_gray",italic:false},{text:"Rows of TNT that crash forward like waves.",color:"gray",italic:false}],enchantment_glint_override=true]

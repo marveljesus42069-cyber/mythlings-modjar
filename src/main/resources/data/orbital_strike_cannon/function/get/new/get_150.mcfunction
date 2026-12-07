@@ -1,0 +1,1 @@
+give @s minecraft:fishing_rod[unbreakable={},custom_data={Orbital_Cannon:1010,osc_new_rod:1b,osc_new:150},custom_name={text:"Anvil Heart",color:"gray",italic:false},lore=[{text:"New Orbital #150",color:"dark_gray",italic:false},{text:"Falling anvils in a heart formation.",color:"gray",italic:false}],enchantment_glint_override=true]

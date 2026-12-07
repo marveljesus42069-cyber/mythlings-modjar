@@ -1,0 +1,1 @@
+give @s minecraft:fishing_rod[unbreakable={},custom_data={Orbital_Cannon:1010,osc_new_rod:1b,osc_new:174},custom_name={text:"Oblivion",color:"black",italic:false},lore=[{text:"New Orbital #174",color:"dark_gray",italic:false},{text:"Triple ring of TNT and skulls with lightning.",color:"gray",italic:false}],enchantment_glint_override=true]

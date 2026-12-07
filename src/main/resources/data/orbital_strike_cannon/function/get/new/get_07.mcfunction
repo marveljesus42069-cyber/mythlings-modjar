@@ -1,0 +1,1 @@
+give @s minecraft:fishing_rod[unbreakable={},custom_data={Orbital_Cannon:1010,osc_new_rod:1b,osc_new:7},custom_name={text:"Ring of Fire",color:"gold",italic:false},lore=[{text:"New Orbital #7",color:"dark_gray",italic:false},{text:"Three concentric rings of TNT.",color:"gray",italic:false}],enchantment_glint_override=true]

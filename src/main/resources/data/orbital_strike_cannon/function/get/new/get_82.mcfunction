@@ -1,0 +1,1 @@
+give @s minecraft:fishing_rod[unbreakable={},custom_data={Orbital_Cannon:1010,osc_new_rod:1b,osc_new:82},custom_name={text:"Skull Spiral",color:"dark_purple",italic:false},lore=[{text:"New Orbital #82",color:"dark_gray",italic:false},{text:"A spiral of 200 wither skulls.",color:"gray",italic:false}],enchantment_glint_override=true]

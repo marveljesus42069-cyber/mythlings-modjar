@@ -1,0 +1,1 @@
+give @s minecraft:fishing_rod[unbreakable={},custom_data={Orbital_Cannon:1010,osc_new_rod:1b,osc_new:32},custom_name={text:"Mega Nuke",color:"dark_red",italic:false},lore=[{text:"New Orbital #32",color:"dark_gray",italic:false},{text:"300 TNT on a radius 35 disc. Huge.",color:"gray",italic:false}],enchantment_glint_override=true]

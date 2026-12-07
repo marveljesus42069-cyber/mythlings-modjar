@@ -1,0 +1,39 @@
+# New Orbital #35: Skull Meteors
+# Diagonal wither skull barrage.
+# Runs as the player, positioned at the impact point.
+summon wither_skull ~-30.44 ~64.16 ~-31.52 {Motion:[0.973d,-1.5d,0.801d], power:[0.0d,0.0d,0.0d], direction:[0.0d,0.0d,0.0d], dangerous:1b,acceleration_power:0.3}
+summon wither_skull ~-29.97 ~62.42 ~-25.22 {Motion:[0.911d,-1.5d,0.923d], power:[0.0d,0.0d,0.0d], direction:[0.0d,0.0d,0.0d], dangerous:1b,acceleration_power:0.3}
+summon wither_skull ~-35.51 ~81.1 ~-31.45 {Motion:[0.89d,-1.5d,0.945d], power:[0.0d,0.0d,0.0d], direction:[0.0d,0.0d,0.0d], dangerous:1b,acceleration_power:0.3}
+summon wither_skull ~-34.11 ~63.33 ~-33.14 {Motion:[0.901d,-1.5d,0.985d], power:[0.0d,0.0d,0.0d], direction:[0.0d,0.0d,0.0d], dangerous:1b,acceleration_power:0.3}
+summon wither_skull ~-28.91 ~71.51 ~-26.71 {Motion:[0.949d,-1.5d,0.82d], power:[0.0d,0.0d,0.0d], direction:[0.0d,0.0d,0.0d], dangerous:1b,acceleration_power:0.3}
+summon wither_skull ~-32.51 ~81.77 ~-27.91 {Motion:[0.884d,-1.5d,0.818d], power:[0.0d,0.0d,0.0d], direction:[0.0d,0.0d,0.0d], dangerous:1b,acceleration_power:0.3}
+summon wither_skull ~-32.8 ~68.44 ~-33.48 {Motion:[0.962d,-1.5d,0.84d], power:[0.0d,0.0d,0.0d], direction:[0.0d,0.0d,0.0d], dangerous:1b,acceleration_power:0.3}
+summon wither_skull ~-25.36 ~61.64 ~-25.45 {Motion:[0.876d,-1.5d,0.898d], power:[0.0d,0.0d,0.0d], direction:[0.0d,0.0d,0.0d], dangerous:1b,acceleration_power:0.3}
+summon wither_skull ~-35.72 ~87.19 ~-30.9 {Motion:[0.822d,-1.5d,0.919d], power:[0.0d,0.0d,0.0d], direction:[0.0d,0.0d,0.0d], dangerous:1b,acceleration_power:0.3}
+summon wither_skull ~-34.55 ~86.86 ~-29.06 {Motion:[0.841d,-1.5d,0.802d], power:[0.0d,0.0d,0.0d], direction:[0.0d,0.0d,0.0d], dangerous:1b,acceleration_power:0.3}
+summon wither_skull ~-35 ~60.52 ~-29.52 {Motion:[0.817d,-1.5d,0.899d], power:[0.0d,0.0d,0.0d], direction:[0.0d,0.0d,0.0d], dangerous:1b,acceleration_power:0.3}
+summon wither_skull ~-24.95 ~71.94 ~-30.96 {Motion:[0.928d,-1.5d,0.819d], power:[0.0d,0.0d,0.0d], direction:[0.0d,0.0d,0.0d], dangerous:1b,acceleration_power:0.3}
+summon wither_skull ~-29.04 ~78.27 ~-33.93 {Motion:[0.992d,-1.5d,0.811d], power:[0.0d,0.0d,0.0d], direction:[0.0d,0.0d,0.0d], dangerous:1b,acceleration_power:0.3}
+summon wither_skull ~-29.34 ~64.48 ~-28.72 {Motion:[0.854d,-1.5d,0.999d], power:[0.0d,0.0d,0.0d], direction:[0.0d,0.0d,0.0d], dangerous:1b,acceleration_power:0.3}
+summon wither_skull ~-24.02 ~81.16 ~-34.54 {Motion:[0.99d,-1.5d,0.847d], power:[0.0d,0.0d,0.0d], direction:[0.0d,0.0d,0.0d], dangerous:1b,acceleration_power:0.3}
+summon wither_skull ~-28.67 ~70.98 ~-35.48 {Motion:[0.935d,-1.5d,0.918d], power:[0.0d,0.0d,0.0d], direction:[0.0d,0.0d,0.0d], dangerous:1b,acceleration_power:0.3}
+summon wither_skull ~-26.7 ~70.42 ~-34.96 {Motion:[0.973d,-1.5d,0.917d], power:[0.0d,0.0d,0.0d], direction:[0.0d,0.0d,0.0d], dangerous:1b,acceleration_power:0.3}
+summon wither_skull ~-30.58 ~89.58 ~-31.17 {Motion:[0.915d,-1.5d,0.804d], power:[0.0d,0.0d,0.0d], direction:[0.0d,0.0d,0.0d], dangerous:1b,acceleration_power:0.3}
+summon wither_skull ~-26.41 ~73.01 ~-32.06 {Motion:[0.843d,-1.5d,0.889d], power:[0.0d,0.0d,0.0d], direction:[0.0d,0.0d,0.0d], dangerous:1b,acceleration_power:0.3}
+summon wither_skull ~-32.1 ~78.89 ~-34.93 {Motion:[0.821d,-1.5d,0.957d], power:[0.0d,0.0d,0.0d], direction:[0.0d,0.0d,0.0d], dangerous:1b,acceleration_power:0.3}
+summon wither_skull ~-35.7 ~84.23 ~-26.63 {Motion:[0.899d,-1.5d,0.942d], power:[0.0d,0.0d,0.0d], direction:[0.0d,0.0d,0.0d], dangerous:1b,acceleration_power:0.3}
+summon wither_skull ~-33.02 ~72.75 ~-27.15 {Motion:[0.846d,-1.5d,0.993d], power:[0.0d,0.0d,0.0d], direction:[0.0d,0.0d,0.0d], dangerous:1b,acceleration_power:0.3}
+summon wither_skull ~-31.19 ~85.8 ~-31.52 {Motion:[0.874d,-1.5d,0.934d], power:[0.0d,0.0d,0.0d], direction:[0.0d,0.0d,0.0d], dangerous:1b,acceleration_power:0.3}
+summon wither_skull ~-33.95 ~67.77 ~-25.88 {Motion:[0.81d,-1.5d,0.995d], power:[0.0d,0.0d,0.0d], direction:[0.0d,0.0d,0.0d], dangerous:1b,acceleration_power:0.3}
+summon wither_skull ~-33.93 ~89.58 ~-24.64 {Motion:[0.921d,-1.5d,0.802d], power:[0.0d,0.0d,0.0d], direction:[0.0d,0.0d,0.0d], dangerous:1b,acceleration_power:0.3}
+summon wither_skull ~-35.27 ~71.67 ~-33.5 {Motion:[0.922d,-1.5d,0.993d], power:[0.0d,0.0d,0.0d], direction:[0.0d,0.0d,0.0d], dangerous:1b,acceleration_power:0.3}
+summon wither_skull ~-31.75 ~76.86 ~-34.31 {Motion:[0.827d,-1.5d,0.817d], power:[0.0d,0.0d,0.0d], direction:[0.0d,0.0d,0.0d], dangerous:1b,acceleration_power:0.3}
+summon wither_skull ~-29.33 ~61.97 ~-27.65 {Motion:[0.89d,-1.5d,0.941d], power:[0.0d,0.0d,0.0d], direction:[0.0d,0.0d,0.0d], dangerous:1b,acceleration_power:0.3}
+summon wither_skull ~-26.83 ~86.62 ~-31.4 {Motion:[0.834d,-1.5d,0.943d], power:[0.0d,0.0d,0.0d], direction:[0.0d,0.0d,0.0d], dangerous:1b,acceleration_power:0.3}
+summon wither_skull ~-26.74 ~74.83 ~-25.44 {Motion:[0.82d,-1.5d,0.81d], power:[0.0d,0.0d,0.0d], direction:[0.0d,0.0d,0.0d], dangerous:1b,acceleration_power:0.3}
+summon wither_skull ~-29.65 ~78.89 ~-33.92 {Motion:[0.817d,-1.5d,0.956d], power:[0.0d,0.0d,0.0d], direction:[0.0d,0.0d,0.0d], dangerous:1b,acceleration_power:0.3}
+summon wither_skull ~-33.33 ~65.28 ~-35.84 {Motion:[0.891d,-1.5d,0.912d], power:[0.0d,0.0d,0.0d], direction:[0.0d,0.0d,0.0d], dangerous:1b,acceleration_power:0.3}
+summon wither_skull ~-31.34 ~74.46 ~-33.92 {Motion:[0.989d,-1.5d,0.907d], power:[0.0d,0.0d,0.0d], direction:[0.0d,0.0d,0.0d], dangerous:1b,acceleration_power:0.3}
+summon wither_skull ~-24.7 ~89.79 ~-35.65 {Motion:[0.978d,-1.5d,0.909d], power:[0.0d,0.0d,0.0d], direction:[0.0d,0.0d,0.0d], dangerous:1b,acceleration_power:0.3}
+summon wither_skull ~-29.72 ~87.29 ~-29.55 {Motion:[0.813d,-1.5d,0.929d], power:[0.0d,0.0d,0.0d], direction:[0.0d,0.0d,0.0d], dangerous:1b,acceleration_power:0.3}
+summon wither_skull ~-29.49 ~81.75 ~-32.4 {Motion:[0.944d,-1.5d,0.821d], power:[0.0d,0.0d,0.0d], direction:[0.0d,0.0d,0.0d], dangerous:1b,acceleration_power:0.3}

@@ -1,0 +1,1 @@
+give @s minecraft:fishing_rod[unbreakable={},custom_data={Orbital_Cannon:1010,osc_new_rod:1b,osc_new:100},custom_name={text:"Death Star",color:"dark_gray",italic:false},lore=[{text:"New Orbital #100",color:"dark_gray",italic:false},{text:"A huge airburst sphere over a TNT ring and core.",color:"gray",italic:false}],enchantment_glint_override=true]

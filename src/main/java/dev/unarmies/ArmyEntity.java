@@ -82,6 +82,16 @@ public class ArmyEntity extends PathfinderMob {
 
     boolean othersNear;
 
+    /** The Null commander carries a few wither skull rods and drops them when he dies. */
+    @Override
+    protected void dropCustomDeathLoot(net.minecraft.server.level.ServerLevel level, net.minecraft.world.damagesource.DamageSource source, boolean killedByPlayer) {
+        super.dropCustomDeathLoot(level, source, killedByPlayer);
+        if (key().equals("commander")) {
+            var rod = ArmyItems.ITEMS.get("rodstub_wither");
+            if (rod != null) spawnAtLocation(level, new ItemStack(rod, 2 + random.nextInt(3)));
+        }
+    }
+
     /** Null and Soulkeepers leave each other alone while anyone else (monsters or other armies) is still around; about 1 in 10 ignore the truce. */
     boolean truceWith(LivingEntity t) {
         if (!(t instanceof ArmyEntity a) || !othersNear) return false;

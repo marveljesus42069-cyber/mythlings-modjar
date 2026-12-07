@@ -1,0 +1,1 @@
+give @s minecraft:fishing_rod[unbreakable={},custom_data={Orbital_Cannon:1010,osc_new_rod:1b,osc_new:59},custom_name={text:"Infinity",color:"light_purple",italic:false},lore=[{text:"New Orbital #59",color:"dark_gray",italic:false},{text:"A lemniscate, the infinity symbol.",color:"gray",italic:false}],enchantment_glint_override=true]

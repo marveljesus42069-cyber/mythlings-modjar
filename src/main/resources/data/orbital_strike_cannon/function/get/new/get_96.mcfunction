@@ -1,0 +1,1 @@
+give @s minecraft:fishing_rod[unbreakable={},custom_data={Orbital_Cannon:1010,osc_new_rod:1b,osc_new:96},custom_name={text:"Storm Caller",color:"yellow",italic:false},lore=[{text:"New Orbital #96",color:"dark_gray",italic:false},{text:"Wither skulls with lightning around them.",color:"gray",italic:false}],enchantment_glint_override=true]

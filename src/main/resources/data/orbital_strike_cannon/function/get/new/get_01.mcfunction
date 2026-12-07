@@ -1,0 +1,1 @@
+give @s minecraft:fishing_rod[unbreakable={},custom_data={Orbital_Cannon:1010,osc_new_rod:1b,osc_new:1},custom_name={text:"Pinpoint Strike",color:"red",italic:false},lore=[{text:"New Orbital #1",color:"dark_gray",italic:false},{text:"80 TNT dropped at insane speed onto one spot.",color:"gray",italic:false}],enchantment_glint_override=true]

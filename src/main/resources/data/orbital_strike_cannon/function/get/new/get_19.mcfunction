@@ -1,0 +1,1 @@
+give @s minecraft:fishing_rod[unbreakable={},custom_data={Orbital_Cannon:1010,osc_new_rod:1b,osc_new:19},custom_name={text:"Smiley",color:"yellow",italic:false},lore=[{text:"New Orbital #19",color:"dark_gray",italic:false},{text:"A smiley face made of TNT. Eyes, mouth, outline.",color:"gray",italic:false}],enchantment_glint_override=true]

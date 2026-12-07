@@ -1,0 +1,1 @@
+give @s minecraft:fishing_rod[unbreakable={},custom_data={Orbital_Cannon:1010,osc_new_rod:1b,osc_new:90},custom_name={text:"Lightning Wall",color:"yellow",italic:false},lore=[{text:"New Orbital #90",color:"dark_gray",italic:false},{text:"A line of 40 lightning bolts straight ahead.",color:"gray",italic:false}],enchantment_glint_override=true]

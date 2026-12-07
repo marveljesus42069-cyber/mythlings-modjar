@@ -1,0 +1,1 @@
+give @s minecraft:fishing_rod[unbreakable={},custom_data={Orbital_Cannon:1010,osc_new_rod:1b,osc_new:29},custom_name={text:"TNT Rain",color:"blue",italic:false},lore=[{text:"New Orbital #29",color:"dark_gray",italic:false},{text:"220 TNT at random heights over a 28 block radius.",color:"gray",italic:false}],enchantment_glint_override=true]

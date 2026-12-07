@@ -1,0 +1,1 @@
+give @s minecraft:fishing_rod[unbreakable={},custom_data={Orbital_Cannon:1010,osc_new_rod:1b,osc_new:135},custom_name={text:"Arrow Infinity",color:"white",italic:false},lore=[{text:"New Orbital #135",color:"dark_gray",italic:false},{text:"Double layer of heavy arrows in a infinity formation.",color:"gray",italic:false}],enchantment_glint_override=true]

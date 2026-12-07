@@ -1,0 +1,1 @@
+give @s minecraft:fishing_rod[unbreakable={},custom_data={Orbital_Cannon:1010,osc_new_rod:1b,osc_new:165},custom_name={text:"Lightning Honeycomb",color:"yellow",italic:false},lore=[{text:"New Orbital #165",color:"dark_gray",italic:false},{text:"Lightning bolts in a honeycomb formation.",color:"gray",italic:false}],enchantment_glint_override=true]

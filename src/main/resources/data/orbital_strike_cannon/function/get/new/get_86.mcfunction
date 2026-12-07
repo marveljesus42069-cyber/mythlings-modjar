@@ -1,0 +1,1 @@
+give @s minecraft:fishing_rod[unbreakable={},custom_data={Orbital_Cannon:1010,osc_new_rod:1b,osc_new:86},custom_name={text:"Fireball Spiral",color:"red",italic:false},lore=[{text:"New Orbital #86",color:"dark_gray",italic:false},{text:"A spiral of large fireballs.",color:"gray",italic:false}],enchantment_glint_override=true]

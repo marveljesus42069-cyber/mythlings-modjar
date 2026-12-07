@@ -1,0 +1,1 @@
+give @s minecraft:fishing_rod[unbreakable={},custom_data={Orbital_Cannon:1010,osc_new_rod:1b,osc_new:125},custom_name={text:"Fireball Honeycomb",color:"gold",italic:false},lore=[{text:"New Orbital #125",color:"dark_gray",italic:false},{text:"Large fireballs in a honeycomb formation.",color:"gray",italic:false}],enchantment_glint_override=true]

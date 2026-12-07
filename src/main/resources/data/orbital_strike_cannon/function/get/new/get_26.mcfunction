@@ -1,0 +1,1 @@
+give @s minecraft:fishing_rod[unbreakable={},custom_data={Orbital_Cannon:1010,osc_new_rod:1b,osc_new:26},custom_name={text:"Helix Tower",color:"aqua",italic:false},lore=[{text:"New Orbital #26",color:"dark_gray",italic:false},{text:"A descending helix that drills as it twists.",color:"gray",italic:false}],enchantment_glint_override=true]

@@ -1,0 +1,43 @@
+# New Orbital #74: Spirograph
+# Looping spirograph pattern.
+# Runs as the player, positioned at the impact point.
+summon tnt ~30 ~70 ~ {Motion:[0.0,-1.0,0.0],fuse:51}
+summon tnt ~28.47 ~70 ~-2.63 {Motion:[0.0,-1.0,0.0],fuse:51}
+summon tnt ~24.17 ~70 ~-4.15 {Motion:[0.0,-1.0,0.0],fuse:51}
+summon tnt ~17.92 ~70 ~-3.68 {Motion:[0.0,-1.0,0.0],fuse:51}
+summon tnt ~10.85 ~70 ~-0.83 {Motion:[0.0,-1.0,0.0],fuse:51}
+summon tnt ~4.24 ~70 ~4.24 {Motion:[0.0,-1.0,0.0],fuse:51}
+summon tnt ~-0.83 ~70 ~10.85 {Motion:[0.0,-1.0,0.0],fuse:51}
+summon tnt ~-3.68 ~70 ~17.92 {Motion:[0.0,-1.0,0.0],fuse:51}
+summon tnt ~-4.15 ~70 ~24.17 {Motion:[0.0,-1.0,0.0],fuse:51}
+summon tnt ~-2.63 ~70 ~28.47 {Motion:[0.0,-1.0,0.0],fuse:51}
+summon tnt ~ ~70 ~30 {Motion:[0.0,-1.0,0.0],fuse:51}
+summon tnt ~2.63 ~70 ~28.47 {Motion:[0.0,-1.0,0.0],fuse:51}
+summon tnt ~4.15 ~70 ~24.17 {Motion:[0.0,-1.0,0.0],fuse:51}
+summon tnt ~3.68 ~70 ~17.92 {Motion:[0.0,-1.0,0.0],fuse:51}
+summon tnt ~0.83 ~70 ~10.85 {Motion:[0.0,-1.0,0.0],fuse:51}
+summon tnt ~-4.24 ~70 ~4.24 {Motion:[0.0,-1.0,0.0],fuse:51}
+summon tnt ~-10.85 ~70 ~-0.83 {Motion:[0.0,-1.0,0.0],fuse:51}
+summon tnt ~-17.92 ~70 ~-3.68 {Motion:[0.0,-1.0,0.0],fuse:51}
+summon tnt ~-24.17 ~70 ~-4.15 {Motion:[0.0,-1.0,0.0],fuse:51}
+summon tnt ~-28.47 ~70 ~-2.63 {Motion:[0.0,-1.0,0.0],fuse:51}
+summon tnt ~-30 ~70 ~ {Motion:[0.0,-1.0,0.0],fuse:51}
+summon tnt ~-28.47 ~70 ~2.63 {Motion:[0.0,-1.0,0.0],fuse:51}
+summon tnt ~-24.17 ~70 ~4.15 {Motion:[0.0,-1.0,0.0],fuse:51}
+summon tnt ~-17.92 ~70 ~3.68 {Motion:[0.0,-1.0,0.0],fuse:51}
+summon tnt ~-10.85 ~70 ~0.83 {Motion:[0.0,-1.0,0.0],fuse:51}
+summon tnt ~-4.24 ~70 ~-4.24 {Motion:[0.0,-1.0,0.0],fuse:51}
+summon tnt ~0.83 ~70 ~-10.85 {Motion:[0.0,-1.0,0.0],fuse:51}
+summon tnt ~3.68 ~70 ~-17.92 {Motion:[0.0,-1.0,0.0],fuse:51}
+summon tnt ~4.15 ~70 ~-24.17 {Motion:[0.0,-1.0,0.0],fuse:51}
+summon tnt ~2.63 ~70 ~-28.47 {Motion:[0.0,-1.0,0.0],fuse:51}
+summon tnt ~ ~70 ~-30 {Motion:[0.0,-1.0,0.0],fuse:51}
+summon tnt ~-2.63 ~70 ~-28.47 {Motion:[0.0,-1.0,0.0],fuse:51}
+summon tnt ~-4.15 ~70 ~-24.17 {Motion:[0.0,-1.0,0.0],fuse:51}
+summon tnt ~-3.68 ~70 ~-17.92 {Motion:[0.0,-1.0,0.0],fuse:51}
+summon tnt ~-0.83 ~70 ~-10.85 {Motion:[0.0,-1.0,0.0],fuse:51}
+summon tnt ~4.24 ~70 ~-4.24 {Motion:[0.0,-1.0,0.0],fuse:51}
+summon tnt ~10.85 ~70 ~0.83 {Motion:[0.0,-1.0,0.0],fuse:51}
+summon tnt ~17.92 ~70 ~3.68 {Motion:[0.0,-1.0,0.0],fuse:51}
+summon tnt ~24.17 ~70 ~4.15 {Motion:[0.0,-1.0,0.0],fuse:51}
+summon tnt ~28.47 ~70 ~2.63 {Motion:[0.0,-1.0,0.0],fuse:51}

@@ -1,0 +1,1 @@
+give @s minecraft:fishing_rod[unbreakable={},custom_data={Orbital_Cannon:1010,osc_new_rod:1b,osc_new:78},custom_name={text:"Triple Nuke",color:"dark_red",italic:false},lore=[{text:"New Orbital #78",color:"dark_gray",italic:false},{text:"Three disc nukes, centre then left and right.",color:"gray",italic:false}],enchantment_glint_override=true]

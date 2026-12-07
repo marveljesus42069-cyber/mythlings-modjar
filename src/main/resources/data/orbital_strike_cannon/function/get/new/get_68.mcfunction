@@ -1,0 +1,1 @@
+give @s minecraft:fishing_rod[unbreakable={},custom_data={Orbital_Cannon:1010,osc_new_rod:1b,osc_new:68},custom_name={text:"Earthshaker",color:"dark_gray",italic:false},lore=[{text:"New Orbital #68",color:"dark_gray",italic:false},{text:"Five tight layers, 30 TNT each, into a small crater.",color:"gray",italic:false}],enchantment_glint_override=true]

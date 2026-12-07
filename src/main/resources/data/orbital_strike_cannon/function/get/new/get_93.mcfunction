@@ -1,0 +1,1 @@
+give @s minecraft:fishing_rod[unbreakable={},custom_data={Orbital_Cannon:1010,osc_new_rod:1b,osc_new:93},custom_name={text:"Creeper Nuke",color:"green",italic:false},lore=[{text:"New Orbital #93",color:"dark_gray",italic:false},{text:"150 charged creepers in one spot's neighbourhood.",color:"gray",italic:false}],enchantment_glint_override=true]

@@ -1,0 +1,1 @@
+give @s minecraft:fishing_rod[unbreakable={},custom_data={Orbital_Cannon:1010,osc_new_rod:1b,osc_new:178},custom_name={text:"Hailstorm",color:"aqua",italic:false},lore=[{text:"New Orbital #178",color:"dark_gray",italic:false},{text:"Arrows and skulls raining over a disc.",color:"gray",italic:false}],enchantment_glint_override=true]

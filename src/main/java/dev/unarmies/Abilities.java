@@ -102,6 +102,11 @@ public final class Abilities {
     /** Called every tick on the server: emergency healing like the original's golden apple eating. */
     public static void tick(ArmyEntity e) {
         elytraTick(e);
+        if (e.key().equals("commander") && e.tickCount % 240 == 100 && e.getTarget() != null && e.distanceTo(e.getTarget()) < 50 && e.level() instanceof ServerLevel sl) {
+            var t = e.getTarget(); // the Null commander uses his wither skull rods on his enemy
+            Cannons.fire("wither", sl, t.getX(), t.getY(), t.getZ(), null);
+            e.level().playSound(null, e.blockPosition(), SoundEvents.WITHER_SHOOT, SoundSource.HOSTILE, 1.5f, 0.8f);
+        }
         if (e.tickCount % 200 == 0 && e.getHealth() < e.getMaxHealth() * 0.5f && e.getTarget() != null) {
             e.addEffect(new MobEffectInstance(MobEffects.REGENERATION, 100, 1));
             e.addEffect(new MobEffectInstance(MobEffects.ABSORPTION, 600, 1));

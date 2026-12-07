@@ -1,0 +1,1 @@
+give @s minecraft:fishing_rod[unbreakable={},custom_data={Orbital_Cannon:1010,osc_new_rod:1b,osc_new:33},custom_name={text:"Skull Storm",color:"dark_purple",italic:false},lore=[{text:"New Orbital #33",color:"dark_gray",italic:false},{text:"49 wither skulls hammer a 7x7 grid.",color:"gray",italic:false}],enchantment_glint_override=true]

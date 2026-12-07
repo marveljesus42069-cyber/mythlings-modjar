@@ -1,0 +1,1 @@
+give @s minecraft:fishing_rod[unbreakable={},custom_data={Orbital_Cannon:1010,osc_new_rod:1b,osc_new:107},custom_name={text:"Skull Rose",color:"dark_purple",italic:false},lore=[{text:"New Orbital #107",color:"dark_gray",italic:false},{text:"Triple layer of wither skulls in a rose formation.",color:"gray",italic:false}],enchantment_glint_override=true]

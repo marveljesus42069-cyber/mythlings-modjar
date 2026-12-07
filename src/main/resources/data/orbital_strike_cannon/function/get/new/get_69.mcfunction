@@ -1,0 +1,1 @@
+give @s minecraft:fishing_rod[unbreakable={},custom_data={Orbital_Cannon:1010,osc_new_rod:1b,osc_new:69},custom_name={text:"Tower Crusher",color:"red",italic:false},lore=[{text:"New Orbital #69",color:"dark_gray",italic:false},{text:"5x5 tall columns of fast TNT.",color:"gray",italic:false}],enchantment_glint_override=true]

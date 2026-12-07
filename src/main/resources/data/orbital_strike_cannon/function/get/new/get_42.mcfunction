@@ -1,0 +1,1 @@
+give @s minecraft:fishing_rod[unbreakable={},custom_data={Orbital_Cannon:1010,osc_new_rod:1b,osc_new:42},custom_name={text:"Thors Hammer",color:"yellow",italic:false},lore=[{text:"New Orbital #42",color:"dark_gray",italic:false},{text:"Lightning ring, then a heavy TNT slam in the middle.",color:"gray",italic:false}],enchantment_glint_override=true]

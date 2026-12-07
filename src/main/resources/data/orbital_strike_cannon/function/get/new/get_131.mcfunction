@@ -1,0 +1,1 @@
+give @s minecraft:fishing_rod[unbreakable={},custom_data={Orbital_Cannon:1010,osc_new_rod:1b,osc_new:131},custom_name={text:"Fireball Double Ring",color:"gold",italic:false},lore=[{text:"New Orbital #131",color:"dark_gray",italic:false},{text:"Large fireballs in a double ring formation.",color:"gray",italic:false}],enchantment_glint_override=true]

@@ -1,0 +1,1 @@
+give @s minecraft:fishing_rod[unbreakable={},custom_data={Orbital_Cannon:1010,osc_new_rod:1b,osc_new:47},custom_name={text:"Mixed Arms",color:"gold",italic:false},lore=[{text:"New Orbital #47",color:"dark_gray",italic:false},{text:"TNT, wither skulls and arrows in one strike.",color:"gray",italic:false}],enchantment_glint_override=true]

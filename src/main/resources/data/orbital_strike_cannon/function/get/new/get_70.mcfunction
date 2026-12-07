@@ -1,0 +1,1 @@
+give @s minecraft:fishing_rod[unbreakable={},custom_data={Orbital_Cannon:1010,osc_new_rod:1b,osc_new:70},custom_name={text:"Trench Digger",color:"gold",italic:false},lore=[{text:"New Orbital #70",color:"dark_gray",italic:false},{text:"A deep narrow trench running forward.",color:"gray",italic:false}],enchantment_glint_override=true]

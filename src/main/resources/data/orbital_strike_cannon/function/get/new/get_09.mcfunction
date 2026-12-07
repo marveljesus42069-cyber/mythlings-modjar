@@ -1,0 +1,1 @@
+give @s minecraft:fishing_rod[unbreakable={},custom_data={Orbital_Cannon:1010,osc_new_rod:1b,osc_new:9},custom_name={text:"Crater Maker",color:"dark_red",italic:false},lore=[{text:"New Orbital #9",color:"dark_gray",italic:false},{text:"Dense two-layer disc, radius 12. Big hole.",color:"gray",italic:false}],enchantment_glint_override=true]

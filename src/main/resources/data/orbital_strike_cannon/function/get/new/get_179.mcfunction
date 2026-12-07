@@ -1,0 +1,1 @@
+give @s minecraft:fishing_rod[unbreakable={},custom_data={Orbital_Cannon:1010,osc_new_rod:1b,osc_new:179},custom_name={text:"Siege",color:"gray",italic:false},lore=[{text:"New Orbital #179",color:"dark_gray",italic:false},{text:"A forward cone of TNT, skulls and arrows.",color:"gray",italic:false}],enchantment_glint_override=true]

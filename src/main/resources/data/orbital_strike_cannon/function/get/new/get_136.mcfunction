@@ -1,0 +1,1 @@
+give @s minecraft:fishing_rod[unbreakable={},custom_data={Orbital_Cannon:1010,osc_new_rod:1b,osc_new:136},custom_name={text:"Arrow Rose",color:"white",italic:false},lore=[{text:"New Orbital #136",color:"dark_gray",italic:false},{text:"Double layer of heavy arrows in a rose formation.",color:"gray",italic:false}],enchantment_glint_override=true]

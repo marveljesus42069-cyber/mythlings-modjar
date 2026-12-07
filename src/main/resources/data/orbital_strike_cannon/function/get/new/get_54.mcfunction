@@ -1,0 +1,1 @@
+give @s minecraft:fishing_rod[unbreakable={},custom_data={Orbital_Cannon:1010,osc_new_rod:1b,osc_new:54},custom_name={text:"Serpent",color:"green",italic:false},lore=[{text:"New Orbital #54",color:"dark_gray",italic:false},{text:"A wavy snake of TNT slithering away from the target.",color:"gray",italic:false}],enchantment_glint_override=true]

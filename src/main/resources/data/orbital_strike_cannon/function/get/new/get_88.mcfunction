@@ -1,0 +1,1 @@
+give @s minecraft:fishing_rod[unbreakable={},custom_data={Orbital_Cannon:1010,osc_new_rod:1b,osc_new:88},custom_name={text:"Arrow Wall",color:"white",italic:false},lore=[{text:"New Orbital #88",color:"dark_gray",italic:false},{text:"A wall of 160 arrows ahead of you.",color:"gray",italic:false}],enchantment_glint_override=true]

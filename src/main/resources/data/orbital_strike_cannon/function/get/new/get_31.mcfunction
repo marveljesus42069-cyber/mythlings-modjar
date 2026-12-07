@@ -1,0 +1,1 @@
+give @s minecraft:fishing_rod[unbreakable={},custom_data={Orbital_Cannon:1010,osc_new_rod:1b,osc_new:31},custom_name={text:"Cluster Bomb",color:"red",italic:false},lore=[{text:"New Orbital #31",color:"dark_gray",italic:false},{text:"Seven clusters of 14 TNT in a hex layout.",color:"gray",italic:false}],enchantment_glint_override=true]

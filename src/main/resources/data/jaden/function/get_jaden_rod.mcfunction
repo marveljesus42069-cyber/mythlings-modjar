@@ -1,0 +1,1 @@
+give @s minecraft:fishing_rod[custom_data={Jaden:1010},custom_name={text:"Jaden_MAN Rod"}]
