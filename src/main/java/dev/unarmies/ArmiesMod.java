@@ -53,7 +53,7 @@ public class ArmiesMod implements ModInitializer {
         ArmyItems.register();
         Control.register();
         Control.init();
-        Cannons.init(); Abilities.init();
+        Cannons.init(); Abilities.init(); OrbitalRods.init();
         Rods.init();
         Structures.init();
         Ships.init();

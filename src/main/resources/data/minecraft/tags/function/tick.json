@@ -1,6 +1,5 @@
 {
     "values": [
-        "orbital_strike_cannon:tick",
-        "orbital_strike_cannon:new/tick"
+        "orbital_strike_cannon:tick"
     ]
 }
