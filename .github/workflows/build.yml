@@ -67,11 +67,11 @@ jobs:
             echo 'execute if entity @e[type=minecraft:tnt] run say TNTFOUND_O02'; sleep 3
             echo 'execute if entity @e[type=minecraft:fishing_bobber] run say BOBBER'; sleep 1
             echo stop ) | timeout 420 gradle runServer --no-daemon --console=plain > server.log 2>&1 || true
+          set +e +o pipefail
           echo "---- relevant log ----"
-          grep -n -B4 -A2 -iE "key layers" server.log | head -30 | while read -r l; do echo "::warning::CTX ${l:0:600}"; done
-          awk '/objective\(s\)/{f=1} f' server.log | head -50 | while read -r l; do echo "::warning::AFTER ${l:0:500}"; done
-          grep -n -iE "orbital|osc_|TNTFOUND|objectives|error|exception|failed|unknown|incorrect|expected|Done \(" server.log | head -60 | while read -r l; do echo "::warning::${l:0:900}"; done
-          tail -40 server.log
+          tail -n 70 server.log | cut -c1-300 | while read -r l; do echo "::warning::LOG ${l}"; done
+          grep -n -iE "TNTFOUND|BOBBER" server.log | while read -r l; do echo "::warning::HIT ${l:0:300}"; done
+          exit 0
       - uses: actions/upload-artifact@v4
         if: always()
         with: { name: server-log, path: server.log }
