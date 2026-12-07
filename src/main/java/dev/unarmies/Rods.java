@@ -197,6 +197,8 @@ public final class Rods {
                         double a = rnd.nextDouble() * Math.PI * 2, r = 3 + rnd.nextDouble() * 22;
                         double px = at.getX() + 0.5 + Math.cos(a) * r, pz = at.getZ() + 0.5 + Math.sin(a) * r;
                         Cannons.later(l, 5 + i, () -> {
+                            l.sendParticles(net.minecraft.core.particles.ParticleTypes.PORTAL, px, at.getY() + 20, pz, 60, 0.8, 1.2, 0.8, 0.5);
+                            l.playSound(null, net.minecraft.core.BlockPos.containing(px, at.getY() + 20, pz), net.minecraft.sounds.SoundEvents.PORTAL_TRIGGER, net.minecraft.sounds.SoundSource.HOSTILE, 0.4f, 1.4f);
                             for (int s = 0; s < 2; s++) soldier(l, pool.get(rnd.nextInt(pool.size())), px + s * 0.8, at.getY() + 20, pz, p, true);
                         });
                     }
