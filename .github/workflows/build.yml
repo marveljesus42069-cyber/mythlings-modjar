@@ -53,13 +53,13 @@ jobs:
         run: |
           mkdir -p run
           echo "eula=true" > run/eula.txt
-          printf 'online-mode=false\nspawn-protection=0\n' > run/server.properties
+          printf 'online-mode=false\nlevel-type=minecraft\\:flat\nspawn-protection=0\n' > run/server.properties
           ( sleep 150
             echo 'scoreboard objectives list'; sleep 3
             echo 'forceload add 0 0 16 16'; sleep 4
-            echo 'summon armor_stand 8 150 8 {Tags:["t"]}'; sleep 2
+            echo 'summon armor_stand 8 -50 8 {Tags:["t"]}'; sleep 2
             echo 'scoreboard players set @e[tag=t] osc_new_id 1'; sleep 1
-            echo 'tp @e[tag=t] 8 150 8 0 90'; sleep 1
+            echo 'tp @e[tag=t] 8 -50 8 0 90'; sleep 1
             echo 'execute as @e[tag=t] run function orbital_strike_cannon:new/launch'; sleep 0.3
             echo 'execute if entity @e[type=minecraft:tnt] run say TNTFOUND_LAUNCH'; sleep 3
             echo 'kill @e[type=minecraft:tnt]'; sleep 1
