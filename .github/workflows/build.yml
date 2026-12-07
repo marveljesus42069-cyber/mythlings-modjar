@@ -68,6 +68,7 @@ jobs:
             echo stop ) | timeout 420 gradle runServer --no-daemon --console=plain > server.log 2>&1 || true
           echo "---- relevant log ----"
           grep -n -B4 -A2 -iE "key layers" server.log | head -30 | while read -r l; do echo "::warning::CTX ${l:0:600}"; done
+          awk '/objective\(s\)/{f=1} f' server.log | head -50 | while read -r l; do echo "::warning::AFTER ${l:0:500}"; done
           grep -n -iE "orbital|osc_|TNTFOUND|objectives|error|exception|failed|unknown|incorrect|expected|Done \(" server.log | head -60 | while read -r l; do echo "::warning::${l:0:900}"; done
           tail -40 server.log
       - uses: actions/upload-artifact@v4
