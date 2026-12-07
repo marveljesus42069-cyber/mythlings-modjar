@@ -132,4 +132,23 @@ public final class Abilities {
             }
         }
     }
+
+    // ---- alliances: /ally <player> toggles peace between your army and theirs (kept in memory until the server stops) ----
+    static final java.util.Set<String> ALLIES = new java.util.HashSet<>();
+    static String pair(java.util.UUID a, java.util.UUID b) { return a.compareTo(b) < 0 ? a + "_" + b : b + "_" + a; }
+    public static boolean allied(java.util.UUID a, java.util.UUID b) { return ALLIES.contains(pair(a, b)); }
+
+    public static void commands(com.mojang.brigadier.CommandDispatcher<net.minecraft.commands.CommandSourceStack> d) {
+        d.register(net.minecraft.commands.Commands.literal("ally").then(net.minecraft.commands.Commands.argument("player", net.minecraft.commands.arguments.EntityArgument.player()).executes(c -> {
+            var me = c.getSource().getPlayerOrException();
+            var other = net.minecraft.commands.arguments.EntityArgument.getPlayer(c, "player");
+            if (me == other) return 0;
+            String k = pair(me.getUUID(), other.getUUID());
+            boolean on = ALLIES.add(k);
+            if (!on) ALLIES.remove(k);
+            String m = on ? "Your armies are now allied with " + other.getName().getString() + "." : "Alliance with " + other.getName().getString() + " ended.";
+            c.getSource().sendSuccess(() -> net.minecraft.network.chat.Component.literal(m), false);
+            return 1;
+        })));
+    }
 }

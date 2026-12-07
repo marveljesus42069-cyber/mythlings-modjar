@@ -133,7 +133,7 @@ public class ArmyEntity extends PathfinderMob {
         if (!level().isClientSide() && tickCount % 40 == 0 && getTarget() == null && ownerId() != null) {
             // rival armies: soldiers of different players and different legions fight each other (a simple stand-in for the original's wars)
             for (ArmyEntity a : level().getEntitiesOfClass(ArmyEntity.class, getBoundingBox().inflate(20.0),
-                    x -> x != this && x.isAlive() && x.ownerId() != null && !x.ownerId().equals(ownerId()) && !x.legion().equals(legion()))) {
+                    x -> x != this && x.isAlive() && x.ownerId() != null && !x.ownerId().equals(ownerId()) && !Abilities.allied(x.ownerId(), ownerId()) && !x.legion().equals(legion()))) {
                 setTarget(a);
                 break;
             }
