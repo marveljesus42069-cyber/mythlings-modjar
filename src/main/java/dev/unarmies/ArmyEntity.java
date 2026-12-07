@@ -201,8 +201,23 @@ public class ArmyEntity extends PathfinderMob {
                 case "offhand" -> EquipmentSlot.OFFHAND;
                 default -> EquipmentSlot.MAINHAND;
             };
-            BuiltInRegistries.ITEM.getOptional(Identifier.parse(pair.get(1).getAsString()))
-                    .ifPresent(item -> setItemSlot(slot, new ItemStack(item)));
+            ItemStack made = null;
+            if (pair.size() > 2 && level instanceof net.minecraft.server.level.ServerLevel sl) {
+                // armour trims and enchantments from the addon's loot tables, parsed as an item stack
+                try {
+                    JsonObject st = new JsonObject();
+                    st.addProperty("id", pair.get(1).getAsString());
+                    st.addProperty("count", 1);
+                    st.add("components", pair.get(2).getAsJsonObject());
+                    made = ItemStack.CODEC.parse(net.minecraft.resources.RegistryOps.create(com.mojang.serialization.JsonOps.INSTANCE, sl.registryAccess()), st).result().orElse(null);
+                } catch (Exception ex) { made = null; }
+            }
+            if (made == null) {
+                var opt = BuiltInRegistries.ITEM.getOptional(Identifier.parse(pair.get(1).getAsString()));
+                if (opt.isEmpty()) continue;
+                made = new ItemStack(opt.get());
+            }
+            setItemSlot(slot, made);
         }
         setPersistenceRequired();
         Abilities.onSpawn(this);
