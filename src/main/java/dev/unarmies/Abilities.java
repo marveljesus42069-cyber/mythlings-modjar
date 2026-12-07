@@ -1,6 +1,7 @@
 package dev.unarmies;
 
 import net.minecraft.core.Holder;
+import net.minecraft.network.chat.Component;
 import net.minecraft.sounds.SoundEvents;
 import net.minecraft.sounds.SoundSource;
 import net.minecraft.world.effect.MobEffect;
@@ -57,7 +58,43 @@ public final class Abilities {
 
     static boolean noFall(ArmyEntity e) { return ELYTRA.contains(e.key()) || e.getMainHandItem().is(Items.MACE); }
 
+    // ---- ranks: soldiers gain levels from kills (kept in an entity tag, so it survives saving) ----
+    static final int[] LEVEL_AT = {3, 8, 15, 25, 40};
+    static final String KILL_TAG = "unarmies_kills_";
+
+    static int kills(ArmyEntity e) {
+        for (String t : e.entityTags()) if (t.startsWith(KILL_TAG)) { try { return Integer.parseInt(t.substring(KILL_TAG.length())); } catch (NumberFormatException ex) { return 0; } }
+        return 0;
+    }
+    static int levelOf(int k) { int l = 0; for (int t : LEVEL_AT) if (k >= t) l++; return l; }
+
+    static void giveKill(ArmyEntity e) {
+        int k = kills(e), before = levelOf(k);
+        e.removeTag(KILL_TAG + k);
+        k++;
+        e.addTag(KILL_TAG + k);
+        int lvl = levelOf(k);
+        if (lvl != before) {
+            // each level: a bit more damage, resistance and extra hearts (infinite effects replace the old amplifier)
+            eff(e, MobEffects.STRENGTH, Math.max(0, lvl / 2 - (e.getMaxHealth() >= 60 ? 0 : 0)));
+            if (lvl >= 2) eff(e, MobEffects.RESISTANCE, lvl >= 4 ? 1 : 0);
+            eff(e, MobEffects.HEALTH_BOOST, lvl - 1);
+            e.setHealth(e.getMaxHealth());
+            String base = ArmiesMod.DATA.get(e.key()).get("name").getAsString();
+            e.setCustomName(Component.literal("[Lv" + lvl + "] " + base));
+            java.util.UUID o = e.ownerId();
+            if (o != null && e.level() instanceof ServerLevel sl) {
+                var owner = sl.getServer().getPlayerList().getPlayer(o);
+                if (owner != null) owner.sendSystemMessage(Component.literal(base + " reached level " + lvl + "!"));
+            }
+            e.level().playSound(null, e.blockPosition(), SoundEvents.PLAYER_LEVELUP, SoundSource.NEUTRAL, 0.8f, 1f);
+        }
+    }
+
     public static void init() {
+        net.fabricmc.fabric.api.entity.event.v1.ServerLivingEntityEvents.AFTER_DEATH.register((victim, source) -> {
+            if (source.getEntity() instanceof ArmyEntity killer && victim != killer && !(victim instanceof ArmyEntity v && killer.ownerId() != null && killer.ownerId().equals(v.ownerId()))) giveKill(killer);
+        });
         net.fabricmc.fabric.api.entity.event.v1.ServerLivingEntityEvents.AFTER_DEATH.register((victim, source) -> {
             if (!(victim instanceof net.minecraft.server.level.ServerPlayer dead) || !(source.getEntity() instanceof ArmyEntity hunter)) return;
             java.util.UUID o = hunter.ownerId();
