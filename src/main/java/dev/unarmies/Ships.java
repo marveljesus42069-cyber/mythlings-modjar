@@ -36,7 +36,8 @@ public final class Ships {
 
     static final class Ship {
         final String kind; final ServerLevel level; final int k; int x, y, z; final Structures.Data d; final UUID owner;
-        boolean moving, placed; int acc;
+        boolean moving, placed, bomb; int acc, bombAcc;
+        final List<ArmyEntity> crew = new ArrayList<>();
         Ship(String kind, ServerLevel level, int k, int x, int y, int z, Structures.Data d, UUID owner) {
             this.kind = kind; this.level = level; this.k = k; this.x = x; this.y = y; this.z = z; this.d = d; this.owner = owner;
         }
@@ -71,6 +72,7 @@ public final class Ships {
     static void init() {
         ServerTickEvents.END_SERVER_TICK.register(server -> {
             for (Ship s : SHIPS) {
+                if (s.bomb && s.placed && ++s.bombAcc >= 25) { s.bombAcc = 0; dropBombs(s); }
                 if (!s.moving || !s.placed) continue;
                 int every = s.kind.equals("tank") ? 12 : 8;
                 if (++s.acc >= every) { s.acc = 0; step(s); }
@@ -93,6 +95,9 @@ public final class Ships {
             .then(Commands.literal("start").executes(c -> control(c.getSource(), "start")))
             .then(Commands.literal("stop").executes(c -> control(c.getSource(), "stop")))
             .then(Commands.literal("remove").executes(c -> control(c.getSource(), "remove")))
+            .then(Commands.literal("bomb").executes(c -> control(c.getSource(), "bomb")))
+            .then(Commands.literal("drop").executes(c -> control(c.getSource(), "drop")))
+            .then(Commands.literal("fire").executes(c -> control(c.getSource(), "fire")))
             .then(Commands.literal("list").executes(c -> control(c.getSource(), "list"))));
     }
 
@@ -107,10 +112,14 @@ public final class Ships {
         } else if (s == null) out = "You have no ship in this dimension.";
         else if (what.equals("start")) { s.moving = true; out = "Ship started."; }
         else if (what.equals("stop")) { s.moving = false; out = "Ship stopped."; }
+        else if (what.equals("bomb")) { s.bomb = !s.bomb; out = s.kind.equals("bomber") ? (s.bomb ? "Bombs away." : "Bombing stopped.") : "Only the Mafia bomber has bombs."; if (!s.kind.equals("bomber")) s.bomb = false; }
+        else if (what.equals("drop")) out = drop(s);
+        else if (what.equals("fire")) out = fire(s);
         else {
             s.moving = false;
             for (int x = 0; x < s.d.sx; x++) for (int y = 0; y < s.d.sy; y++) for (int z = 0; z < s.d.sz; z++)
                 if (s.d.at(x, y, z) >= 0) s.level.setBlock(new BlockPos(s.x + x, s.y + y, s.z + z), Blocks.AIR.defaultBlockState(), 2);
+            for (ArmyEntity c : s.crew) if (!c.isRemoved()) c.discard();
             SHIPS.remove(s);
             out = "Ship removed.";
         }
@@ -154,7 +163,7 @@ public final class Ships {
             if (SHIPS.size() >= MAX_SHIPS) { ArmyItems.msg(player, Component.literal("There are already " + MAX_SHIPS + " ships. /ship remove one first.")); return InteractionResult.FAIL; }
             Ship ship = new Ship(kind, l, k, x, y, z, d, player.getUUID());
             SHIPS.add(ship);
-            Structures.place(l, name, x, y, z, () -> ship.placed = true);
+            Structures.place(l, name, x, y, z, () -> { ship.placed = true; boardCrew(ship, player); });
             ArmyItems.msg(player, Component.literal("Placing the ship. When it is built, use /ship start (and /ship stop)."));
             if (!player.isCreative()) player.getItemInHand(hand).shrink(1);
             return InteractionResult.SUCCESS;
@@ -167,5 +176,100 @@ public final class Ships {
             Item.Properties props = new Item.Properties().setId(key).stacksTo(1);
             ArmyItems.ITEMS.put(s[0], Registry.register(BuiltInRegistries.ITEM, key, new ShipItem(s[1], props)));
         }
+    }
+
+    // ---- crews, bombs, hatch and cannon -------------------------------------------------
+    private static final com.google.gson.JsonObject SHIPDATA = ArmiesMod.readJson("shipdata.json");
+
+    private static com.google.gson.JsonObject sd(Ship s) { return SHIPDATA.getAsJsonArray(s.kind).get(s.k).getAsJsonObject(); }
+
+    private static int[] ints(com.google.gson.JsonObject o, String key) {
+        if (!o.has(key)) return new int[0];
+        var a = o.getAsJsonArray(key); int[] r = new int[a.size()];
+        for (int i = 0; i < r.length; i++) r[i] = (int) Math.floor(a.get(i).getAsDouble());
+        return r;
+    }
+
+    private static String[] crewTypes(String kind) {
+        return switch (kind) {
+            case "blimp" -> new String[]{"cinder_member"};
+            case "bomber" -> new String[]{"mafia_copper", "mafia_iron", "mafia_gold"};
+            case "skull" -> new String[]{"null"};
+            default -> new String[]{"director_member"};
+        };
+    }
+
+    private static void boardCrew(Ship s, Player owner) {
+        if (!ArmiesMod.TYPES.containsKey(crewTypes(s.kind)[0]) || s.kind.equals("tank")) return;
+        com.google.gson.JsonObject o = sd(s);
+        int[] spots;
+        if (s.kind.equals("blimp")) {
+            var p = o.getAsJsonArray("pilot");
+            int px = (int) Math.floor(p.get(0).getAsDouble()), py = (int) Math.floor(p.get(1).getAsDouble()), pz = (int) Math.floor(p.get(2).getAsDouble());
+            spots = new int[]{px, py, pz, px + 1, py, pz, px - 1, py, pz, px, py, pz + 1, px, py, pz - 1};
+        } else spots = ints(o, "inside");
+        int n = Math.min(spots.length / 3, 8);
+        String[] types = crewTypes(s.kind);
+        for (int i = 0; i < n; i++) {
+            int idx = (i * (spots.length / 3) / n) * 3;
+            ArmyEntity e = ArmiesMod.TYPES.get(types[i % types.length]).create(s.level, net.minecraft.world.entity.EntitySpawnReason.MOB_SUMMONED);
+            if (e == null) continue;
+            double x = s.x + spots[idx] + 0.5, y = s.y + spots[idx + 1] + 1.0, z = s.z + spots[idx + 2] + 0.5;
+            e.setPos(x, y, z);
+            e.finalizeSpawn(s.level, s.level.getCurrentDifficultyAt(BlockPos.containing(x, y, z)), net.minecraft.world.entity.EntitySpawnReason.MOB_SUMMONED, null);
+            e.setOwner(owner);
+            e.addTag("unarmies_stay");
+            s.level.addFreshEntity(e);
+            s.crew.add(e);
+        }
+        ArmyItems.msg(owner, Component.literal(s.crew.size() + " crew members are on board."));
+    }
+
+    private static void dropBombs(Ship s) {
+        if (!s.kind.equals("bomber")) return;
+        int[] b = ints(sd(s), "bombs");
+        int miny = (int) sd(s).get("miny").getAsInt();
+        var type = BuiltInRegistries.ENTITY_TYPE.getOptional(net.minecraft.resources.Identifier.parse("minecraft:tnt")).orElse(null);
+        if (type == null || b.length < 2) return;
+        for (int i = 0; i < 3; i++) {
+            int j = s.level.getRandom().nextInt(b.length / 2) * 2;
+            Entity t = type.create(s.level, net.minecraft.world.entity.EntitySpawnReason.TRIGGERED);
+            if (t == null) continue;
+            t.setPos(s.x + b[j] + 0.5, s.y + miny - 1.5, s.z + b[j + 1] + 0.5);
+            s.level.addFreshEntity(t);
+        }
+    }
+
+    private static String drop(Ship s) {
+        if (s.kind.equals("blimp")) {
+            int[] h = ints(sd(s), "hatch");
+            for (int i = 0; i + 2 < h.length; i += 3) s.level.setBlock(new BlockPos(s.x + h[i], s.y + h[i + 1], s.z + h[i + 2]), Blocks.AIR.defaultBlockState(), 3);
+        }
+        int n = 0;
+        for (ArmyEntity c : s.crew) {
+            if (c.isRemoved()) continue;
+            c.removeTag("unarmies_stay");
+            c.addEffect(new net.minecraft.world.effect.MobEffectInstance(net.minecraft.world.effect.MobEffects.SLOW_FALLING, 600, 0));
+            if (s.kind.equals("blimp")) { // walk to the hatch and fall through
+                int[] h = ints(sd(s), "hatch");
+                if (h.length >= 3) c.setPos(s.x + h[0] + 0.5, s.y + h[1] + 0.5, s.z + h[2] + 0.5);
+            }
+            n++;
+        }
+        s.crew.clear();
+        return n + " soldiers dropped from the ship.";
+    }
+
+    private static String fire(Ship s) {
+        if (!s.kind.equals("tank")) return "Only the Director tank has a cannon.";
+        int[] f = ints(sd(s), "fire");
+        if (f.length < 3) return "This tank has no cannon data.";
+        var type = BuiltInRegistries.ENTITY_TYPE.getOptional(net.minecraft.resources.Identifier.parse("minecraft:fireball")).orElse(null);
+        Entity t = type == null ? null : type.create(s.level, net.minecraft.world.entity.EntitySpawnReason.TRIGGERED);
+        if (!(t instanceof net.minecraft.world.entity.projectile.Projectile pr)) return "Cannot fire.";
+        pr.setPos(s.x + f[0] + 0.5, s.y + f[1] + 0.5, s.z + f[2] + 0.5);
+        pr.shoot(FWD[s.k][0], 0.05, FWD[s.k][1], 2.0f, 0f);
+        s.level.addFreshEntity(pr);
+        return "Fired.";
     }
 }
