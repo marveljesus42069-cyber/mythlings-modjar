@@ -91,6 +91,14 @@ public final class Ships {
     }
 
     static void commands(CommandDispatcher<CommandSourceStack> disp) {
+        // /banner <design>: plants one of the addon's 61 banner designs (0-50 or p_red, p_blue, ...) where you stand
+        disp.register(Commands.literal("banner").then(Commands.argument("design", com.mojang.brigadier.arguments.StringArgumentType.word()).executes(c -> {
+            ServerPlayer p = c.getSource().getPlayerOrException();
+            String d = com.mojang.brigadier.arguments.StringArgumentType.getString(c, "design");
+            if (ArmiesMod.class.getResource("/structures/banner_" + d + ".json.gz") == null) { c.getSource().sendFailure(Component.literal("No such banner design.")); return 0; }
+            Structures.place((ServerLevel) p.level(), "banner_" + d, p.getBlockX(), p.getBlockY(), p.getBlockZ());
+            return 1;
+        })));
         disp.register(Commands.literal("ship")
             .then(Commands.literal("start").executes(c -> control(c.getSource(), "start")))
             .then(Commands.literal("stop").executes(c -> control(c.getSource(), "stop")))
