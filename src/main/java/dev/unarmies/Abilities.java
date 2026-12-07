@@ -151,4 +151,55 @@ public final class Abilities {
             return 1;
         })));
     }
+
+    // ---- wars and bounties (in memory until the server stops) ----
+    static final java.util.Set<String> WARS = new java.util.HashSet<>();
+    static final java.util.Map<java.util.UUID, java.util.UUID> BOUNTY = new java.util.HashMap<>();
+    public static boolean atWar(java.util.UUID a, java.util.UUID b) { return WARS.contains(pair(a, b)); }
+
+    /** True when this soldier may attack that player: they are at war with the soldier's owner, or the player is the owner's bounty target. */
+    public static boolean hostilePlayer(ArmyEntity e, net.minecraft.world.entity.player.Player p) {
+        java.util.UUID o = e.ownerId();
+        if (o == null || o.equals(p.getUUID())) return false;
+        return atWar(o, p.getUUID()) || p.getUUID().equals(BOUNTY.get(o));
+    }
+
+    /** Called every second from ArmyEntity.tick(): hunt the bounty target or the war enemies' players. */
+    static void huntTick(ArmyEntity e) {
+        java.util.UUID o = e.ownerId();
+        if (o == null || e.getTarget() != null) return;
+        for (var p : e.level().getEntitiesOfClass(net.minecraft.world.entity.player.Player.class, e.getBoundingBox().inflate(48.0), x -> x.isAlive() && !x.isCreative() && !x.isSpectator() && hostilePlayer(e, x))) {
+            e.setTarget(p);
+            return;
+        }
+    }
+
+    public static void warCommands(com.mojang.brigadier.CommandDispatcher<net.minecraft.commands.CommandSourceStack> d) {
+        d.register(net.minecraft.commands.Commands.literal("war").then(net.minecraft.commands.Commands.argument("player", net.minecraft.commands.arguments.EntityArgument.player()).executes(c -> {
+            var me = c.getSource().getPlayerOrException();
+            var other = net.minecraft.commands.arguments.EntityArgument.getPlayer(c, "player");
+            if (me == other) return 0;
+            String k = pair(me.getUUID(), other.getUUID());
+            boolean on = WARS.add(k);
+            if (on) ALLIES.remove(k); else WARS.remove(k);
+            String m = on ? "War declared on " + other.getName().getString() + ": your armies attack theirs and them." : "Peace with " + other.getName().getString() + ".";
+            c.getSource().sendSuccess(() -> net.minecraft.network.chat.Component.literal(m), true);
+            other.sendSystemMessage(net.minecraft.network.chat.Component.literal(on ? me.getName().getString() + " declared war on you." : me.getName().getString() + " made peace with you."));
+            return 1;
+        })));
+        d.register(net.minecraft.commands.Commands.literal("bounty")
+            .then(net.minecraft.commands.Commands.literal("clear").executes(c -> {
+                BOUNTY.remove(c.getSource().getPlayerOrException().getUUID());
+                c.getSource().sendSuccess(() -> net.minecraft.network.chat.Component.literal("Bounty cancelled."), false);
+                return 1;
+            }))
+            .then(net.minecraft.commands.Commands.argument("player", net.minecraft.commands.arguments.EntityArgument.player()).executes(c -> {
+                var me = c.getSource().getPlayerOrException();
+                var other = net.minecraft.commands.arguments.EntityArgument.getPlayer(c, "player");
+                if (me == other) return 0;
+                BOUNTY.put(me.getUUID(), other.getUUID());
+                c.getSource().sendSuccess(() -> net.minecraft.network.chat.Component.literal("Your soldiers now hunt " + other.getName().getString() + ". /bounty clear to call them off."), false);
+                return 1;
+            })));
+    }
 }

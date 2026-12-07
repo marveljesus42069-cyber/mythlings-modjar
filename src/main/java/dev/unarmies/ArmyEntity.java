@@ -87,7 +87,7 @@ public class ArmyEntity extends PathfinderMob {
             if (target.getUUID().equals(o)) return false;
             if (target instanceof ArmyEntity a && o.equals(a.ownerId())) return false;
         }
-        if (target instanceof Player) return false;
+        if (target instanceof Player pl) return Abilities.hostilePlayer(this, pl) && super.canAttack(target);
         return super.canAttack(target);
     }
 
@@ -133,11 +133,12 @@ public class ArmyEntity extends PathfinderMob {
         if (!level().isClientSide() && tickCount % 40 == 0 && getTarget() == null && ownerId() != null) {
             // rival armies: soldiers of different players and different legions fight each other (a simple stand-in for the original's wars)
             for (ArmyEntity a : level().getEntitiesOfClass(ArmyEntity.class, getBoundingBox().inflate(20.0),
-                    x -> x != this && x.isAlive() && x.ownerId() != null && !x.ownerId().equals(ownerId()) && !Abilities.allied(x.ownerId(), ownerId()) && !x.legion().equals(legion()))) {
+                    x -> x != this && x.isAlive() && x.ownerId() != null && !x.ownerId().equals(ownerId()) && (Abilities.atWar(x.ownerId(), ownerId()) || !Abilities.allied(x.ownerId(), ownerId())) && (Abilities.atWar(x.ownerId(), ownerId()) || !x.legion().equals(legion())))) {
                 setTarget(a);
                 break;
             }
         }
+        if (!level().isClientSide() && tickCount % 20 == 0) Abilities.huntTick(this);
         if (!level().isClientSide() && tickCount % 20 == 0) {
             for (Monster m : level().getEntitiesOfClass(Monster.class, getBoundingBox().inflate(16.0),
                     x -> x.getTarget() == null && x.isAlive() && Cannons.wardOwner(x) == null)) {

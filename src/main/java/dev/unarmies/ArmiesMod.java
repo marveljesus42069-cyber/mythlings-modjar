@@ -55,7 +55,7 @@ public class ArmiesMod implements ModInitializer {
         Rods.init();
         Structures.init();
         Ships.init();
-        net.fabricmc.fabric.api.command.v2.CommandRegistrationCallback.EVENT.register((dispatcher, registryAccess, environment) -> { Ships.commands(dispatcher); Abilities.commands(dispatcher); });
+        net.fabricmc.fabric.api.command.v2.CommandRegistrationCallback.EVENT.register((dispatcher, registryAccess, environment) -> { Ships.commands(dispatcher); Abilities.commands(dispatcher); Abilities.warCommands(dispatcher); });
         CreativeModeTab tab = FabricCreativeModeTab.builder()
                 .title(Component.translatable("itemGroup.unstableunits"))
                 .icon(() -> new ItemStack(ArmyItems.ITEMS.values().iterator().next()))
