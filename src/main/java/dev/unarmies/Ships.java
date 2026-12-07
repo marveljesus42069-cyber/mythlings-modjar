@@ -248,10 +248,14 @@ public final class Ships {
     }
 
     private static void boardCrew(Ship s, Player owner) {
-        if (!ArmiesMod.TYPES.containsKey(crewTypes(s.kind)[0]) || s.kind.equals("tank")) return;
+        if (!ArmiesMod.TYPES.containsKey(crewTypes(s.kind)[0])) return;
         com.google.gson.JsonObject o = sd(s);
         int[] spots;
-        if (s.kind.equals("blimp")) {
+        if (s.kind.equals("tank")) {
+            int[] f = ints(o, "fire");
+            if (f.length < 3) return;
+            spots = new int[]{f[0], f[1], f[2], f[0] + 1, f[1], f[2], f[0] - 1, f[1], f[2], f[0], f[1], f[2] + 1};
+        } else if (s.kind.equals("blimp")) {
             var p = o.getAsJsonArray("pilot");
             int px = (int) Math.floor(p.get(0).getAsDouble()), py = (int) Math.floor(p.get(1).getAsDouble()), pz = (int) Math.floor(p.get(2).getAsDouble());
             spots = new int[]{px, py, pz, px + 1, py, pz, px - 1, py, pz, px, py, pz + 1, px, py, pz - 1};
