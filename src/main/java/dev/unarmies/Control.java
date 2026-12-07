@@ -35,6 +35,9 @@ import java.util.UUID;
 public final class Control {
     private Control() {}
 
+    /** Set by the client entrypoint: opens the control screen. Null on a dedicated server. */
+    public static Runnable OPEN_MENU;
+
     static final double RANGE = 96.0;
     static final String PASSIVE = "unarmies_passive";
     /** owner -> the entity they last ordered an attack on */
@@ -143,7 +146,8 @@ public final class Control {
         Baton(Properties p) { super(p); }
         @Override
         public InteractionResult use(Level level, Player player, InteractionHand hand) {
-            if (player instanceof ServerPlayer sp) menu(sp);
+            if (level.isClientSide()) { if (OPEN_MENU != null && !player.isShiftKeyDown()) OPEN_MENU.run(); }
+            else if (player instanceof ServerPlayer sp && (player.isShiftKeyDown() || OPEN_MENU == null)) menu(sp);
             return InteractionResult.SUCCESS;
         }
     }
