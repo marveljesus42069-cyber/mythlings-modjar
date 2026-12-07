@@ -103,6 +103,8 @@ public final class Ships {
             .then(Commands.literal("start").executes(c -> control(c.getSource(), "start")))
             .then(Commands.literal("stop").executes(c -> control(c.getSource(), "stop")))
             .then(Commands.literal("remove").executes(c -> control(c.getSource(), "remove")))
+            .then(Commands.literal("left").executes(c -> control(c.getSource(), "left")))
+            .then(Commands.literal("right").executes(c -> control(c.getSource(), "right")))
             .then(Commands.literal("bomb").executes(c -> control(c.getSource(), "bomb")))
             .then(Commands.literal("drop").executes(c -> control(c.getSource(), "drop")))
             .then(Commands.literal("fire").executes(c -> control(c.getSource(), "fire")))
@@ -122,6 +124,7 @@ public final class Ships {
         else if (what.equals("stop")) { s.moving = false; out = "Ship stopped."; }
         else if (what.equals("bomb")) { s.bomb = !s.bomb; out = s.kind.equals("bomber") ? (s.bomb ? "Bombs away." : "Bombing stopped.") : "Only the Mafia bomber has bombs."; if (!s.kind.equals("bomber")) s.bomb = false; }
         else if (what.equals("drop")) out = drop(s);
+        else if (what.equals("left") || what.equals("right")) out = turn(s, p, what.equals("right") ? 1 : 3);
         else if (what.equals("fire")) out = fire(s);
         else {
             s.moving = false;
@@ -279,5 +282,23 @@ public final class Ships {
         pr.shoot(FWD[s.k][0], 0.05, FWD[s.k][1], 2.0f, 0f);
         s.level.addFreshEntity(pr);
         return "Fired.";
+    }
+
+    /** Turns a ship a quarter turn about its centre: the old hull is removed and the rotated one placed. Crew standing inside is dropped. */
+    private static String turn(Ship s, ServerPlayer p, int add) {
+        if (!s.placed) return "The ship is still being built.";
+        s.moving = false;
+        int cx = s.x + s.d.sx / 2, cz = s.z + s.d.sz / 2;
+        for (int x = 0; x < s.d.sx; x++) for (int y = 0; y < s.d.sy; y++) for (int z = 0; z < s.d.sz; z++)
+            if (s.d.at(x, y, z) >= 0) s.level.setBlock(new BlockPos(s.x + x, s.y + y, s.z + z), Blocks.AIR.defaultBlockState(), 2);
+        for (ArmyEntity c : s.crew) if (!c.isRemoved()) { c.removeTag("unarmies_stay"); c.addEffect(new net.minecraft.world.effect.MobEffectInstance(net.minecraft.world.effect.MobEffects.SLOW_FALLING, 400, 0)); }
+        s.crew.clear();
+        int k = (s.k + add) % 4;
+        Structures.Data nd = Structures.load(s.kind + "_" + k);
+        Ship n = new Ship(s.kind, s.level, k, cx - nd.sx / 2, s.y, cz - nd.sz / 2, nd, s.owner);
+        n.bomb = s.bomb;
+        SHIPS.set(SHIPS.indexOf(s), n);
+        Structures.place(s.level, s.kind + "_" + k, n.x, n.y, n.z, () -> n.placed = true);
+        return "Turning the ship. Crew was dropped; wait until it is rebuilt before /ship start.";
     }
 }
