@@ -58,6 +58,25 @@ public final class Abilities {
     static boolean noFall(ArmyEntity e) { return ELYTRA.contains(e.key()) || e.getMainHandItem().is(Items.MACE); }
 
     public static void init() {
+        net.fabricmc.fabric.api.entity.event.v1.ServerLivingEntityEvents.AFTER_DEATH.register((victim, source) -> {
+            if (!(victim instanceof net.minecraft.server.level.ServerPlayer dead) || !(source.getEntity() instanceof ArmyEntity hunter)) return;
+            java.util.UUID o = hunter.ownerId();
+            if (o == null || !dead.getUUID().equals(BOUNTY.get(o)) || !(dead.level() instanceof ServerLevel lv)) return;
+            double x = dead.getX(), y = dead.getY(), z = dead.getZ();
+            BOUNTY.remove(o);
+            Cannons.later(lv, 3, () -> {
+                var owner = lv.getServer().getPlayerList().getPlayer(o);
+                int n = 0;
+                for (var it : lv.getEntitiesOfClass(net.minecraft.world.entity.item.ItemEntity.class, new net.minecraft.world.phys.AABB(x - 6, y - 4, z - 6, x + 6, y + 4, z + 6))) {
+                    var stack = it.getItem().copy();
+                    if (owner == null) break;
+                    n += stack.getCount();
+                    it.discard();
+                    if (!owner.getInventory().add(stack) && !stack.isEmpty()) owner.drop(stack, false);
+                }
+                if (owner != null) owner.sendSystemMessage(net.minecraft.network.chat.Component.literal("Your bounty hunters hand over the target's gear: " + n + " items."));
+            });
+        });
         net.fabricmc.fabric.api.entity.event.v1.ServerLivingEntityEvents.ALLOW_DAMAGE.register((victim, source, amount) ->
                 !(victim instanceof ArmyEntity a && noFall(a) && source.is(net.minecraft.tags.DamageTypeTags.IS_FALL)));
     }

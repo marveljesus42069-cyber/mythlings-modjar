@@ -80,8 +80,19 @@ public class ArmyEntity extends PathfinderMob {
     public boolean isOwnedBy(Player p) { UUID o = ownerId(); return o != null && o.equals(p.getUUID()); }
     public boolean isStaying() { return entityTags().contains(STAY_TAG); }
 
+    boolean othersNear;
+
+    /** Null and Soulkeepers leave each other alone while anyone else (monsters or other armies) is still around; about 1 in 10 ignore the truce. */
+    boolean truceWith(LivingEntity t) {
+        if (!(t instanceof ArmyEntity a) || !othersNear) return false;
+        String x = legion(), y = a.legion();
+        boolean pair = (x.equals("null") && y.equals("soul")) || (x.equals("soul") && y.equals("null"));
+        return pair && Math.floorMod(getUUID().hashCode(), 10) != 0;
+    }
+
     @Override
     public boolean canAttack(LivingEntity target) {
+        if (truceWith(target)) return false;
         UUID o = ownerId();
         if (o != null) {
             if (target.getUUID().equals(o)) return false;
@@ -130,10 +141,16 @@ public class ArmyEntity extends PathfinderMob {
     public void tick() {
         super.tick();
         if (!level().isClientSide()) Abilities.tick(this);
+        if (!level().isClientSide() && tickCount % 20 == 3 && (legion().equals("null") || legion().equals("soul"))) {
+            othersNear = !level().getEntitiesOfClass(LivingEntity.class, getBoundingBox().inflate(64.0),
+                    x -> x != this && x.isAlive() && !(x instanceof Player) && (x instanceof Monster || (x instanceof ArmyEntity a && !a.legion().equals("null") && !a.legion().equals("soul")))).isEmpty();
+            if (!othersNear && getTarget() instanceof ArmyEntity) { /* only the two factions left: the truce is over */ }
+            else if (othersNear && truceWith(getTarget())) setTarget(null);
+        }
         if (!level().isClientSide() && tickCount % 40 == 0 && getTarget() == null && ownerId() != null) {
             // rival armies: soldiers of different players and different legions fight each other (a simple stand-in for the original's wars)
             for (ArmyEntity a : level().getEntitiesOfClass(ArmyEntity.class, getBoundingBox().inflate(20.0),
-                    x -> x != this && x.isAlive() && x.ownerId() != null && !x.ownerId().equals(ownerId()) && (Abilities.atWar(x.ownerId(), ownerId()) || !Abilities.allied(x.ownerId(), ownerId())) && (Abilities.atWar(x.ownerId(), ownerId()) || !x.legion().equals(legion())))) {
+                    x -> x != this && x.isAlive() && x.ownerId() != null && !x.ownerId().equals(ownerId()) && (Abilities.atWar(x.ownerId(), ownerId()) || !Abilities.allied(x.ownerId(), ownerId())) && (Abilities.atWar(x.ownerId(), ownerId()) || !x.legion().equals(legion())) && !truceWith(x))) {
                 setTarget(a);
                 break;
             }
