@@ -102,7 +102,7 @@ public final class Abilities {
         public RangedGoal(ArmyEntity mob) { this.mob = mob; setFlags(EnumSet.of(Flag.MOVE, Flag.LOOK)); }
         @Override public boolean canUse() {
             LivingEntity t = mob.getTarget();
-            return t != null && t.isAlive() && hasBow(mob);
+            return t != null && t.isAlive() && (hasBow(mob) || mob.isPassenger());
         }
         @Override public boolean canContinueToUse() { return canUse(); }
         @Override public void tick() {
