@@ -23,3 +23,5 @@ java {
     targetCompatibility = JavaVersion.VERSION_25
     withSourcesJar()
 }
+
+tasks.matching { it.name == 'runServer' }.configureEach { standardInput = System.in }
