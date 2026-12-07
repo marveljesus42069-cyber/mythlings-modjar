@@ -330,5 +330,6 @@
  "item.unstableunits.ship_blimp": "Cindercrest Blimp",
  "item.unstableunits.ship_bomber": "Mafia Bomber",
  "item.unstableunits.ship_skull": "Null Moving Skull",
- "item.unstableunits.ship_tank": "Director Tank"
+ "item.unstableunits.ship_tank": "Director Tank",
+ "item.unstableunits.command_baton": "Command Baton"
 }

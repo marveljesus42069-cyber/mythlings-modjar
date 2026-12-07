@@ -103,6 +103,8 @@ public class ArmyEntity extends PathfinderMob {
     @Override
     public boolean canAttack(LivingEntity target) {
         if (truceWith(target)) return false;
+        if (Control.isFocus(this, target) && !(target instanceof ArmyEntity a0 && ownerId() != null && ownerId().equals(a0.ownerId()))) return true;
+        if (entityTags().contains(Control.PASSIVE) && getTarget() != target && getLastHurtByMob() != target) return false;
         UUID o = ownerId();
         if (o != null) {
             if (target.getUUID().equals(o)) return false;

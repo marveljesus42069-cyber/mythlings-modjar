@@ -51,6 +51,8 @@ public class ArmiesMod implements ModInitializer {
             FabricDefaultAttributeRegistry.register(type, ArmyEntity.attributes(d));
         }
         ArmyItems.register();
+        Control.register();
+        Control.init();
         Cannons.init(); Abilities.init();
         Rods.init();
         Structures.init();
