@@ -4,7 +4,6 @@ on:
   push:
     paths:
       - "mythlings-26.2-fabric-rebuild.zip"
-      - ".github/workflows/build-rel38.yml"
   workflow_dispatch:
 
 permissions:
