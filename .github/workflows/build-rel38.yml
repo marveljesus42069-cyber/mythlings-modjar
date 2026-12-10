@@ -1,0 +1,67 @@
+name: Build Mythlings 26.2 Fabric (rel38)
+
+on:
+  push:
+    paths:
+      - "mythlings-26.2-fabric-rebuild.zip"
+      - ".github/workflows/build-rel38.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Extract rel38 project
+        shell: bash
+        run: |
+          test -f mythlings-26.2-fabric-rebuild.zip || {
+            echo "Upload mythlings-26.2-fabric-rebuild.zip to the repository root first."
+            exit 1
+          }
+          mkdir -p build-input
+          unzip -q mythlings-26.2-fabric-rebuild.zip -d build-input
+          test -f build-input/build.gradle || {
+            echo "The ZIP does not contain build.gradle at its root."
+            find build-input -maxdepth 3 -type f | head -80
+            exit 1
+          }
+
+      - name: Set up Java 25
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "25"
+
+      - name: Set up Gradle
+        uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: "9.9.3"
+
+      - name: Build the mod
+        working-directory: build-input
+        run: gradle --no-daemon clean build -x test
+
+      - name: Verify the output JAR
+        shell: bash
+        run: |
+          jarfile="$(find build-input/build/libs -maxdepth 1 -type f -name '*.jar' ! -name '*-sources.jar' -print -quit)"
+          test -n "$jarfile" || { echo "No installable JAR was produced."; exit 1; }
+          jar tf "$jarfile" | grep -Fx 'dev/mythlings/Mythlings.class'
+          jar tf "$jarfile" | grep -Fx 'dev/mythlings/MythlingsClient.class'
+          echo "Verified installable JAR: $jarfile"
+
+      - name: Upload installable JAR
+        uses: actions/upload-artifact@v4
+        with:
+          name: mythlings-rel38-minecraft-26.2-fabric
+          path: |
+            build-input/build/libs/*.jar
+            !build-input/build/libs/*-sources.jar
+          if-no-files-found: error
+          retention-days: 14
