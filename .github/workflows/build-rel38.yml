@@ -3,7 +3,8 @@ name: Build Mythlings 26.2 Fabric (rel38)
 on:
   push:
     paths:
-      - "mythlings-26.2-fabric-rebuild.zip"
+      - "mythlings-26.2-fabric-rebuild*.zip"
+      - ".github/workflows/build-rel38.yml"
   workflow_dispatch:
 
 permissions:
@@ -16,15 +17,16 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Extract rel38 project
+      - name: Find and extract rel38 project
         shell: bash
         run: |
-          test -f mythlings-26.2-fabric-rebuild.zip || {
-            echo "Upload mythlings-26.2-fabric-rebuild.zip to the repository root first."
+          zipfile="$(find . -maxdepth 1 -type f -name 'mythlings-26.2-fabric-rebuild*.zip' -print -quit)"
+          test -n "$zipfile" || {
+            echo "Upload mythlings-26.2-fabric-rebuild*.zip to the repository root first."
             exit 1
           }
           mkdir -p build-input
-          unzip -q mythlings-26.2-fabric-rebuild.zip -d build-input
+          unzip -q "$zipfile" -d build-input
           test -f build-input/build.gradle || {
             echo "The ZIP does not contain build.gradle at its root."
             find build-input -maxdepth 3 -type f | head -80
