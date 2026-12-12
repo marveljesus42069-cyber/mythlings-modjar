@@ -353,14 +353,14 @@ public final class Profile {
 
     public static final class Ui {
         public Glyphs glyphs = Glyphs.AUTO;
-        public GuideMode guide = GuideMode.ACTIVITY;
+        public GuideMode guide = GuideMode.OFF;
         public List<String> guideActions = new ArrayList<>(List.of("JUMP", "SNEAK", "INVENTORY", "ATTACK", "USE"));
         public boolean guideTop = false, animate = true, navAccel = true, slotNav = true, toast = true, diagHud = false;
         public int guideFadeMs = 5500, navDelay = 350, navRepeat = 90;
         public float navDead = 0.6f, scroll = 1f;
         public void sanitize() {
             if (glyphs == null) glyphs = Glyphs.AUTO;
-            if (guide == null) guide = GuideMode.ACTIVITY;
+            if (guide == null) guide = GuideMode.OFF;
             if (guideActions == null) guideActions = new ArrayList<>();
             guideActions.removeIf(s -> s == null || !isAction(s));
             guideFadeMs = Util.clamp(guideFadeMs, 1000, 30000);
