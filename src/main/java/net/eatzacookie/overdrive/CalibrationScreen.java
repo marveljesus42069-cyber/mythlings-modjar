@@ -195,5 +195,5 @@ public class CalibrationScreen extends Screen {
         Hud.stickDial(g, cx + 60, cy, 36, b, r[0], r[1], r[0], r[1]);
     }
 
-    @Override public void onClose() { minecraft.setScreen(parent); }
+    @Override public void onClose() { minecraft.gui.setScreen(parent); }
 }

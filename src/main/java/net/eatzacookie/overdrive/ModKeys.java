@@ -67,7 +67,7 @@ public final class ModKeys {
             st.setHeldBefore(held);
             boolean want;
             switch (mk.mode) {
-                case TAP -> { if (edge) { KeyMapping.click(km.getKey()); st.pulseEnd = now + 90; } want = now < st.pulseEnd; }
+                case TAP -> { if (edge) { KeyMapping.click(Util.keyOf(km)); st.pulseEnd = now + 90; } want = now < st.pulseEnd; }
                 case TOGGLE -> { if (edge) st.on = !st.on; want = inGame && st.on; }
                 default -> want = held;
             }
@@ -83,7 +83,7 @@ public final class ModKeys {
     private static void apply(State st, boolean want, boolean clickOnPress) {
         if (want == st.down) return;
         st.down = want;
-        if (want && clickOnPress) KeyMapping.click(st.km.getKey());  // mods that use consumeClick() need the click as well
+        if (want && clickOnPress) KeyMapping.click(Util.keyOf(st.km));  // mods that use consumeClick() need the click as well
         st.km.setDown(want);
     }
 

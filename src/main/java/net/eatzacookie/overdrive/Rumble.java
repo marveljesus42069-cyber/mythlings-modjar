@@ -75,7 +75,7 @@ public final class Rumble {
             }
             lastHealth = hp;
 
-            boolean inGame = mc.screen == null;
+            boolean inGame = mc.gui.screen() == null;
             if (inGame && mc.gameMode != null && mc.gameMode.isDestroying()) fire(Events.Haptic.MINING, 1f, 1f);
             boolean sw = p.swinging;
             if (inGame && sw && !wasSwing) fire(Events.Haptic.MELEE, 1f, 1f);

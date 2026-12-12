@@ -41,7 +41,7 @@ public final class Hud {
             g.fill(x, 8, x + w, 26, argb(0.8f * a, PANEL)); g.fill(x, 26, x + w, 27, argb(a, ACCENT));
             g.text(mc.font, toast, x + 8, 13, argb(a, TEXT), false);
         }
-        if (!Pad.connected || mc.screen != null) { guideWasVisible = false; return; }
+        if (!Pad.connected || mc.gui.screen() != null) { guideWasVisible = false; return; }
         Profile p = Config.p();
         if (Handler.radialOpen) radial(g, mc, g.guiWidth() / 2, g.guiHeight() / 2, p.radial, Handler.radialHover);
         guide(g, mc, p.ui, now);
@@ -103,7 +103,7 @@ public final class Hud {
             g.fill(x - 1, y - 1, x + 23, y + 23, argb(op, hov ? 0x3B82F6 : (cur ? 0x2A4C8F : PILL)));
             if (mc.player != null) {
                 ItemStack s = mc.player.getInventory().getItem(slot);
-                if (!s.isEmpty()) g.renderItem(s, x + 3, y + 3);
+                if (!s.isEmpty()) g.item(s, x + 3, y + 3);
             } else g.centeredText(mc.font, String.valueOf(slot + 1), x + 11, y + 7, TEXT);
         }
         if (r.names) {

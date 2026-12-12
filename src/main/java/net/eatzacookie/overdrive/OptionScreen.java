@@ -283,5 +283,5 @@ public class OptionScreen extends Screen {
     }
 
     @Override public void removed() { Config.save(); }
-    @Override public void onClose() { editing = null; minecraft.setScreen(parent); }
+    @Override public void onClose() { editing = null; minecraft.gui.setScreen(parent); }
 }

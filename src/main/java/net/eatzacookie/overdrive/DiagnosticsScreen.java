@@ -66,5 +66,5 @@ public class DiagnosticsScreen extends Screen {
     }
 
     private static String yn(boolean b) { return b ? "yes" : "no"; }
-    @Override public void onClose() { minecraft.setScreen(parent); }
+    @Override public void onClose() { minecraft.gui.setScreen(parent); }
 }

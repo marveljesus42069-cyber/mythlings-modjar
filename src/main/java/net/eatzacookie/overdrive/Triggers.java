@@ -48,7 +48,7 @@ public final class Triggers {
         }
 
         Events.Situation atk = null, use = null;
-        if (a.enabled && p != null && mc.screen == null) {
+        if (a.enabled && p != null && mc.gui.screen() == null) {
             ItemStack held = p.getMainHandItem();
             Kind k = kind(held);
             if (k == Kind.BOW) use = Events.Situation.BOW;

@@ -34,7 +34,7 @@ public final class MenuNav {
     }
 
     public static void frame(Minecraft mc, long now, float dt) {
-        Screen s = mc.screen;
+        Screen s = mc.gui.screen();
         if (s == null || (s instanceof BindScreen b && b.isListening()) || (s instanceof ModKeysScreen m && m.isListening()) || s instanceof CalibrationScreen) { sync(); return; }
         Profile.Ui ui = Config.p().ui;
         float[] st = Pad.calibrated(true);

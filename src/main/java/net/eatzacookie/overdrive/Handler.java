@@ -56,7 +56,7 @@ public final class Handler {
         boolean fresh = Pad.serial != lastSerial;
         lastSerial = Pad.serial;
 
-        boolean inGame = mc.player != null && mc.screen == null;
+        boolean inGame = mc.player != null && mc.gui.screen() == null;
         Config.layoutNow = resolveLayout(mc, p);
 
         if (fresh) {
@@ -87,12 +87,12 @@ public final class Handler {
             ModKeys.frame(mc, p, chords, inGame, now);
             if (inGame && edge(Action.SENS_UP)) nudgeMaster(p, 1.1f);
             if (inGame && edge(Action.SENS_DOWN)) nudgeMaster(p, 1f / 1.1f);
-            if (edge(Action.SETTINGS) && mc.screen == null) mc.setScreen(new SettingsScreen(null));
+            if (edge(Action.SETTINGS) && mc.gui.screen() == null) mc.gui.setScreen(new SettingsScreen(null));
             if (edge(Action.PROFILE_NEXT)) Config.cycleProfile(1);
             if (edge(Action.PROFILE_PREV)) Config.cycleProfile(-1);
             if (edge(Action.LAYOUT_CYCLE)) cycleLayoutMode(p);
 
-            if (!inGame && mc.screen != null && d.menuNav) MenuNav.frame(mc, now, dt);
+            if (!inGame && mc.gui.screen() != null && d.menuNav) MenuNav.frame(mc, now, dt);
             else MenuNav.idle();
 
             // ---- movement + held actions (only touched on change so the keyboard keeps working)
@@ -126,7 +126,7 @@ public final class Handler {
                 if (edge(Action.PERSPECTIVE)) tap(o.keyTogglePerspective);
                 if (edge(Action.CHAT)) tap(o.keyChat);
                 if (edge(Action.SCREENSHOT)) tap(o.keyScreenshot);
-                if (edge(Action.HUD_TOGGLE)) o.hideGui = !o.hideGui;
+                if (edge(Action.HUD_TOGGLE)) Util.toggleHud(mc);
                 if (edge(Action.PAUSE)) mc.pauseGame(false);
                 if (edge(Action.HOTBAR_PREV)) cycle(mc, -1);
                 if (edge(Action.HOTBAR_NEXT)) cycle(mc, 1);
@@ -150,7 +150,7 @@ public final class Handler {
         int slot = mc.player.getInventory().getSelectedSlot();
         boolean switched = lastSlot >= 0 && slot != lastSlot;
         lastSlot = slot;
-        if (!Config.d.enabled || !Pad.connected || mc.screen != null || rcdFailed || !eff(Action.USE)) return;
+        if (!Config.d.enabled || !Pad.connected || mc.gui.screen() != null || rcdFailed || !eff(Action.USE)) return;
         // The key itself stays down through a switch, but vanilla cancels the item being used and waits out its delay.
         // Dropping the delay to 0 makes the newly selected item start straight away while Use is still held.
         if (p.keepHold && switched) limitUseDelay(mc, 0);
@@ -179,7 +179,7 @@ public final class Handler {
             case COMBAT: return l.combat;
             case BUILD: return l.build;
             case AUTO: {
-                if (mc.player == null || mc.screen != null) return l.base;
+                if (mc.player == null || mc.gui.screen() != null) return l.base;
                 ItemStack s = mc.player.getMainHandItem();
                 Triggers.Kind k = Triggers.kind(s);
                 if (k == Triggers.Kind.BOW || k == Triggers.Kind.CROSSBOW || k == Triggers.Kind.MELEE) return l.combat;
@@ -252,7 +252,7 @@ public final class Handler {
         ModKeys.releaseAll();
         for (var e : keyState.entrySet()) if (e.getValue()) { KeyMapping k = keyObj.get(e.getKey()); if (k != null) k.setDown(false); e.setValue(false); }
     }
-    private static void tap(KeyMapping k) { KeyMapping.click(k.getKey()); }
+    private static void tap(KeyMapping k) { KeyMapping.click(Util.keyOf(k)); }
     private static void cycle(Minecraft mc, int dir) {
         var inv = mc.player.getInventory();
         inv.setSelectedSlot(Math.floorMod(inv.getSelectedSlot() + dir, 9));

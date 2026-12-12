@@ -25,7 +25,7 @@ public final class Pages {
     private static Minecraft mc() { return Minecraft.getInstance(); }
 
     /** Opens a child page whose "parent" is the screen currently showing. */
-    static void open(Function<Screen, Screen> make) { Minecraft m = mc(); m.setScreen(make.apply(m.screen)); }
+    static void open(Function<Screen, Screen> make) { Minecraft m = mc(); m.gui.setScreen(make.apply(m.gui.screen())); }
 
     // ------------------------------------------------------------------ hub
     static List<Opt> hub() {
