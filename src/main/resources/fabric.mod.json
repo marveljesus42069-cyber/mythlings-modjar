@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "overdrive",
+  "version": "${version}",
+  "name": "Overdrive",
+  "description": "Deeply customizable controller support: sensitivity curves, dead zones, calibration, adaptive triggers, vibration, layouts and profiles.",
+  "authors": ["eatzacookie"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": { "client": ["net.eatzacookie.overdrive.Overdrive"] },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
