@@ -1,7 +1,7 @@
 package net.eatzacookie.overdrive;
 
 import net.minecraft.client.gui.Font;
-import net.minecraft.client.gui.GuiGraphics;
+import net.minecraft.client.gui.GuiGraphicsExtractor;
 
 /**
  * Button icons drawn from rectangles, so there are no texture files to ship.
@@ -46,24 +46,24 @@ public final class Icons {
     }
 
     /** Draws the icon with its top-left at (x, y); height is 9. Returns the width drawn. */
-    public static int draw(GuiGraphics g, Font f, Profile.Bind b, int x, int y, Profile.Glyphs style, Glyph.Family detected, float alpha) {
-        if (b == null || b.in < 0) { g.drawString(f, "None", x, y + 1, Hud.argb(alpha, Hud.TEXT), false); return f.width("None"); }
+    public static int draw(GuiGraphicsExtractor g, Font f, Profile.Bind b, int x, int y, Profile.Glyphs style, Glyph.Family detected, float alpha) {
+        if (b == null || b.in < 0) { g.text(f, "None", x, y + 1, Hud.argb(alpha, Hud.TEXT), false); return f.width("None"); }
         int x0 = x;
         if (b.mod >= 0) {
             x += draw1(g, f, b.mod, x, y, style, detected, alpha);
-            g.drawString(f, "+", x + 2, y + 1, Hud.argb(alpha, Hud.TEXT), false);
+            g.text(f, "+", x + 2, y + 1, Hud.argb(alpha, Hud.TEXT), false);
             x += f.width("+") + 4;
         }
         x += draw1(g, f, b.in, x, y, style, detected, alpha);
         return x - x0;
     }
 
-    private static int draw1(GuiGraphics g, Font f, int c, int x, int y, Profile.Glyphs style, Glyph.Family detected, float a) {
+    private static int draw1(GuiGraphicsExtractor g, Font f, int c, int x, int y, Profile.Glyphs style, Glyph.Family detected, float a) {
         Glyph.Family fam = resolve(style, detected);
         String label = Glyph.name(c, style, detected);
         int w = one(f, c, style, detected);
         int text = Hud.argb(a, 0xE6EEFF), dark = Hud.argb(a, 0x101418);
-        if (fam == Glyph.Family.GENERIC) { g.drawString(f, label, x + 1, y + 1, text, false); return w; }
+        if (fam == Glyph.Family.GENERIC) { g.text(f, label, x + 1, y + 1, text, false); return w; }
         switch (c) {
             case Codes.A, Codes.B, Codes.X, Codes.Y -> {
                 if (fam == Glyph.Family.PLAYSTATION) {
@@ -72,21 +72,21 @@ public final class Icons {
                     bmp(g, x, y, c == Codes.A ? CROSS : c == Codes.B ? CIRCLE : c == Codes.X ? SQUARE : TRIANGLE, Hud.argb(a, col));
                 } else if (fam == Glyph.Family.NINTENDO) {
                     disc(g, x, y, Hud.argb(a, 0x2F3B52));
-                    g.drawString(f, label, x + (9 - f.width(label)) / 2, y + 1, text, false);
+                    g.text(f, label, x + (9 - f.width(label)) / 2, y + 1, text, false);
                 } else {
                     int col = c == Codes.A ? 0x4CAF50 : c == Codes.B ? 0xE5484D : c == Codes.X ? 0x3B82F6 : 0xF5C542;
                     disc(g, x, y, Hud.argb(a, col));
-                    g.drawString(f, label, x + (9 - f.width(label)) / 2, y + 1, dark, false);
+                    g.text(f, label, x + (9 - f.width(label)) / 2, y + 1, dark, false);
                 }
             }
             case Codes.LB, Codes.RB, Codes.LT, Codes.RT -> {
                 g.fill(x, y, x + w, y + 9, Hud.argb(a, c == Codes.LT || c == Codes.RT ? 0x1F3A6B : 0x2A4C8F));
-                g.drawString(f, label, x + (w - f.width(label)) / 2, y + 1, text, false);
+                g.text(f, label, x + (w - f.width(label)) / 2, y + 1, text, false);
             }
             case Codes.L3, Codes.R3 -> {
                 disc(g, x, y, Hud.argb(a, 0x2F3B52));
                 String l = c == Codes.L3 ? "L" : "R";
-                g.drawString(f, l, x + (9 - f.width(l)) / 2, y + 1, text, false);
+                g.text(f, l, x + (9 - f.width(l)) / 2, y + 1, text, false);
             }
             case Codes.D_UP, Codes.D_DOWN, Codes.D_LEFT, Codes.D_RIGHT -> {
                 int base = Hud.argb(a, 0x55637F), hi = Hud.argb(a, 0xE6EEFF);
@@ -108,11 +108,11 @@ public final class Icons {
         return w;
     }
 
-    private static void disc(GuiGraphics g, int x, int y, int color) {
+    private static void disc(GuiGraphicsExtractor g, int x, int y, int color) {
         for (int r = 0; r < 9; r++) { int off = (9 - DISC[r]) / 2; g.fill(x + off, y + r, x + off + DISC[r], y + r + 1, color); }
     }
 
-    private static void bmp(GuiGraphics g, int x, int y, String[] rows, int color) {
+    private static void bmp(GuiGraphicsExtractor g, int x, int y, String[] rows, int color) {
         for (int r = 0; r < rows.length; r++) {
             int run = -1;
             for (int c = 0; c <= 9; c++) {

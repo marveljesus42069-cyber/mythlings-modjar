@@ -1,7 +1,7 @@
 package net.eatzacookie.overdrive;
 
 import net.minecraft.client.Minecraft;
-import net.minecraft.client.gui.GuiGraphics;
+import net.minecraft.client.gui.GuiGraphicsExtractor;
 import net.minecraft.client.gui.screens.Screen;
 
 import java.util.ArrayList;
@@ -154,16 +154,16 @@ public final class Pages {
         return new float[]{in, Curves.apply(s.curveX, in)};
     }
 
-    private static void curvePreview(GuiGraphics g, int[] rc, Profile.Stick st) {
+    private static void curvePreview(GuiGraphicsExtractor g, int[] rc, Profile.Stick st) {
         boolean physLeft = st == p().left;
         float[] live = liveCurve(st, physLeft);
         var f = mc().font;
-        g.drawString(f, "Response curve", rc[0], rc[1], Hud.TEXT, false);
+        g.text(f, "Response curve", rc[0], rc[1], Hud.TEXT, false);
         int size = Math.min(rc[2], 110);
         Hud.curveGraph(g, rc[0], rc[1] + 14, size, size, st.curveX, live[0], live[1]);
-        g.drawString(f, "stick tilt ->", rc[0], rc[1] + 18 + size, Hud.MUTED, false);
-        g.drawString(f, String.format("in %.2f  out %.2f", live[0], live[1]), rc[0], rc[1] + 30 + size, Hud.MUTED, false);
-        if (!Pad.connected) g.drawString(f, "Connect a controller for live preview", rc[0], rc[1] + 44 + size, Hud.MUTED, false);
+        g.text(f, "stick tilt ->", rc[0], rc[1] + 18 + size, Hud.MUTED, false);
+        g.text(f, String.format("in %.2f  out %.2f", live[0], live[1]), rc[0], rc[1] + 30 + size, Hud.MUTED, false);
+        if (!Pad.connected) g.text(f, "Connect a controller for live preview", rc[0], rc[1] + 44 + size, Hud.MUTED, false);
     }
 
     // ------------------------------------------------------------------ curve editor
@@ -200,10 +200,10 @@ public final class Pages {
                         int cx = rc[0] + r + 2 + i * (r * 2 + 8);
                         float[] raw = Pad.calibrated(left), out = Pad.processed(left);
                         Hud.stickDial(g, cx, y, r, s, raw[0], raw[1], out[0], out[1]);
-                        g.drawCenteredString(mc().font, left ? "Left" : "Right", cx, y - r - 11, left != editRight ? Hud.ACCENT : Hud.MUTED);
-                        g.drawCenteredString(mc().font, String.format("%.2f, %.2f", out[0], out[1]), cx, y + r + 4, Hud.MUTED);
+                        g.centeredText(mc().font, left ? "Left" : "Right", cx, y - r - 11, left != editRight ? Hud.ACCENT : Hud.MUTED);
+                        g.centeredText(mc().font, String.format("%.2f, %.2f", out[0], out[1]), cx, y + r + 4, Hud.MUTED);
                     }
-                    if (!Pad.connected) g.drawString(mc().font, "No controller detected", rc[0], y + r + 20, Hud.MUTED, false);
+                    if (!Pad.connected) g.text(mc().font, "No controller detected", rc[0], y + r + 20, Hud.MUTED, false);
                 });
     }
 
@@ -262,11 +262,11 @@ public final class Pages {
                         boolean left = i == 0;
                         Profile.Trig1 t = left ? p().trigIn.left : p().trigIn.right;
                         int y = rc[1] + 16 + i * 40;
-                        g.drawString(f, left ? "Left trigger" : "Right trigger", rc[0], y - 12, left != editRightTrig ? Hud.ACCENT : Hud.MUTED, false);
+                        g.text(f, left ? "Left trigger" : "Right trigger", rc[0], y - 12, left != editRightTrig ? Hud.ACCENT : Hud.MUTED, false);
                         Hud.triggerBar(g, rc[0], y, 150, 10, Pad.trigger(left), t);
-                        g.drawString(f, String.format("%.2f", Pad.trigger(left)), rc[0] + 156, y + 1, Hud.MUTED, false);
+                        g.text(f, String.format("%.2f", Pad.trigger(left)), rc[0] + 156, y + 1, Hud.MUTED, false);
                     }
-                    g.drawString(f, "white line = press, grey line = release", rc[0], rc[1] + 100, Hud.MUTED, false);
+                    g.text(f, "white line = press, grey line = release", rc[0], rc[1] + 100, Hud.MUTED, false);
                 });
     }
 
@@ -455,9 +455,9 @@ public final class Pages {
                     tmp.innerX = p().ui.navDead; tmp.outerX = 1f;
                     float[] c = Pad.calibrated(true);
                     int r = Math.min(46, rc[2] / 2 - 4);
-                    g.drawString(mc().font, "Menu stick threshold", rc[0], rc[1], Hud.TEXT, false);
+                    g.text(mc().font, "Menu stick threshold", rc[0], rc[1], Hud.TEXT, false);
                     Hud.stickDial(g, rc[0] + r + 2, rc[1] + r + 14, r, tmp, c[0], c[1], c[0], c[1]);
-                    g.drawString(mc().font, "Prompt example: " + Pad.label(Codes.A) + " / " + Pad.label(Codes.B) + " / " + Pad.label(Codes.LB) + " / " + Pad.label(Codes.RT), rc[0], rc[1] + 2 * r + 24, Hud.MUTED, false);
+                    g.text(mc().font, "Prompt example: " + Pad.label(Codes.A) + " / " + Pad.label(Codes.B) + " / " + Pad.label(Codes.LB) + " / " + Pad.label(Codes.RT), rc[0], rc[1] + 2 * r + 24, Hud.MUTED, false);
                 });
     }
 

@@ -1,6 +1,6 @@
 package net.eatzacookie.overdrive;
 
-import net.minecraft.client.gui.GuiGraphics;
+import net.minecraft.client.gui.GuiGraphicsExtractor;
 import net.minecraft.client.gui.components.Button;
 import net.minecraft.client.gui.screens.Screen;
 import net.minecraft.network.chat.Component;
@@ -133,20 +133,20 @@ public class CalibrationScreen extends Screen {
     }
 
     @Override
-    public void render(GuiGraphics g, int mx, int my, float dt) {
+    public void extractRenderState(GuiGraphicsExtractor g, int mx, int my, float dt) {
         Pad.refresh();
         step();
         g.fill(0, 0, width, height, 0xF00A0D14);
         int cx = width / 2;
         g.fill(cx - 160, 30, cx + 160, 32, Hud.ACCENT);
-        g.drawCenteredString(font, "Calibration", cx, 12, Hud.TEXT);
-        g.drawCenteredString(font, Pad.connected ? Pad.name() : "No controller detected", cx, 36, Pad.connected ? Hud.MUTED : Hud.WARN);
+        g.centeredText(font, "Calibration", cx, 12, Hud.TEXT);
+        g.centeredText(font, Pad.connected ? Pad.name() : "No controller detected", cx, 36, Pad.connected ? Hud.MUTED : Hud.WARN);
         long t = System.currentTimeMillis() - stageStart;
         switch (stage) {
             case INTRO -> {
-                g.drawCenteredString(font, "Fixes stick drift, finds each stick's true range and the trigger pull range.", cx, 50, Hud.TEXT);
-                g.drawCenteredString(font, "Saved per controller. Drift readings update live while you hold still:", cx, 62, Hud.MUTED);
-                g.drawCenteredString(font, drift(true) + "     " + drift(false), cx, 76, Hud.TEXT);
+                g.centeredText(font, "Fixes stick drift, finds each stick's true range and the trigger pull range.", cx, 50, Hud.TEXT);
+                g.centeredText(font, "Saved per controller. Drift readings update live while you hold still:", cx, 62, Hud.MUTED);
+                g.centeredText(font, drift(true) + "     " + drift(false), cx, 76, Hud.TEXT);
             }
             case A_CENTER -> { head(g, "Step 1: don't touch the controller", cx); bar(g, cx, 80, t / (float) CENTER_MS); }
             case A_RANGE -> {
@@ -161,33 +161,33 @@ public class CalibrationScreen extends Screen {
             case M_RIGHT -> { head(g, "Manual 3/4: roll the RIGHT stick around its full edge, then Next", cx); dials(g, cx, 130); }
             case M_TRIG -> {
                 head(g, "Manual 4/4: pull both triggers fully, then Next", cx);
-                g.drawCenteredString(font, String.format("LT max %.2f   RT max %.2f", ltMax, rtMax), cx, 84, Hud.MUTED);
+                g.centeredText(font, String.format("LT max %.2f   RT max %.2f", ltMax, rtMax), cx, 84, Hud.MUTED);
             }
             case RESULTS -> {
                 head(g, "Results", cx);
-                g.drawCenteredString(font, String.format("Left stick: drift %.1f%%   range %.2f", Math.hypot(lcx, lcy) * 100, lMax), cx, 70, Hud.MUTED);
-                g.drawCenteredString(font, String.format("Right stick: drift %.1f%%   range %.2f", Math.hypot(rcx, rcy) * 100, rMax), cx, 82, Hud.MUTED);
-                g.drawCenteredString(font, String.format("Triggers: rest L %.2f R %.2f   max L %.2f R %.2f", ltRest, rtRest, ltMax, rtMax), cx, 94, Hud.MUTED);
-                if (lMax < 0.8f || rMax < 0.8f) g.drawCenteredString(font, "A stick range looks low: Retry and roll the full edge.", cx, 112, Hud.WARN);
-                else g.drawCenteredString(font, "Drift will be subtracted and ranges rescaled to 100%.", cx, 112, Hud.TEXT);
-                if (ltMax < 0.6f || rtMax < 0.6f) g.drawCenteredString(font, "Trigger max not captured; the old value is kept.", cx, 124, Hud.MUTED);
+                g.centeredText(font, String.format("Left stick: drift %.1f%%   range %.2f", Math.hypot(lcx, lcy) * 100, lMax), cx, 70, Hud.MUTED);
+                g.centeredText(font, String.format("Right stick: drift %.1f%%   range %.2f", Math.hypot(rcx, rcy) * 100, rMax), cx, 82, Hud.MUTED);
+                g.centeredText(font, String.format("Triggers: rest L %.2f R %.2f   max L %.2f R %.2f", ltRest, rtRest, ltMax, rtMax), cx, 94, Hud.MUTED);
+                if (lMax < 0.8f || rMax < 0.8f) g.centeredText(font, "A stick range looks low: Retry and roll the full edge.", cx, 112, Hud.WARN);
+                else g.centeredText(font, "Drift will be subtracted and ranges rescaled to 100%.", cx, 112, Hud.TEXT);
+                if (ltMax < 0.6f || rtMax < 0.6f) g.centeredText(font, "Trigger max not captured; the old value is kept.", cx, 124, Hud.MUTED);
             }
             default -> { }
         }
-        super.render(g, mx, my, dt);
+        super.extractRenderState(g, mx, my, dt);
     }
 
     private String drift(boolean left) {
         float d = Pad.driftEstimate(left);
         return (left ? "Left: " : "Right: ") + (d < 0 ? "measuring..." : String.format("%.1f%% off centre", d * 100f));
     }
-    private void head(GuiGraphics g, String s, int cx) { g.drawCenteredString(font, s, cx, 56, Hud.TEXT); }
-    private void bar(GuiGraphics g, int cx, int y, float p) {
+    private void head(GuiGraphicsExtractor g, String s, int cx) { g.centeredText(font, s, cx, 56, Hud.TEXT); }
+    private void bar(GuiGraphicsExtractor g, int cx, int y, float p) {
         p = Util.clamp01(p);
         g.fill(cx - 100, y, cx + 100, y + 6, 0xFF16213A);
         g.fill(cx - 100, y, cx - 100 + Math.round(200 * p), y + 6, Hud.ACCENT);
     }
-    private void dials(GuiGraphics g, int cx, int cy) {
+    private void dials(GuiGraphicsExtractor g, int cx, int cy) {
         float[] l = Pad.rawStick(true), r = Pad.rawStick(false);
         Profile.Stick a = new Profile.Stick(), b = new Profile.Stick();
         a.innerX = 0f; a.outerX = Util.clamp(lMax, 0.3f, 1f); b.innerX = 0f; b.outerX = Util.clamp(rMax, 0.3f, 1f);

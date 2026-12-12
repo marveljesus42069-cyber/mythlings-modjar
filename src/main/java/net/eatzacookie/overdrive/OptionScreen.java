@@ -1,7 +1,7 @@
 package net.eatzacookie.overdrive;
 
 import net.minecraft.client.gui.Font;
-import net.minecraft.client.gui.GuiGraphics;
+import net.minecraft.client.gui.GuiGraphicsExtractor;
 import net.minecraft.client.gui.components.AbstractSliderButton;
 import net.minecraft.client.gui.components.AbstractWidget;
 import net.minecraft.client.gui.components.Button;
@@ -27,15 +27,15 @@ public class OptionScreen extends Screen {
     // ------------------------------------------------------------------ rows
     public abstract static class Opt {
         protected AbstractWidget make(OptionScreen host, int x, int y, int w) { return null; }
-        protected void draw(GuiGraphics g, Font f, int x, int y, int w) { }
+        protected void draw(GuiGraphicsExtractor g, Font f, int x, int y, int w) { }
         protected int height() { return 24; }
     }
 
     public static Opt section(String text) {
         return new Opt() {
             @Override protected int height() { return 18; }
-            @Override protected void draw(GuiGraphics g, Font f, int x, int y, int w) {
-                g.drawString(f, T.tr(text), x, y + 8, Hud.ACCENT, false);
+            @Override protected void draw(GuiGraphicsExtractor g, Font f, int x, int y, int w) {
+                g.text(f, T.tr(text), x, y + 8, Hud.ACCENT, false);
                 g.fill(x, y + 6, x + w, y + 7, 0x553B82F6);
             }
         };
@@ -43,13 +43,13 @@ public class OptionScreen extends Screen {
     public static Opt note(String text, int color) {
         return new Opt() {
             @Override protected int height() { return 12; }
-            @Override protected void draw(GuiGraphics g, Font f, int x, int y, int w) { g.drawString(f, T.tr(text), x, y + 2, color, false); }
+            @Override protected void draw(GuiGraphicsExtractor g, Font f, int x, int y, int w) { g.text(f, T.tr(text), x, y + 2, color, false); }
         };
     }
     public static Opt note(Supplier<String> text, int color) {
         return new Opt() {
             @Override protected int height() { return 12; }
-            @Override protected void draw(GuiGraphics g, Font f, int x, int y, int w) { g.drawString(f, text.get(), x, y + 2, color, false); }
+            @Override protected void draw(GuiGraphicsExtractor g, Font f, int x, int y, int w) { g.text(f, text.get(), x, y + 2, color, false); }
         };
     }
     /** Splits a long message into several note rows. */
@@ -167,7 +167,7 @@ public class OptionScreen extends Screen {
     private final Screen parent;
     private final Supplier<List<Opt>> source;
     private final String subtitle;
-    protected BiConsumer<GuiGraphics, int[]> preview;
+    protected BiConsumer<GuiGraphicsExtractor, int[]> preview;
     protected Supplier<String> status = () -> "";
     private List<Opt> rows = new ArrayList<>();
     private final List<AbstractWidget> ws = new ArrayList<>();
@@ -183,7 +183,7 @@ public class OptionScreen extends Screen {
     /** Subclasses with their own state override this instead of passing a supplier. */
     protected List<Opt> buildRows() { return source.get(); }
     public Font fontRef() { return font; }
-    public OptionScreen withPreview(BiConsumer<GuiGraphics, int[]> p) { this.preview = p; return this; }
+    public OptionScreen withPreview(BiConsumer<GuiGraphicsExtractor, int[]> p) { this.preview = p; return this; }
     public OptionScreen withStatus(Supplier<String> s) { this.status = s; return this; }
 
     @Override
@@ -251,7 +251,7 @@ public class OptionScreen extends Screen {
     }
 
     @Override
-    public void render(GuiGraphics g, int mx, int my, float dt) {
+    public void extractRenderState(GuiGraphicsExtractor g, int mx, int my, float dt) {
         Pad.refresh();
         followFocus();
         g.fill(0, 0, width, height, 0xF00A0D14);
@@ -263,17 +263,17 @@ public class OptionScreen extends Screen {
             g.disableScissor();
         }
         g.enableScissor(0, viewTop, width, viewBottom);
-        super.render(g, mx, my, dt);
+        super.extractRenderState(g, mx, my, dt);
         g.disableScissor();
         // header + footer drawn last so they cover anything scrolled underneath
         g.fill(0, 0, width, viewTop - 1, 0xF00A0D14);
         g.fill(0, viewBottom, width, height, 0xF00A0D14);
         g.fill(width / 2 - 170, 30, width / 2 + 170, 32, Hud.ACCENT);
-        g.drawCenteredString(font, title.getString(), width / 2, 12, Hud.TEXT);
-        g.drawCenteredString(font, subtitle, width / 2, 36, Hud.MUTED);
+        g.centeredText(font, title.getString(), width / 2, 12, Hud.TEXT);
+        g.centeredText(font, subtitle, width / 2, 36, Hud.MUTED);
         String st = status.get();
-        if (!st.isEmpty()) g.drawCenteredString(font, st, width / 2, 46, Hud.ACCENT);
-        done.render(g, mx, my, dt);
+        if (!st.isEmpty()) g.centeredText(font, st, width / 2, 46, Hud.ACCENT);
+        done.extractRenderState(g, mx, my, dt);
         int viewH = viewBottom - viewTop;
         if (contentH > viewH) {
             int bh = Math.max(12, viewH * viewH / contentH), by = viewTop + (viewH - bh) * scroll / Math.max(1, contentH - viewH);

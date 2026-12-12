@@ -2,7 +2,7 @@ package net.eatzacookie.overdrive;
 
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.Font;
-import net.minecraft.client.gui.GuiGraphics;
+import net.minecraft.client.gui.GuiGraphicsExtractor;
 import net.minecraft.world.item.ItemStack;
 
 /** In-game overlays (button guide, radial hotbar, toasts, diagnostics) and the preview widgets used by the settings screens. */
@@ -30,7 +30,7 @@ public final class Hud {
         return (r << 16) | (g << 8) | bl;
     }
 
-    public static void render(GuiGraphics g) {
+    public static void render(GuiGraphicsExtractor g) {
         Minecraft mc = Minecraft.getInstance();
         if (!Config.d.enabled || mc.player == null) return;
         long now = System.currentTimeMillis();
@@ -39,7 +39,7 @@ public final class Hud {
             float a = now - toastAt > 1700 ? 1f - (now - toastAt - 1700) / 500f : 1f;
             int w = mc.font.width(toast) + 16, x = (g.guiWidth() - w) / 2;
             g.fill(x, 8, x + w, 26, argb(0.8f * a, PANEL)); g.fill(x, 26, x + w, 27, argb(a, ACCENT));
-            g.drawString(mc.font, toast, x + 8, 13, argb(a, TEXT), false);
+            g.text(mc.font, toast, x + 8, 13, argb(a, TEXT), false);
         }
         if (!Pad.connected || mc.screen != null) { guideWasVisible = false; return; }
         Profile p = Config.p();
@@ -49,7 +49,7 @@ public final class Hud {
     }
 
     // ------------------------------------------------------------------ button guide
-    private static void guide(GuiGraphics g, Minecraft mc, Profile.Ui ui, long now) {
+    private static void guide(GuiGraphicsExtractor g, Minecraft mc, Profile.Ui ui, long now) {
         if (ui.guide == Profile.GuideMode.OFF || ui.guideActions.isEmpty()) return;
         long idle = now - Handler.lastActivityMs;
         float a = 1f;
@@ -75,7 +75,7 @@ public final class Hud {
 
     private static int pillWidth(Font f, Action a) { return 3 + Icons.width(f, Config.bind(a), Config.p().ui.glyphs, Pad.family()) + 8 + 5 + f.width(T.tr(a.label)) + 8; }
 
-    private static int pill(GuiGraphics g, Font f, Action a, int x, int y, float alpha, boolean animate) {
+    private static int pill(GuiGraphicsExtractor g, Font f, Action a, int x, int y, float alpha, boolean animate) {
         Profile.Bind bd = Config.bind(a);
         var st = Config.p().ui.glyphs;
         var fam = Pad.family();
@@ -84,13 +84,13 @@ public final class Hud {
         g.fill(x, y, x + w, y + 16, argb(0.8f * alpha, PANEL));
         g.fill(x + 3, y + 2, x + 3 + kw, y + 14, argb(alpha, mix(0x3B82F6, 0xBFD8FF, lit)));
         Icons.draw(g, f, bd, x + 7, y + 4, st, fam, alpha);
-        g.drawString(f, T.tr(a.label), x + 3 + kw + 5, y + 4, argb(alpha, 0xE6EEFF), false);
+        g.text(f, T.tr(a.label), x + 3 + kw + 5, y + 4, argb(alpha, 0xE6EEFF), false);
         return w;
     }
 
     // ------------------------------------------------------------------ radial hotbar
     /** Draws the radial menu. hover is a hotbar slot index or -1. Used in-game and as the settings preview. */
-    public static void radial(GuiGraphics g, Minecraft mc, int cx, int cy, Profile.Radial r, int hover) {
+    public static void radial(GuiGraphicsExtractor g, Minecraft mc, int cx, int cy, Profile.Radial r, int hover) {
         int rad = r.size, pad = 26;
         float op = r.opacity;
         g.fill(cx - rad - pad, cy - rad - pad, cx + rad + pad, cy + rad + pad, argb(0.8f * op, PANEL));
@@ -104,7 +104,7 @@ public final class Hud {
             if (mc.player != null) {
                 ItemStack s = mc.player.getInventory().getItem(slot);
                 if (!s.isEmpty()) g.renderItem(s, x + 3, y + 3);
-            } else g.drawCenteredString(mc.font, String.valueOf(slot + 1), x + 11, y + 7, TEXT);
+            } else g.centeredText(mc.font, String.valueOf(slot + 1), x + 11, y + 7, TEXT);
         }
         if (r.names) {
             String name = "Flick right stick";
@@ -112,7 +112,7 @@ public final class Hud {
                 name = mc.player != null ? mc.player.getInventory().getItem(hover).getHoverName().getString() : "Slot " + (hover + 1);
                 if (name.isEmpty()) name = "Empty";
             }
-            g.drawCenteredString(mc.font, name, cx, cy - 4, TEXT);
+            g.centeredText(mc.font, name, cx, cy - 4, TEXT);
         }
     }
 
@@ -121,7 +121,7 @@ public final class Hud {
      * Stick tester: the dead zone shape (red inner, blue outer), the calibrated raw position (grey) and the processed output (blue).
      * Positions are in -1..1.
      */
-    public static void stickDial(GuiGraphics g, int cx, int cy, int r, Profile.Stick s, float rx, float ry, float px, float py) {
+    public static void stickDial(GuiGraphicsExtractor g, int cx, int cy, int r, Profile.Stick s, float rx, float ry, float px, float py) {
         g.fill(cx - r, cy - r, cx + r, cy + r, 0xFF0D1422);
         float iy = s.inY(), oy = s.outY();
         if (s.shape == Profile.Shape.SQUARE) {
@@ -137,15 +137,15 @@ public final class Hud {
         marker(g, cx + Math.round(rx * r), cy + Math.round(ry * r), 2, MUTED);
         marker(g, cx + Math.round(px * r), cy + Math.round(py * r), 3, ACCENT);
     }
-    private static void dot(GuiGraphics g, int x, int y, int c) { g.fill(x, y, x + 1, y + 1, c); }
-    private static void marker(GuiGraphics g, int x, int y, int h, int c) { g.fill(x - h, y - h, x + h, y + h, c); }
-    private static void box(GuiGraphics g, int cx, int cy, int hx, int hy, int c) {
+    private static void dot(GuiGraphicsExtractor g, int x, int y, int c) { g.fill(x, y, x + 1, y + 1, c); }
+    private static void marker(GuiGraphicsExtractor g, int x, int y, int h, int c) { g.fill(x - h, y - h, x + h, y + h, c); }
+    private static void box(GuiGraphicsExtractor g, int cx, int cy, int hx, int hy, int c) {
         g.fill(cx - hx, cy - hy, cx + hx + 1, cy - hy + 1, c); g.fill(cx - hx, cy + hy, cx + hx + 1, cy + hy + 1, c);
         g.fill(cx - hx, cy - hy, cx - hx + 1, cy + hy + 1, c); g.fill(cx + hx, cy - hy, cx + hx + 1, cy + hy + 1, c);
     }
 
     /** Response curve plot: input magnitude (x) against output (y), with a live marker at the current stick deflection. */
-    public static void curveGraph(GuiGraphics g, int x, int y, int w, int h, Profile.Curve c, float liveIn, float liveOut) {
+    public static void curveGraph(GuiGraphicsExtractor g, int x, int y, int w, int h, Profile.Curve c, float liveIn, float liveOut) {
         g.fill(x, y, x + w, y + h, 0xFF0D1422);
         box(g, x + w / 2, y + h / 2, w / 2, h / 2, 0xFF2A4C8F);
         for (int i = 0; i <= w; i++) {
@@ -156,14 +156,14 @@ public final class Hud {
     }
 
     /** Trigger bar with press (accent) and release (muted) thresholds. */
-    public static void triggerBar(GuiGraphics g, int x, int y, int w, int h, float value, Profile.Trig1 t) {
+    public static void triggerBar(GuiGraphicsExtractor g, int x, int y, int w, int h, float value, Profile.Trig1 t) {
         g.fill(x, y, x + w, y + h, 0xFF0D1422);
         g.fill(x, y, x + Math.round(value * w), y + h, value >= t.press ? ACCENT : 0xFF2A4C8F);
         g.fill(x + Math.round(t.press * w), y - 2, x + Math.round(t.press * w) + 1, y + h + 2, TEXT);
         g.fill(x + Math.round(t.release * w), y - 2, x + Math.round(t.release * w) + 1, y + h + 2, MUTED);
     }
 
-    private static void diagHud(GuiGraphics g, Minecraft mc) {
+    private static void diagHud(GuiGraphicsExtractor g, Minecraft mc) {
         float[] l = Pad.processed(true), r = Pad.processed(false);
         int y = 4;
         String[] lines = {
@@ -171,6 +171,6 @@ public final class Hud {
                 String.format("L %.2f %.2f   R %.2f %.2f   LT %.2f RT %.2f", l[0], l[1], r[0], r[1], Pad.trigger(true), Pad.trigger(false)),
                 String.format("polls/s %d   handler %.0f us", Pad.pollsPerSec, Handler.frameCostUs)
         };
-        for (String s : lines) { g.drawString(mc.font, s, 4, y, TEXT, true); y += 10; }
+        for (String s : lines) { g.text(mc.font, s, 4, y, TEXT, true); y += 10; }
     }
 }

@@ -4,7 +4,7 @@ import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.screens.Screen;
 import net.minecraft.client.gui.screens.inventory.AbstractContainerScreen;
 import net.minecraft.client.input.KeyEvent;
-import net.minecraft.world.inventory.ClickType;
+import net.minecraft.world.inventory.ContainerInput;
 import org.lwjgl.glfw.GLFW;
 
 /**
@@ -65,7 +65,7 @@ public final class MenuNav {
         }
 
         if (pressed(Codes.A)) {
-            if (container != null) SlotNav.click(mc, container, 0, ClickType.PICKUP);
+            if (container != null) SlotNav.click(mc, container, 0, ContainerInput.PICKUP);
             else if (s.getFocused() instanceof OptionScreen.FSlider fs) OptionScreen.editing = OptionScreen.editing == fs ? null : fs;
             else key(s, GLFW.GLFW_KEY_ENTER, 0);
         }
@@ -73,10 +73,10 @@ public final class MenuNav {
             if (slider != null) OptionScreen.editing = null; else key(s, GLFW.GLFW_KEY_ESCAPE, 0);
         }
         if (container != null) {
-            if (pressed(Codes.X)) SlotNav.click(mc, container, 1, ClickType.PICKUP);
-            if (pressed(Codes.Y)) SlotNav.click(mc, container, 0, ClickType.QUICK_MOVE);
-            if (pressed(Codes.R3)) SlotNav.click(mc, container, 0, ClickType.THROW);
-            if (offDown() && !prevOff) SlotNav.click(mc, container, 40, ClickType.SWAP);   // button 40 = offhand, same as vanilla F
+            if (pressed(Codes.X)) SlotNav.click(mc, container, 1, ContainerInput.PICKUP);
+            if (pressed(Codes.Y)) SlotNav.click(mc, container, 0, ContainerInput.QUICK_MOVE);
+            if (pressed(Codes.R3)) SlotNav.click(mc, container, 0, ContainerInput.THROW);
+            if (offDown() && !prevOff) SlotNav.click(mc, container, 40, ContainerInput.SWAP);   // button 40 = offhand, same as vanilla F
         }
         if (pressed(Codes.RB)) key(s, GLFW.GLFW_KEY_TAB, 0);
         if (pressed(Codes.LB)) key(s, GLFW.GLFW_KEY_TAB, GLFW.GLFW_MOD_SHIFT);

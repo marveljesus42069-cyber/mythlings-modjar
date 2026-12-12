@@ -1,11 +1,11 @@
 package net.eatzacookie.overdrive;
 
 import net.minecraft.client.Minecraft;
-import net.minecraft.client.gui.GuiGraphics;
+import net.minecraft.client.gui.GuiGraphicsExtractor;
 import net.minecraft.client.gui.screens.Screen;
 import net.minecraft.client.gui.screens.inventory.AbstractContainerScreen;
 import net.minecraft.client.gui.screens.inventory.CreativeModeInventoryScreen;
-import net.minecraft.world.inventory.ClickType;
+import net.minecraft.world.inventory.ContainerInput;
 import net.minecraft.world.inventory.Slot;
 import org.lwjgl.glfw.GLFW;
 
@@ -73,14 +73,14 @@ public final class SlotNav {
     }
 
     /** Sends a click on the highlighted slot. button 0 = left, 1 = right. */
-    public static void click(Minecraft mc, AbstractContainerScreen<?> s, int button, ClickType type) {
+    public static void click(Minecraft mc, AbstractContainerScreen<?> s, int button, ContainerInput type) {
         sync(s);
         if (cur < 0 || mc.gameMode == null || mc.player == null) return;
-        try { mc.gameMode.handleInventoryMouseClick(s.getMenu().containerId, s.getMenu().slots.get(cur).index, button, type, mc.player); }
+        try { mc.gameMode.handleContainerInput(s.getMenu().containerId, s.getMenu().slots.get(cur).index, button, type, mc.player); }
         catch (RuntimeException e) { reflectFailed = true; }
     }
 
-    public static void render(GuiGraphics g, Screen scr) {
+    public static void render(GuiGraphicsExtractor g, Screen scr) {
         if (!(scr instanceof AbstractContainerScreen<?> s) || !supports(scr) || !Pad.connected || !Config.d.menuNav) return;
         int[] o = origin(s);
         if (o == null) return;
@@ -94,6 +94,6 @@ public final class SlotNav {
         g.fill(x, y, x + 16, y + 16, 0x403B82F6);
         String hint = Pad.label(Codes.A) + " pick up   " + Pad.label(Codes.X) + " place one   " + Pad.label(Codes.Y) + " quick move   " + Pad.label(Config.bind(Action.SLOT_TO_OFFHAND)) + " offhand   " + Pad.label(Codes.R3) + " drop   " + Pad.label(Codes.B) + " close";
         var f = Minecraft.getInstance().font;
-        g.drawCenteredString(f, hint, g.guiWidth() / 2, g.guiHeight() - 12, Hud.MUTED);
+        g.centeredText(f, hint, g.guiWidth() / 2, g.guiHeight() - 12, Hud.MUTED);
     }
 }
