@@ -7,7 +7,10 @@
   "authors": ["eatzacookie"],
   "license": "MIT",
   "environment": "client",
-  "entrypoints": { "client": ["net.eatzacookie.overdrive.Overdrive"] },
+  "entrypoints": {
+    "client": ["net.eatzacookie.overdrive.Overdrive"],
+    "modmenu": ["net.eatzacookie.overdrive.ModMenuEntry"]
+  },
   "depends": {
     "fabricloader": ">=0.19.5",
     "minecraft": "~26.2",
